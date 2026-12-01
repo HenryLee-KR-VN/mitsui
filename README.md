@@ -5,7 +5,7 @@ AI 시네마/광고/애니메이션, 3D, 디지털 트윈, 로컬 AI 모델의 �
 ## 리포트
 
 <!-- 최신 리포트가 위로 오게 추가 -->
-- 아직 없음
+- [2026-W49](reports/2026-W49.md) — 3D 스플랫 도구 3종(PERF-GS, Splat Repair, LichtFeld for Blender), MiniMax H3 라이선스의 한국 제외, Cosmos 3 Nano 12GB 구동, Inkling 2 Mini
 
 ## 동작 방식
 
