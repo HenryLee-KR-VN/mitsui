@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""reports/ 의 모든 주차 리포트를 한 페이지(주차 전환 + 지난 호 목록)로 변환. 사용: render.py reports out.html"""
+"""reports/ 의 모든 주차 리포트와 stack.md(내 PC 구성)를 한 페이지로 변환. 사용: render.py reports out.html"""
 import html, re, sys
 from pathlib import Path
 
@@ -34,6 +34,7 @@ code{font-family:var(--mono);font-size:.86em;background:var(--tint);padding:1px 
 .weeks a{flex:none;color:var(--slate-dim);text-decoration:none;border:1px solid var(--slate-dim);padding:2px 10px;border-radius:2px;font-variant-numeric:tabular-nums}
 .weeks a:hover{color:var(--slate-ink);border-color:var(--slate-ink)}
 .weeks a.cur{background:var(--slate-ink);color:var(--slate);border-color:var(--slate-ink);font-weight:500}
+.weeks a.pc{margin-right:14px}
 .weeks span{flex:none;color:var(--slate-dim);padding:3px 8px 0 0;letter-spacing:.08em}
 .back{display:grid;grid-template-columns:118px minmax(0,1fr);gap:0 24px;padding:14px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
 h2+.back{border-top:0}
@@ -184,12 +185,11 @@ def split_lead(text):
     return (m.group(1).strip(), m.group(2).strip()) if m else ("", text)
 
 
-def glance(lines):
+def glance(lines, skip_first):
     out = []
-    for l in [x for x in lines if x.startswith("- ")][1:]:
-        if True:
-            head, rest = split_lead(l[2:])
-            out.append(f"<div><h3>{inline(head)}</h3><p>{inline(rest)}</p></div>" if head else f"<div><p>{inline(rest)}</p></div>")
+    for l in [x for x in lines if x.startswith("- ")][1 if skip_first else 0:]:
+        head, rest = split_lead(l[2:])
+        out.append(f"<div><h3>{inline(head)}</h3><p>{inline(rest)}</p></div>" if head else f"<div><p>{inline(rest)}</p></div>")
     return '<div class="glance">' + "".join(out) + "</div>"
 
 
@@ -209,20 +209,22 @@ def todo(lines):
 
 
 def item(title, lines):
-    m = re.match(r"(.*\S)\s*\(([^()]*\d[^()]*)\)$", title)
+    m = re.match(r"(.*\S)\s*\(([^()]*\d[^()]*)\)$", title) or re.match(r"(.*\S)\s+\(([^()]+)\)$", title)
     name, when = (m.group(1), m.group(2)) if m else (title, "")
+    if " — " in name and not when:
+        when, name = [x.strip() for x in name.split(" — ", 1)]
     groups = []
     for l in lines:
         if l.startswith("- "):
             groups.append([l[2:]])
         elif l.strip() and groups:
             groups[-1].append(l[2:] if l.startswith("  ") else l)
-    labelled = groups and all(re.match(rf"({'|'.join(LABELS)}):", g[0]) for g in groups)
+    labelled = groups and all(re.match(r"[가-힣A-Za-z ]{1,10}: ", g[0]) for g in groups)
     if labelled:
         body = '<dl class="rows">'
         for g in groups:
             label, text = g[0].split(":", 1)
-            cls = ' class="use"' if label == "써볼 수 있나" else ""
+            cls = ' class="use"' if label in ("써볼 수 있나", "이 PC에서") else ""
             content = links_only(text) if label == "링크" else inline(text.strip()) + (blocks(g[1:]) if len(g) > 1 else "")
             body += f"<dt{cls}>{label}</dt><dd{cls}>{content}</dd>"
         body += "</dl>"
@@ -231,11 +233,10 @@ def item(title, lines):
     return f'<article class="item"><div class="when">{inline(when)}</div><div><h3>{inline(name)}</h3>{body}</div></article>'
 
 
-def section(title, lines, prefix):
-    sid = prefix + IDS.get(title, "x")
-    if title == "이번 주 한눈에":
-        body = glance(lines)
-    elif title == "이번 주 해볼 것":
+def section(title, lines, sid):
+    if title in ("이번 주 한눈에", "구성 한눈에"):
+        body = glance(lines, title == "이번 주 한눈에")
+    elif title in ("이번 주 해볼 것", "설치 순서"):
         body = todo(lines)
     else:
         parts, cur = [], [None, []]
@@ -255,11 +256,9 @@ def section(title, lines, prefix):
     return f'<section id="{sid}"><h2>{inline(title)}</h2>{body}</section>'
 
 
-def parse(src):
-    lines = src.read_text().splitlines()
-    week = src.stem
+def split_doc(src):
     secs, cur, pre = [], None, []
-    for l in lines:
+    for l in src.read_text().splitlines():
         if l.startswith("## "):
             cur = [l[3:].strip(), []]
             secs.append(cur)
@@ -267,37 +266,65 @@ def parse(src):
             cur[1].append(l)
         elif not l.startswith("# "):
             pre.append(l)
+    return pre, secs
+
+
+def parse_report(src):
+    pre, secs = split_doc(src)
+    week = src.stem
     period = next((l for l in pre if l.startswith("기간:")), "")
     dates = re.search(r"기간:\s*([\d-]+)\s*~\s*([\d-]+)", period)
     raw = re.search(r"\[[^\]]+\]\(([^)]+)\)", period)
     first = next((l for t, ls in secs if t == "이번 주 한눈에" for l in ls if l.startswith("- ")), "- ")
     head, dek = split_lead(first[2:])
-    return {"week": week, "num": week.split("W")[-1], "secs": secs, "pre": [l for l in pre if l != period],
-            "span": f"{dates.group(1)} → {dates.group(2)}" if dates else "",
-            "raw": REPO + raw.group(1).replace("../", "") if raw else "",
-            "head": head.rstrip(".") or f"{week} 리포트", "dek": dek}
+    span = f"{dates.group(1)} → {dates.group(2)}" if dates else ""
+    total = sum(1 for _, ls in secs for l in ls if l.startswith("### "))
+    strip = ["주간 트렌드 리포트", f"<b>{week}</b>", span, f"항목 <b>{total}</b>"]
+    if raw:
+        strip.append(f'<a href="{REPO + raw.group(1).replace("../", "")}" target="_blank" rel="noopener">원자료</a>')
+    return {"id": week, "num": week.split("W")[-1], "secs": secs, "pre": [l for l in pre if l != period],
+            "span": span, "strip": strip, "head": head.rstrip(".") or f"{week} 리포트", "dek": dek}
 
 
-def issue(w, all_weeks, hidden):
-    prefix = "w" + w["week"].replace("-W", "-") + "-"
-    counts = {t: sum(1 for l in ls if l.startswith("### ")) for t, ls in w["secs"]}
-    rail = "".join(f'<a href="#{w["week"]}" data-go="{prefix}{IDS[t]}"><span>{SHORT[t]}</span><i>{counts[t] or ""}</i></a>' for t, _ in w["secs"] if t in IDS)
-    rail += f'<a href="#{w["week"]}" data-go="{prefix}archive"><span>지난 호</span><i>{len(all_weeks)}</i></a>'
-    chips = "".join(f'<a href="#{o["week"]}"{" class=cur aria-current=page" if o is w else ""}>W{o["num"]}</a>' for o in all_weeks)
-    back = "".join(f'<a class="back{" cur" if o is w else ""}" href="#{o["week"]}"><b>{o["week"]}<small>{o["span"]}</small></b><strong>{inline(o["head"])}</strong></a>' for o in all_weeks)
+def parse_stack(src):
+    pre, secs = split_doc(src)
+    meta, rest = {}, []
+    for l in pre:
+        m = re.match(r"(갱신|사양|헤드라인|요약):\s*(.*)", l)
+        if m:
+            meta[m.group(1)] = m.group(2)
+        else:
+            rest.append(l)
+    vram = re.search(r"(\d+)GB", meta.get("사양", ""))
+    strip = ["내 PC 구성", f'갱신 <b>{meta.get("갱신", "")}</b>'] + [html.escape(x.strip()) for x in meta.get("사양", "").split("·")]
+    return {"id": "my-pc", "num": vram.group(1) if vram else "PC", "secs": secs, "pre": rest, "span": "",
+            "strip": strip, "head": meta.get("헤드라인", "내 PC 구성"), "dek": meta.get("요약", "")}
+
+
+def issue(w, weeks, stack, hidden):
+    prefix = w["id"].lower() + "-"
+    rail = ""
+    for i, (t, ls) in enumerate(w["secs"]):
+        n = sum(1 for l in ls if l.startswith("### "))
+        rail += f'<a href="#{w["id"]}" data-go="{prefix}{i}"><span>{html.escape(SHORT.get(t, t))}</span><i>{n or ""}</i></a>'
+    rail += f'<a href="#{w["id"]}" data-go="{prefix}archive"><span>지난 호</span><i>{len(weeks)}</i></a>'
+    cur = ' class="{}cur" aria-current="page"'
+    chips = f'<a href="#{stack["id"]}"{cur.format("pc ") if stack is w else " class=pc"}>내 PC 구성</a>' if stack else ""
+    chips += "<span>호</span>" + "".join(f'<a href="#{o["id"]}"{cur.format("") if o is w else ""}>W{o["num"]}</a>' for o in weeks)
+    back = "".join(f'<a class="back{" cur" if o is w else ""}" href="#{o["id"]}"><b>{o["id"]}<small>{o["span"]}</small></b><strong>{inline(o["head"])}</strong></a>' for o in weeks)
     key = f'<aside class="key">{blocks(w["pre"])}</aside>' if any(l.strip() for l in w["pre"]) else ""
-    raw = f'<span><a href="{w["raw"]}" target="_blank" rel="noopener">원자료</a></span>' if w["raw"] else ""
-    return f"""<div class="issue" id="{w["week"]}"{" hidden" if hidden else ""}>
+    strip = "".join(f"<span>{x}</span>" for x in w["strip"] if x)
+    return f"""<div class="issue" id="{w["id"]}"{" hidden" if hidden else ""}>
 <header class="slate"><div class="gut">
-<div class="strip"><span>주간 트렌드 리포트</span><span><b>{w["week"]}</b></span><span>{w["span"]}</span><span>항목 <b>{sum(counts.values())}</b></span>{raw}</div>
+<div class="strip">{strip}</div>
 <div class="lead"><h1>{inline(w["head"])}</h1><div class="wk" aria-hidden="true">{w["num"]}</div><p class="dek">{inline(w["dek"])}</p></div>
-<nav class="weeks" aria-label="주차 선택"><span>호</span>{chips}</nav>
+<nav class="weeks" aria-label="보기 선택">{chips}</nav>
 </div></header>
 <div class="gut shell">
 <nav class="rail" aria-label="목차">{rail}</nav>
 <main>
 {key}
-{"".join(section(t, ls, prefix) for t, ls in w["secs"])}
+{"".join(section(t, ls, f"{prefix}{i}") for i, (t, ls) in enumerate(w["secs"]))}
 <section id="{prefix}archive"><h2>지난 호</h2>{back}</section>
 <footer>수집 원자료 · 원문 — <a href="https://github.com/HenryLee-KR-VN/mitsui" target="_blank" rel="noopener">github.com/HenryLee-KR-VN/mitsui</a></footer>
 </main>
@@ -306,17 +333,21 @@ def issue(w, all_weeks, hidden):
 
 
 def main():
-    files = sorted((p for p in Path(sys.argv[1]).glob("*.md") if re.fullmatch(r"\d{4}-W\d{2}", p.stem)), reverse=True)
-    weeks = [parse(p) for p in files]
+    root = Path(sys.argv[1])
+    files = sorted((p for p in root.glob("*.md") if re.fullmatch(r"\d{4}-W\d{2}", p.stem)), reverse=True)
+    weeks = [parse_report(p) for p in files]
+    sp = root.parent / "stack.md"
+    stack = parse_stack(sp) if sp.exists() else None
+    views = weeks + ([stack] if stack else [])
     page = f"""<title>주간 트렌드 리포트</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
 <style>{CSS}</style>
-{"".join(issue(w, weeks, i > 0) for i, w in enumerate(weeks))}
+{"".join(issue(w, weeks, stack, i > 0) for i, w in enumerate(views))}
 <script>{JS}</script>
 """
     Path(sys.argv[2]).write_text(page)
-    print(f"{len(weeks)}개 호: {', '.join(w['week'] for w in weeks)}")
+    print(f"{len(weeks)}개 호: {', '.join(w['id'] for w in weeks)}" + (" + 내 PC 구성" if stack else ""))
 
 
 if __name__ == "__main__":

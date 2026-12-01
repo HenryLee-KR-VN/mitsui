@@ -7,6 +7,10 @@ AI 시네마/광고/애니메이션, 3D, 디지털 트윈, 로컬 AI 모델의 �
 <!-- 최신 리포트가 위로 오게 추가 -->
 - [2026-W49](reports/2026-W49.md) — 3D 스플랫 도구 3종(PERF-GS, Splat Repair, LichtFeld for Blender), MiniMax H3 라이선스의 한국 제외, Cosmos 3 Nano 12GB 구동, Inkling 2 Mini
 
+## 내 PC 구성
+
+[stack.md](stack.md) — RTX 5080 16GB 기준으로 이미지, 영상, 음성, LLM을 로컬에서 돌리는 현재 권장 구성. 매주 리포트와 함께 갱신됩니다.
+
 ## 동작 방식
 
 1. **수집** — GitHub Actions `weekly-collect`가 매주 월요일 05:17(KST)에 `scripts/collect.py`를 실행해 1차 소스를 `data/YYYY-Www.md`(읽기용)와 `.json`으로 커밋합니다.
