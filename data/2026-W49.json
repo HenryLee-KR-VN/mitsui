@@ -1,13 +1,13 @@
 {
  "week": "2026-W49",
- "collected_at": "2026-12-01T01:35:23+00:00",
+ "collected_at": "2026-12-01T01:38:41+00:00",
  "huggingface": {
   "all": [
    {
     "title": "thinkingmachines/Inkling-2-Mini",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
     "date": "2026-11-17",
-    "summary": "image-text-to-text · ♥6950 · ↓241735"
+    "summary": "image-text-to-text · ♥6951 · ↓241735"
    },
    {
     "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
@@ -31,13 +31,13 @@
     "title": "kandinskylab/Kandinsky-ImageSR-2.0",
     "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
     "date": "2026-11-24",
-    "summary": "image-to-image · ♥513 · ↓2958"
+    "summary": "image-to-image · ♥514 · ↓2958"
    },
    {
     "title": "Lightricks/LTX-2.5",
     "url": "https://huggingface.co/Lightricks/LTX-2.5",
     "date": "2026-07-23",
-    "summary": "image-to-video · ♥14116 · ↓3074880"
+    "summary": "image-to-video · ♥14117 · ↓3074880"
    },
    {
     "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -123,7 +123,7 @@
     "title": "XingChen-AGI/Xing4.1-Preview-NVFP4",
     "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview-NVFP4",
     "date": "2026-11-23",
-    "summary": "text-generation · ♥300 · ↓1592"
+    "summary": "text-generation · ♥303 · ↓1592"
    },
    {
     "title": "KRAFTON/Raon-1-mini",
@@ -283,7 +283,7 @@
     "title": "Lightricks/LTX-2.5",
     "url": "https://huggingface.co/Lightricks/LTX-2.5",
     "date": "2026-07-23",
-    "summary": "image-to-video · ♥14116 · ↓3074880"
+    "summary": "image-to-video · ♥14117 · ↓3074880"
    },
    {
     "title": "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
@@ -1222,9 +1222,7 @@
     "summary": "With version 1.2, Comfy Desktop gets a sleek new dark look and grows from a launcher into a platform."
    }
   ],
-  "Unreal Engine Feed": [],
-  "Blender Developers Blog": [],
-  "Radiance Fields": []
+  "Blender Developers Blog": []
  },
  "arxiv": {
   "all:\"video diffusion\" OR all:\"video generation\"": [
@@ -1988,7 +1986,7 @@
     "title": "yoslo59/TRELLIS-Studio",
     "url": "https://github.com/yoslo59/TRELLIS-Studio",
     "date": "2026-11-04",
-    "summary": "★170 · Local 3D asset studio powered by TRELLIS.2 and UniRig: image-to-3D, rigging, animation, PBR exports, game preparation, REST API and MCP."
+    "summary": "★171 · Local 3D asset studio powered by TRELLIS.2 and UniRig: image-to-3D, rigging, animation, PBR exports, game preparation, REST API and MCP."
    },
    {
     "title": "yuyujunjun/JoVox",
@@ -2185,7 +2183,7 @@
   },
   {
    "source": "reddit/comfyui",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "source": "reddit/StableDiffusion",
@@ -2210,14 +2208,6 @@
   {
    "source": "reddit/robotics",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "rss/Unreal Engine Feed",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "rss/Radiance Fields",
-   "error": "HTTPError: HTTP Error 404: Not Found"
   }
  ]
 }
