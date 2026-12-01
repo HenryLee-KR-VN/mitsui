@@ -116,6 +116,14 @@ h2+.item{border-top:0;padding-top:4px}
 .an-side>div:last-child{border-bottom:0}.an-side b{font-size:13px;font-weight:500}
 .an-side .btn{font-family:var(--mono);font-size:12px;color:var(--accent)}
 @media (max-width:520px){.anat .an-body{grid-template-columns:minmax(0,1fr)}.an-card{border-right:0;border-bottom:1px solid var(--line)}}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px;margin:18px 0 22px}
+.fl-node{position:relative;min-width:0;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--ink);padding:10px 12px 12px;display:grid;gap:6px;align-content:start}
+.fl-node.hot{border-top-color:var(--accent)}
+.fl-node b{font-size:14.5px;line-height:1.35}
+.fl-node small{font-family:var(--mono);font-size:11px;line-height:1.55;color:var(--muted)}
+.fl-node .an-n{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--accent);color:var(--bg);font-family:var(--mono);font-size:11.5px;font-weight:500}
+.fl-node:not(:last-child)::after{content:"\\2192";position:absolute;right:-21px;top:50%;transform:translateY(-50%);font-family:var(--mono);color:var(--muted)}
+@media (max-width:700px){.flow{grid-template-columns:minmax(0,1fr);gap:22px}.fl-node:not(:last-child)::after{content:"\\2193";right:auto;left:14px;top:auto;bottom:-21px;transform:none}}
 .tablebox{overflow-x:auto;margin:0 0 16px}
 table{border-collapse:collapse;width:100%;min-width:640px;font-size:14.5px}
 th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
