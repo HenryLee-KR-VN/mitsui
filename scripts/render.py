@@ -1,0 +1,323 @@
+#!/usr/bin/env python3
+"""reports/ 의 모든 주차 리포트를 한 페이지(주차 전환 + 지난 호 목록)로 변환. 사용: render.py reports out.html"""
+import html, re, sys
+from pathlib import Path
+
+REPO = "https://github.com/HenryLee-KR-VN/mitsui/blob/main/"
+NAV = [("이번 주 한눈에", "glance", "한눈에"), ("이번 주 해볼 것", "todo", "해볼 것"),
+       ("AI 시네마·광고·애니메이션", "cinema", "시네마·광고·애니"), ("3D", "three-d", "3D"),
+       ("디지털 트윈·피지컬 AI", "twin", "디지털 트윈"), ("로컬 AI 모델", "local", "로컬 모델"),
+       ("눈여겨볼 작품·사례", "cases", "작품·사례"), ("지켜볼 것", "watch", "지켜볼 것"),
+       ("소스 메모", "notes", "소스 메모")]
+IDS = {t: i for t, i, _ in NAV}
+SHORT = {t: s for t, _, s in NAV}
+LABELS = ("무엇", "왜 중요", "써볼 수 있나", "링크")
+
+CSS = """
+/* 레이아웃: 코발트 슬레이트(주차·이번 주의 논지) 아래로, 왼쪽 고정 색인 + 오른쪽 본문. 항목은 날짜 여백과 라벨 행으로 읽는다. */
+:root{--bg:#e9ecec;--paper:#f7f8f7;--ink:#111a22;--muted:#56636e;--line:#c6ced2;--accent:#2340d9;--tint:#dde3fa;--slate:#2340d9;--slate-ink:#ffffff;--slate-dim:#b9c4ff;--ok:#17734a;--warn:#9a5b00;
+--display:"Hahmlet","Noto Serif KR","Apple SD Gothic Neo",serif;--body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1218;--paper:#131b23;--ink:#e8edf0;--muted:#8d9ba6;--line:#26323c;--accent:#93a6ff;--tint:#1a2444;--slate:#1c33b8;--slate-ink:#ffffff;--slate-dim:#aab7ff;--ok:#62cf9b;--warn:#f0b55c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1218;--paper:#131b23;--ink:#e8edf0;--muted:#8d9ba6;--line:#26323c;--accent:#93a6ff;--tint:#1a2444;--slate:#1c33b8;--slate-ink:#ffffff;--slate-dim:#aab7ff;--ok:#62cf9b;--warn:#f0b55c;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+code{font-family:var(--mono);font-size:.86em;background:var(--tint);padding:1px 5px;border-radius:3px}
+.gut{max-width:1160px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+.slate{background:var(--slate);color:var(--slate-ink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px)}
+.slate .gut{padding-block:22px 40px}
+.strip{display:flex;flex-wrap:wrap;gap:6px 28px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--slate-dim);padding-bottom:14px;border-bottom:1px solid var(--slate-dim)}
+.strip b{font-weight:500;color:var(--slate-ink)}
+.strip a{color:var(--slate-ink)}
+.weeks{display:flex;gap:6px;overflow-x:auto;padding:14px 0 0;font-family:var(--mono);font-size:12.5px;scrollbar-width:none}
+.weeks a{flex:none;color:var(--slate-dim);text-decoration:none;border:1px solid var(--slate-dim);padding:2px 10px;border-radius:2px;font-variant-numeric:tabular-nums}
+.weeks a:hover{color:var(--slate-ink);border-color:var(--slate-ink)}
+.weeks a.cur{background:var(--slate-ink);color:var(--slate);border-color:var(--slate-ink);font-weight:500}
+.weeks span{flex:none;color:var(--slate-dim);padding:3px 8px 0 0;letter-spacing:.08em}
+.back{display:grid;grid-template-columns:118px minmax(0,1fr);gap:0 24px;padding:14px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+h2+.back{border-top:0}
+.back b{font-family:var(--mono);font-weight:500;font-size:13px;color:var(--accent);padding-top:3px}
+.back b small{display:block;font-weight:400;font-size:11.5px;color:var(--muted)}
+.back strong{font-family:var(--display);font-weight:800;font-size:19px;line-height:1.35}
+.back:hover strong{color:var(--accent)}
+.back.cur strong::after{content:"지금 보는 호";font-family:var(--mono);font-weight:400;font-size:11px;color:var(--muted);margin-left:10px;vertical-align:2px}
+@media (max-width:560px){.back{grid-template-columns:minmax(0,1fr)}.back b small{display:inline;margin-left:8px}}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 40px;align-items:end;padding-top:28px}
+.lead h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,6.4vw,76px);line-height:1.12;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.lead .dek{grid-column:1;font-size:clamp(16px,1.6vw,19px);line-height:1.7;max-width:58ch;margin:14px 0 0;color:var(--slate-ink)}
+.wk{grid-row:1/3;grid-column:2;font-family:var(--display);font-weight:900;font-size:clamp(88px,19vw,250px);line-height:.78;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px var(--slate-dim);font-variant-numeric:tabular-nums;user-select:none}
+@media (max-width:720px){.lead{grid-template-columns:minmax(0,1fr)}.wk{grid-row:auto;grid-column:1;justify-self:end;order:-1;margin-bottom:6px}}
+
+.shell{display:grid;grid-template-columns:190px minmax(0,1fr);gap:56px;padding-block:0 80px}
+.rail{position:sticky;top:calc(env(safe-area-inset-top,0px) + 24px);align-self:start;padding-top:44px;font-size:14px}
+.rail a{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);color:var(--muted);text-decoration:none}
+.rail a i{font-family:var(--mono);font-style:normal;font-size:12px}
+.rail a:hover,.rail a.on{color:var(--ink)}
+.rail a.on{border-bottom-color:var(--accent);box-shadow:0 1px 0 var(--accent)}
+main{min-width:0;max-width:780px}
+@media (max-width:940px){.shell{grid-template-columns:minmax(0,1fr);gap:0}
+.rail{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:18px;overflow-x:auto;white-space:nowrap;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line)}
+.rail a{border:0;padding:0}.rail a i{display:none}.rail a.on{box-shadow:none;color:var(--accent)}}
+
+section{padding-top:44px;scroll-margin-top:52px}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(25px,3.2vw,34px);line-height:1.2;letter-spacing:-.015em;margin:0 0 20px;padding-bottom:12px;border-bottom:2px solid var(--ink);text-wrap:balance}
+p,ul{margin:0 0 12px}ul{padding-left:20px}li{margin-bottom:6px}li ul{margin-top:6px}
+.vf{font-family:var(--mono);font-size:11px;letter-spacing:.02em;white-space:nowrap;padding-left:1px}
+.vf.ok{color:var(--ok)}.vf.sn{color:var(--warn)}
+
+.key{background:var(--paper);border-left:3px solid var(--accent);padding:14px 18px;margin-top:32px;font-size:14px;line-height:1.7;color:var(--muted)}
+.key p,.key ul{margin-bottom:6px}.key ul{list-style:none;padding:0}
+
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:0 36px}
+.glance div{padding:14px 0 16px;border-top:1px solid var(--line)}
+.glance h3{font-size:17px;line-height:1.45;font-weight:700;margin:0 0 4px;text-wrap:balance}
+.glance p{margin:0;font-size:15px;color:var(--muted)}
+
+.job{display:grid;grid-template-columns:118px minmax(0,1fr);gap:4px 24px;padding:20px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:4px}
+.job .dur{font-family:var(--display);font-weight:800;font-size:25px;line-height:1.2;color:var(--accent);font-variant-numeric:tabular-nums}
+.job .dur small{display:block;font-family:var(--body);font-weight:400;font-size:12.5px;line-height:1.5;color:var(--muted);margin-top:4px}
+.job h3{font-size:18px;line-height:1.45;font-weight:700;margin:0 0 4px;text-wrap:balance}
+.job p{margin:0 0 8px;max-width:64ch}
+.job .need{font-size:14px;color:var(--muted)}
+.job .need b{font-family:var(--mono);font-weight:500;font-size:11.5px;letter-spacing:.06em;color:var(--ink);margin-right:8px}
+.go{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.go a{font-size:13.5px;text-decoration:none;border:1px solid var(--accent);padding:3px 11px;border-radius:2px;line-height:1.6}
+.go a::after{content:" \\2197";font-family:var(--mono)}
+.go a:hover{background:var(--accent);color:var(--bg)}
+@media (max-width:560px){.job{grid-template-columns:minmax(0,1fr)}.job .dur small{display:inline;margin-left:8px}}
+
+.item{display:grid;grid-template-columns:118px minmax(0,1fr);gap:0 24px;padding:22px 0 20px;border-top:1px solid var(--line)}
+h2+.item{border-top:0;padding-top:4px}
+.item .when{font-family:var(--mono);font-size:12px;line-height:1.55;color:var(--muted);padding-top:5px}
+.item h3{font-size:20px;line-height:1.4;font-weight:700;margin:0 0 10px;text-wrap:balance}
+.rows{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:8px 14px;margin:0;font-size:15.5px}
+.rows dt{font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;color:var(--muted);padding-top:5px}
+.rows dd{margin:0;min-width:0}.rows dd ul{margin:6px 0 0}
+.rows .use{background:var(--paper);box-shadow:-10px 0 0 var(--paper),10px 0 0 var(--paper);padding:8px 0}
+.rows dt.use{color:var(--accent);padding-top:13px}
+@media (max-width:560px){.item{grid-template-columns:minmax(0,1fr)}.item .when{padding:0 0 2px}.rows{grid-template-columns:minmax(0,1fr);gap:2px}.rows dd{margin-bottom:8px}.rows dt.use{padding-top:8px}.rows dd.use{padding-top:0}}
+
+.plain{max-width:68ch}
+#notes .plain{font-size:14.5px;color:var(--muted)}
+.tablebox{overflow-x:auto;margin:0 0 16px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+footer{margin-top:64px;padding-top:14px;border-top:2px solid var(--ink);font-family:var(--mono);font-size:12px;color:var(--muted)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+"""
+
+JS = """
+(function(){var issues=[].slice.call(document.querySelectorAll('.issue'));
+function show(){var id=location.hash.slice(1),hit=issues.filter(function(x){return x.id===id})[0]||issues[0];
+issues.forEach(function(x){x.hidden=x!==hit});window.scrollTo(0,0)}
+window.addEventListener('hashchange',show);show();
+document.addEventListener('click',function(e){var a=e.target.closest('[data-go]');if(!a)return;e.preventDefault();
+var t=document.getElementById(a.getAttribute('data-go'));if(t)t.scrollIntoView()});
+if(!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;
+[].forEach.call(e.target.closest('.issue').querySelectorAll('.rail a'),function(a){a.classList.toggle('on',a.getAttribute('data-go')===e.target.id)})})},{rootMargin:'-20% 0px -70% 0px'});
+[].forEach.call(document.querySelectorAll('main section[id]'),function(x){io.observe(x)})})();
+"""
+
+
+def inline(s):
+    s = html.escape(s, quote=False)
+    s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
+    s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
+
+    def link(m):
+        url = m.group(2)
+        if not url.startswith("http"):
+            url = REPO + url.replace("../", "")
+        return f'<a href="{url}" target="_blank" rel="noopener">{m.group(1)}</a>'
+    s = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, s)
+    return s.replace("[원문]", '<span class="vf ok">●&nbsp;원문</span>').replace("[스니펫]", '<span class="vf sn">○&nbsp;검색요약</span>')
+
+
+def links_only(s):
+    found = re.findall(r"\[([^\]]+)\]\(([^)\s]+)\)", s)
+    return '<div class="go">' + "".join(f'<a href="{u}" target="_blank" rel="noopener">{html.escape(t)}</a>' for t, u in found) + "</div>"
+
+
+def blocks(lines):
+    out, i = [], 0
+    while i < len(lines):
+        ln = lines[i]
+        if not ln.strip():
+            i += 1
+        elif ln.startswith(">"):
+            q = []
+            while i < len(lines) and lines[i].startswith(">"):
+                q.append(lines[i][1:].lstrip(" "))
+                i += 1
+            out.append(blocks(q))
+        elif ln.startswith("|"):
+            rows = []
+            while i < len(lines) and lines[i].startswith("|"):
+                rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
+                i += 1
+            t = "<thead><tr>" + "".join(f"<th>{inline(c)}</th>" for c in rows[0]) + "</tr></thead><tbody>"
+            t += "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>" for r in rows[2:])
+            out.append(f'<div class="tablebox"><table>{t}</tbody></table></div>')
+        elif re.match(r"\s*- ", ln):
+            depth, h = -1, ""
+            while i < len(lines) and re.match(r"\s*- ", lines[i]):
+                d = (len(lines[i]) - len(lines[i].lstrip())) // 2
+                h += "<ul>" * (d - depth) if d > depth else "</li>" + "</ul></li>" * (depth - d)
+                h += f"<li>{inline(lines[i].lstrip()[2:])}"
+                depth = d
+                i += 1
+            out.append(h + "</li>" + "</ul></li>" * depth + "</ul>")
+        else:
+            p = []
+            while i < len(lines) and lines[i].strip() and not re.match(r"(>|\||\s*- )", lines[i]):
+                p.append(lines[i].strip())
+                i += 1
+            out.append(f"<p>{inline(' '.join(p))}</p>")
+    return "\n".join(out)
+
+
+def split_lead(text):
+    m = re.match(r"\*\*(.+?)\*\*\s*(.*)", text, re.S)
+    return (m.group(1).strip(), m.group(2).strip()) if m else ("", text)
+
+
+def glance(lines):
+    out = []
+    for l in [x for x in lines if x.startswith("- ")][1:]:
+        if True:
+            head, rest = split_lead(l[2:])
+            out.append(f"<div><h3>{inline(head)}</h3><p>{inline(rest)}</p></div>" if head else f"<div><p>{inline(rest)}</p></div>")
+    return '<div class="glance">' + "".join(out) + "</div>"
+
+
+def todo(lines):
+    rows = [[c.strip() for c in l.strip().strip("|").split("|")] for l in lines if l.startswith("|")]
+    if len(rows) < 3 or len(rows[0]) != 4:
+        return blocks(lines)
+    out = []
+    for task, need, dur, links in rows[2:]:
+        head, rest = split_lead(task)
+        m = re.match(r"(.*?)\s*\((.*)\)\s*$", dur)
+        d, note = (m.group(1), m.group(2)) if m else (dur, "")
+        out.append(f'<div class="job"><div class="dur">{inline(d)}{f"<small>{inline(note)}</small>" if note else ""}</div>'
+                   f'<div><h3>{inline(head.rstrip("."))}</h3><p>{inline(rest)}</p>'
+                   f'<p class="need"><b>준비물</b>{inline(need)}</p>{links_only(links)}</div></div>')
+    return "".join(out)
+
+
+def item(title, lines):
+    m = re.match(r"(.*\S)\s*\(([^()]*\d[^()]*)\)$", title)
+    name, when = (m.group(1), m.group(2)) if m else (title, "")
+    groups = []
+    for l in lines:
+        if l.startswith("- "):
+            groups.append([l[2:]])
+        elif l.strip() and groups:
+            groups[-1].append(l[2:] if l.startswith("  ") else l)
+    labelled = groups and all(re.match(rf"({'|'.join(LABELS)}):", g[0]) for g in groups)
+    if labelled:
+        body = '<dl class="rows">'
+        for g in groups:
+            label, text = g[0].split(":", 1)
+            cls = ' class="use"' if label == "써볼 수 있나" else ""
+            content = links_only(text) if label == "링크" else inline(text.strip()) + (blocks(g[1:]) if len(g) > 1 else "")
+            body += f"<dt{cls}>{label}</dt><dd{cls}>{content}</dd>"
+        body += "</dl>"
+    else:
+        body = '<div class="plain">' + blocks(lines) + "</div>"
+    return f'<article class="item"><div class="when">{inline(when)}</div><div><h3>{inline(name)}</h3>{body}</div></article>'
+
+
+def section(title, lines, prefix):
+    sid = prefix + IDS.get(title, "x")
+    if title == "이번 주 한눈에":
+        body = glance(lines)
+    elif title == "이번 주 해볼 것":
+        body = todo(lines)
+    else:
+        parts, cur = [], [None, []]
+        for l in lines:
+            if l.startswith("### "):
+                parts.append(cur)
+                cur = [l[4:].strip(), []]
+            else:
+                cur[1].append(l)
+        parts.append(cur)
+        body = ""
+        for t, ls in parts:
+            if t is None:
+                body += f'<div class="plain">{blocks(ls)}</div>' if any(x.strip() for x in ls) else ""
+            else:
+                body += item(t, ls)
+    return f'<section id="{sid}"><h2>{inline(title)}</h2>{body}</section>'
+
+
+def parse(src):
+    lines = src.read_text().splitlines()
+    week = src.stem
+    secs, cur, pre = [], None, []
+    for l in lines:
+        if l.startswith("## "):
+            cur = [l[3:].strip(), []]
+            secs.append(cur)
+        elif cur:
+            cur[1].append(l)
+        elif not l.startswith("# "):
+            pre.append(l)
+    period = next((l for l in pre if l.startswith("기간:")), "")
+    dates = re.search(r"기간:\s*([\d-]+)\s*~\s*([\d-]+)", period)
+    raw = re.search(r"\[[^\]]+\]\(([^)]+)\)", period)
+    first = next((l for t, ls in secs if t == "이번 주 한눈에" for l in ls if l.startswith("- ")), "- ")
+    head, dek = split_lead(first[2:])
+    return {"week": week, "num": week.split("W")[-1], "secs": secs, "pre": [l for l in pre if l != period],
+            "span": f"{dates.group(1)} → {dates.group(2)}" if dates else "",
+            "raw": REPO + raw.group(1).replace("../", "") if raw else "",
+            "head": head.rstrip(".") or f"{week} 리포트", "dek": dek}
+
+
+def issue(w, all_weeks, hidden):
+    prefix = "w" + w["week"].replace("-W", "-") + "-"
+    counts = {t: sum(1 for l in ls if l.startswith("### ")) for t, ls in w["secs"]}
+    rail = "".join(f'<a href="#{w["week"]}" data-go="{prefix}{IDS[t]}"><span>{SHORT[t]}</span><i>{counts[t] or ""}</i></a>' for t, _ in w["secs"] if t in IDS)
+    rail += f'<a href="#{w["week"]}" data-go="{prefix}archive"><span>지난 호</span><i>{len(all_weeks)}</i></a>'
+    chips = "".join(f'<a href="#{o["week"]}"{" class=cur aria-current=page" if o is w else ""}>W{o["num"]}</a>' for o in all_weeks)
+    back = "".join(f'<a class="back{" cur" if o is w else ""}" href="#{o["week"]}"><b>{o["week"]}<small>{o["span"]}</small></b><strong>{inline(o["head"])}</strong></a>' for o in all_weeks)
+    key = f'<aside class="key">{blocks(w["pre"])}</aside>' if any(l.strip() for l in w["pre"]) else ""
+    raw = f'<span><a href="{w["raw"]}" target="_blank" rel="noopener">원자료</a></span>' if w["raw"] else ""
+    return f"""<div class="issue" id="{w["week"]}"{" hidden" if hidden else ""}>
+<header class="slate"><div class="gut">
+<div class="strip"><span>주간 트렌드 리포트</span><span><b>{w["week"]}</b></span><span>{w["span"]}</span><span>항목 <b>{sum(counts.values())}</b></span>{raw}</div>
+<div class="lead"><h1>{inline(w["head"])}</h1><div class="wk" aria-hidden="true">{w["num"]}</div><p class="dek">{inline(w["dek"])}</p></div>
+<nav class="weeks" aria-label="주차 선택"><span>호</span>{chips}</nav>
+</div></header>
+<div class="gut shell">
+<nav class="rail" aria-label="목차">{rail}</nav>
+<main>
+{key}
+{"".join(section(t, ls, prefix) for t, ls in w["secs"])}
+<section id="{prefix}archive"><h2>지난 호</h2>{back}</section>
+<footer>수집 원자료 · 원문 — <a href="https://github.com/HenryLee-KR-VN/mitsui" target="_blank" rel="noopener">github.com/HenryLee-KR-VN/mitsui</a></footer>
+</main>
+</div>
+</div>"""
+
+
+def main():
+    files = sorted((p for p in Path(sys.argv[1]).glob("*.md") if re.fullmatch(r"\d{4}-W\d{2}", p.stem)), reverse=True)
+    weeks = [parse(p) for p in files]
+    page = f"""<title>주간 트렌드 리포트</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>{CSS}</style>
+{"".join(issue(w, weeks, i > 0) for i, w in enumerate(weeks))}
+<script>{JS}</script>
+"""
+    Path(sys.argv[2]).write_text(page)
+    print(f"{len(weeks)}개 호: {', '.join(w['week'] for w in weeks)}")
+
+
+if __name__ == "__main__":
+    main()
