@@ -1,0 +1,51 @@
+{
+  "huggingface": {
+    "limit": 15,
+    "pipeline_tags": ["", "text-generation", "text-to-video", "image-to-video", "text-to-image", "image-to-3d", "text-to-3d", "text-to-speech"]
+  },
+  "reddit": {
+    "limit": 15,
+    "subreddits": ["LocalLLaMA", "comfyui", "StableDiffusion", "aivideo", "GaussianSplatting", "blender", "unrealengine", "robotics"]
+  },
+  "civitai": { "limit": 15 },
+  "rss": [
+    { "name": "NVIDIA Developer Blog", "url": "https://developer.nvidia.com/blog/feed/" },
+    { "name": "NVIDIA Blog", "url": "https://blogs.nvidia.com/feed/" },
+    { "name": "GeekNews", "url": "https://news.hada.io/rss/news" },
+    { "name": "TLDR AI", "url": "https://tldr.tech/api/rss/ai" },
+    { "name": "Hugging Face Blog", "url": "https://huggingface.co/blog/feed.xml" },
+    { "name": "ComfyUI Blog", "url": "https://blog.comfy.org/feed" },
+    { "name": "Unreal Engine Feed", "url": "https://www.unrealengine.com/en-US/rss" },
+    { "name": "Blender Developers Blog", "url": "https://code.blender.org/feed/" },
+    { "name": "Radiance Fields", "url": "https://radiancefields.com/rss.xml" }
+  ],
+  "arxiv": {
+    "limit": 12,
+    "queries": [
+      "all:\"video diffusion\" OR all:\"video generation\"",
+      "all:\"gaussian splatting\"",
+      "all:\"digital twin\"",
+      "all:\"3D generation\" OR all:\"text-to-3D\" OR all:\"image-to-3D\"",
+      "all:\"character animation\" OR all:\"motion generation\"",
+      "all:\"world model\" AND cat:cs.CV"
+    ]
+  },
+  "github": {
+    "limit": 10,
+    "queries": [
+      "topic:comfyui created:>{month_ago}",
+      "topic:gaussian-splatting created:>{month_ago}",
+      "topic:digital-twin created:>{month_ago}",
+      "topic:video-generation created:>{month_ago}",
+      "topic:text-to-video created:>{month_ago}",
+      "topic:3d-generation created:>{month_ago}",
+      "topic:local-llm created:>{month_ago}",
+      "omniverse OR \"isaac sim\" OR openusd created:>{month_ago}"
+    ]
+  },
+  "hackernews": {
+    "min_points": 80,
+    "limit": 10,
+    "queries": ["video model", "ComfyUI", "gaussian splatting", "digital twin", "Omniverse", "local LLM", "open weights", "3D generation", "AI animation", "world model"]
+  }
+}
