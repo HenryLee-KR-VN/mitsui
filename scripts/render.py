@@ -34,8 +34,7 @@ code{font-family:var(--mono);font-size:.86em;background:var(--tint);padding:1px 
 .weeks a{flex:none;color:var(--slate-dim);text-decoration:none;border:1px solid var(--slate-dim);padding:2px 10px;border-radius:2px;font-variant-numeric:tabular-nums}
 .weeks a:hover{color:var(--slate-ink);border-color:var(--slate-ink)}
 .weeks a.cur{background:var(--slate-ink);color:var(--slate);border-color:var(--slate-ink);font-weight:500}
-.weeks a.pc{margin-right:14px}
-.weeks span{flex:none;color:var(--slate-dim);padding:3px 8px 0 0;letter-spacing:.08em}
+.weeks span{flex:none;color:var(--slate-dim);padding:3px 8px 0 14px;letter-spacing:.08em}
 .back{display:grid;grid-template-columns:118px minmax(0,1fr);gap:0 24px;padding:14px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
 h2+.back{border-top:0}
 .back b{font-family:var(--mono);font-weight:500;font-size:13px;color:var(--accent);padding-top:3px}
@@ -102,6 +101,21 @@ h2+.item{border-top:0;padding-top:4px}
 
 .plain{max-width:68ch}
 #notes .plain{font-size:14.5px;color:var(--muted)}
+.anat{background:var(--paper);border:1px solid var(--line);margin:18px 0 22px;font-size:14px;line-height:1.5;max-width:680px}
+.anat>div{padding:12px 16px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.anat .an-n{flex:none;display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--accent);color:var(--bg);font-family:var(--mono);font-size:11.5px;font-weight:500;margin-right:4px}
+.an-head{font-family:var(--mono);font-size:14.5px}.an-head i{margin-left:auto;font-style:normal;font-size:12px;color:var(--muted)}
+.an-tags em{font-style:normal;font-family:var(--mono);font-size:11.5px;border:1px solid var(--line);padding:2px 8px;border-radius:2px;color:var(--muted)}
+.an-tags em.hot{border-color:var(--accent);color:var(--accent)}
+.an-tabs{font-size:13px;color:var(--muted);gap:22px!important}.an-tabs>span{display:inline-flex;align-items:center}.an-tabs .on{color:var(--ink);font-weight:700;box-shadow:0 13px 0 -11px var(--ink)}
+.anat .an-body{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:0;padding:0;border-bottom:0;align-items:stretch}
+.an-card{padding:16px;display:grid;gap:9px;align-content:start;border-right:1px solid var(--line)}
+.an-card u{display:block;height:8px;background:var(--line);border-radius:1px;text-decoration:none}.an-card u.s{width:62%}
+.an-card small,.an-side small{font-size:12px;color:var(--muted)}
+.an-side{display:grid;align-content:start}.an-side>div{padding:12px 16px;border-bottom:1px solid var(--line);display:grid;gap:2px}
+.an-side>div:last-child{border-bottom:0}.an-side b{font-size:13px;font-weight:500}
+.an-side .btn{font-family:var(--mono);font-size:12px;color:var(--accent)}
+@media (max-width:520px){.anat .an-body{grid-template-columns:minmax(0,1fr)}.an-card{border-right:0;border-bottom:1px solid var(--line)}}
 .tablebox{overflow-x:auto;margin:0 0 16px}
 table{border-collapse:collapse;width:100%;min-width:640px;font-size:14.5px}
 th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
@@ -148,6 +162,12 @@ def blocks(lines):
         ln = lines[i]
         if not ln.strip():
             i += 1
+        elif ln.strip() == "<!--html":
+            j = i + 1
+            while j < len(lines) and lines[j].strip() != "html-->":
+                j += 1
+            out.append("\n".join(lines[i + 1:j]))
+            i = j + 1
         elif ln.startswith(">"):
             q = []
             while i < len(lines) and lines[i].startswith(">"):
@@ -173,7 +193,7 @@ def blocks(lines):
             out.append(h + "</li>" + "</ul></li>" * depth + "</ul>")
         else:
             p = []
-            while i < len(lines) and lines[i].strip() and not re.match(r"(>|\||\s*- )", lines[i]):
+            while i < len(lines) and lines[i].strip() and not re.match(r"(>|\||\s*- |<!--html)", lines[i]):
                 p.append(lines[i].strip())
                 i += 1
             out.append(f"<p>{inline(' '.join(p))}</p>")
@@ -234,9 +254,10 @@ def item(title, lines):
 
 
 def section(title, lines, sid):
-    if title in ("이번 주 한눈에", "구성 한눈에"):
+    first = next((l for l in lines if l.strip()), "")
+    if title.endswith("한눈에"):
         body = glance(lines, title == "이번 주 한눈에")
-    elif title in ("이번 주 해볼 것", "설치 순서"):
+    elif first.startswith("|"):
         body = todo(lines)
     else:
         parts, cur = [], [None, []]
@@ -286,22 +307,23 @@ def parse_report(src):
             "span": span, "strip": strip, "head": head.rstrip(".") or f"{week} 리포트", "dek": dek}
 
 
-def parse_stack(src):
+def parse_doc(src, vid, name):
     pre, secs = split_doc(src)
     meta, rest = {}, []
     for l in pre:
-        m = re.match(r"(갱신|사양|헤드라인|요약):\s*(.*)", l)
+        m = re.match(r"(이름|기호|갱신|사양|헤드라인|요약):\s*(.*)", l)
         if m:
             meta[m.group(1)] = m.group(2)
         else:
             rest.append(l)
+    name = meta.get("이름", name)
     vram = re.search(r"(\d+)GB", meta.get("사양", ""))
-    strip = ["내 PC 구성", f'갱신 <b>{meta.get("갱신", "")}</b>'] + [html.escape(x.strip()) for x in meta.get("사양", "").split("·")]
-    return {"id": "my-pc", "num": vram.group(1) if vram else "PC", "secs": secs, "pre": rest, "span": "",
-            "strip": strip, "head": meta.get("헤드라인", "내 PC 구성"), "dek": meta.get("요약", "")}
+    strip = [name, f'갱신 <b>{meta.get("갱신", "")}</b>'] + [html.escape(x.strip()) for x in meta.get("사양", "").split("·")]
+    return {"id": vid, "name": name, "num": meta.get("기호") or (vram.group(1) if vram else ""), "secs": secs, "pre": rest,
+            "span": "", "strip": strip, "head": meta.get("헤드라인", name), "dek": meta.get("요약", "")}
 
 
-def issue(w, weeks, stack, hidden):
+def issue(w, weeks, extras, hidden):
     prefix = w["id"].lower() + "-"
     rail = ""
     for i, (t, ls) in enumerate(w["secs"]):
@@ -309,7 +331,7 @@ def issue(w, weeks, stack, hidden):
         rail += f'<a href="#{w["id"]}" data-go="{prefix}{i}"><span>{html.escape(SHORT.get(t, t))}</span><i>{n or ""}</i></a>'
     rail += f'<a href="#{w["id"]}" data-go="{prefix}archive"><span>지난 호</span><i>{len(weeks)}</i></a>'
     cur = ' class="{}cur" aria-current="page"'
-    chips = f'<a href="#{stack["id"]}"{cur.format("pc ") if stack is w else " class=pc"}>내 PC 구성</a>' if stack else ""
+    chips = "".join(f'<a href="#{o["id"]}"{cur.format("") if o is w else ""}>{html.escape(o["name"])}</a>' for o in extras)
     chips += "<span>호</span>" + "".join(f'<a href="#{o["id"]}"{cur.format("") if o is w else ""}>W{o["num"]}</a>' for o in weeks)
     back = "".join(f'<a class="back{" cur" if o is w else ""}" href="#{o["id"]}"><b>{o["id"]}<small>{o["span"]}</small></b><strong>{inline(o["head"])}</strong></a>' for o in weeks)
     key = f'<aside class="key">{blocks(w["pre"])}</aside>' if any(l.strip() for l in w["pre"]) else ""
@@ -337,17 +359,18 @@ def main():
     files = sorted((p for p in root.glob("*.md") if re.fullmatch(r"\d{4}-W\d{2}", p.stem)), reverse=True)
     weeks = [parse_report(p) for p in files]
     sp = root.parent / "stack.md"
-    stack = parse_stack(sp) if sp.exists() else None
-    views = weeks + ([stack] if stack else [])
+    extras = [parse_doc(sp, "my-pc", "내 PC 구성")] if sp.exists() else []
+    extras += [parse_doc(g, "guide-" + g.stem, g.stem) for g in sorted((root.parent / "guides").glob("*.md"))]
+    views = weeks + extras
     page = f"""<title>주간 트렌드 리포트</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
 <style>{CSS}</style>
-{"".join(issue(w, weeks, stack, i > 0) for i, w in enumerate(views))}
+{"".join(issue(w, weeks, extras, i > 0) for i, w in enumerate(views))}
 <script>{JS}</script>
 """
     Path(sys.argv[2]).write_text(page)
-    print(f"{len(weeks)}개 호: {', '.join(w['id'] for w in weeks)}" + (" + 내 PC 구성" if stack else ""))
+    print(f"{len(weeks)}개 호: {', '.join(w['id'] for w in weeks)}" + "".join(" + " + e["name"] for e in extras))
 
 
 if __name__ == "__main__":
