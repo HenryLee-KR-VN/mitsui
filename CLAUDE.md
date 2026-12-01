@@ -43,3 +43,10 @@
 2. PR의 변경 파일이 `reports/`, `README.md`, `sources.json`뿐이면 squash 병합한다. 그 밖의 파일이 섞였으면 병합하지 않고 이유를 남긴다.
 3. `python3 scripts/render.py reports/YYYY-Www.md <출력>.html`로 페이지를 만들어 아티팩트 https://claude.ai/artifact/YcPzfDjVNkBXCjdiMLQb7B 를 같은 주소로 갱신한다 (label은 `YYYY-Www`). 독자는 저장소가 아니라 이 페이지로 리포트를 읽는다.
 4. 마지막 메시지에 "이번 주 한눈에"와 "해볼 것"을 요약하고 아티팩트 링크를 붙인다.
+
+## 디자인 (페이지·시각 산출물)
+
+- 독자는 디자인 완성도에 민감하다. 획일적인 AI 스타일(크림 배경+세리프+테라코타, 보라-파랑 그라데이션, 모두 같은 둥근 카드, 이모지 섹션 표시)을 쓰지 않는다.
+- 리포트 페이지의 디자인은 `scripts/render.py`에 있다. 코발트 슬레이트 헤더(그 주의 논지가 헤드라인, 주차 숫자가 그래픽), 날짜 여백 + 라벨 행 구조, Hahmlet / IBM Plex Sans KR / IBM Plex Mono 조합을 유지한다.
+- 디자인을 고칠 때는 데스크톱·모바일, 라이트·다크를 실제로 렌더링해 눈으로 확인한 뒤 게시한다.
+- Taste Skill, Impeccable, UI/UX Pro Max, Frontend Design 스킬이 세션에 설치돼 있으면 시각 작업 전에 불러온다.
