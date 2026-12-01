@@ -1,23 +1,62 @@
 {
   "huggingface": {
     "limit": 15,
-    "pipeline_tags": ["", "text-generation", "text-to-video", "image-to-video", "text-to-image", "image-to-3d", "text-to-3d", "text-to-speech"]
+    "pipeline_tags": [
+      "",
+      "text-generation",
+      "text-to-video",
+      "image-to-video",
+      "text-to-image",
+      "image-to-3d",
+      "text-to-3d",
+      "text-to-speech"
+    ]
   },
   "reddit": {
     "limit": 15,
-    "subreddits": ["LocalLLaMA", "comfyui", "StableDiffusion", "aivideo", "GaussianSplatting", "blender", "unrealengine", "robotics"]
+    "subreddits": [
+      "LocalLLaMA",
+      "comfyui",
+      "StableDiffusion",
+      "aivideo",
+      "GaussianSplatting",
+      "blender",
+      "unrealengine",
+      "robotics"
+    ]
   },
-  "civitai": { "limit": 15 },
+  "civitai": {
+    "limit": 15
+  },
   "rss": [
-    { "name": "NVIDIA Developer Blog", "url": "https://developer.nvidia.com/blog/feed/" },
-    { "name": "NVIDIA Blog", "url": "https://blogs.nvidia.com/feed/" },
-    { "name": "GeekNews", "url": "https://news.hada.io/rss/news" },
-    { "name": "TLDR AI", "url": "https://tldr.tech/api/rss/ai" },
-    { "name": "Hugging Face Blog", "url": "https://huggingface.co/blog/feed.xml" },
-    { "name": "ComfyUI Blog", "url": "https://blog.comfy.org/feed" },
-    { "name": "Unreal Engine Feed", "url": "https://www.unrealengine.com/en-US/rss" },
-    { "name": "Blender Developers Blog", "url": "https://code.blender.org/feed/" },
-    { "name": "Radiance Fields", "url": "https://radiancefields.com/rss.xml" }
+    {
+      "name": "NVIDIA Developer Blog",
+      "url": "https://developer.nvidia.com/blog/feed/"
+    },
+    {
+      "name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/feed/"
+    },
+    {
+      "name": "GeekNews",
+      "url": "https://news.hada.io/rss/news"
+    },
+    {
+      "name": "TLDR AI",
+      "url": "https://tldr.tech/api/rss/ai"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+      "name": "ComfyUI Blog",
+      "url": "https://blog.comfy.org/feed"
+    },
+    {
+      "name": "Blender Developers Blog",
+      "url": "https://code.blender.org/feed/"
+    }
   ],
   "arxiv": {
     "limit": 12,
@@ -46,6 +85,17 @@
   "hackernews": {
     "min_points": 80,
     "limit": 10,
-    "queries": ["video model", "ComfyUI", "gaussian splatting", "digital twin", "Omniverse", "local LLM", "open weights", "3D generation", "AI animation", "world model"]
+    "queries": [
+      "video model",
+      "ComfyUI",
+      "gaussian splatting",
+      "digital twin",
+      "Omniverse",
+      "local LLM",
+      "open weights",
+      "3D generation",
+      "AI animation",
+      "world model"
+    ]
   }
 }
