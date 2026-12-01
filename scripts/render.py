@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""리포트 마크다운을 아티팩트용 HTML 페이지로 변환. 사용: render.py reports/2026-W49.md out.html"""
+"""reports/ 의 모든 주차 리포트를 한 페이지(주차 전환 + 지난 호 목록)로 변환. 사용: render.py reports out.html"""
 import html, re, sys
 from pathlib import Path
 
@@ -30,6 +30,19 @@ code{font-family:var(--mono);font-size:.86em;background:var(--tint);padding:1px 
 .strip{display:flex;flex-wrap:wrap;gap:6px 28px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--slate-dim);padding-bottom:14px;border-bottom:1px solid var(--slate-dim)}
 .strip b{font-weight:500;color:var(--slate-ink)}
 .strip a{color:var(--slate-ink)}
+.weeks{display:flex;gap:6px;overflow-x:auto;padding:14px 0 0;font-family:var(--mono);font-size:12.5px;scrollbar-width:none}
+.weeks a{flex:none;color:var(--slate-dim);text-decoration:none;border:1px solid var(--slate-dim);padding:2px 10px;border-radius:2px;font-variant-numeric:tabular-nums}
+.weeks a:hover{color:var(--slate-ink);border-color:var(--slate-ink)}
+.weeks a.cur{background:var(--slate-ink);color:var(--slate);border-color:var(--slate-ink);font-weight:500}
+.weeks span{flex:none;color:var(--slate-dim);padding:3px 8px 0 0;letter-spacing:.08em}
+.back{display:grid;grid-template-columns:118px minmax(0,1fr);gap:0 24px;padding:14px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+h2+.back{border-top:0}
+.back b{font-family:var(--mono);font-weight:500;font-size:13px;color:var(--accent);padding-top:3px}
+.back b small{display:block;font-weight:400;font-size:11.5px;color:var(--muted)}
+.back strong{font-family:var(--display);font-weight:800;font-size:19px;line-height:1.35}
+.back:hover strong{color:var(--accent)}
+.back.cur strong::after{content:"지금 보는 호";font-family:var(--mono);font-weight:400;font-size:11px;color:var(--muted);margin-left:10px;vertical-align:2px}
+@media (max-width:560px){.back{grid-template-columns:minmax(0,1fr)}.back b small{display:inline;margin-left:8px}}
 .lead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 40px;align-items:end;padding-top:28px}
 .lead h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,6.4vw,76px);line-height:1.12;letter-spacing:-.02em;margin:0;text-wrap:balance}
 .lead .dek{grid-column:1;font-size:clamp(16px,1.6vw,19px);line-height:1.7;max-width:58ch;margin:14px 0 0;color:var(--slate-ink)}
@@ -96,9 +109,16 @@ footer{margin-top:64px;padding-top:14px;border-top:2px solid var(--ink);font-fam
 """
 
 JS = """
-(function(){var links=[].slice.call(document.querySelectorAll('.rail a'));if(!('IntersectionObserver' in window))return;
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-20% 0px -70% 0px'});
-[].forEach.call(document.querySelectorAll('main section[id]'),function(s){io.observe(s)})})();
+(function(){var issues=[].slice.call(document.querySelectorAll('.issue'));
+function show(){var id=location.hash.slice(1),hit=issues.filter(function(x){return x.id===id})[0]||issues[0];
+issues.forEach(function(x){x.hidden=x!==hit});window.scrollTo(0,0)}
+window.addEventListener('hashchange',show);show();
+document.addEventListener('click',function(e){var a=e.target.closest('[data-go]');if(!a)return;e.preventDefault();
+var t=document.getElementById(a.getAttribute('data-go'));if(t)t.scrollIntoView()});
+if(!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;
+[].forEach.call(e.target.closest('.issue').querySelectorAll('.rail a'),function(a){a.classList.toggle('on',a.getAttribute('data-go')===e.target.id)})})},{rootMargin:'-20% 0px -70% 0px'});
+[].forEach.call(document.querySelectorAll('main section[id]'),function(x){io.observe(x)})})();
 """
 
 
@@ -211,8 +231,8 @@ def item(title, lines):
     return f'<article class="item"><div class="when">{inline(when)}</div><div><h3>{inline(name)}</h3>{body}</div></article>'
 
 
-def section(title, lines):
-    sid = IDS.get(title, "")
+def section(title, lines, prefix):
+    sid = prefix + IDS.get(title, "x")
     if title == "이번 주 한눈에":
         body = glance(lines)
     elif title == "이번 주 해볼 것":
@@ -235,11 +255,9 @@ def section(title, lines):
     return f'<section id="{sid}"><h2>{inline(title)}</h2>{body}</section>'
 
 
-def main():
-    src = Path(sys.argv[1])
+def parse(src):
     lines = src.read_text().splitlines()
     week = src.stem
-    num = week.split("W")[-1]
     secs, cur, pre = [], None, []
     for l in lines:
         if l.startswith("## "):
@@ -250,36 +268,55 @@ def main():
         elif not l.startswith("# "):
             pre.append(l)
     period = next((l for l in pre if l.startswith("기간:")), "")
-    pre = [l for l in pre if l != period]
     dates = re.search(r"기간:\s*([\d-]+)\s*~\s*([\d-]+)", period)
-    span = f"{dates.group(1)} → {dates.group(2)}" if dates else ""
     raw = re.search(r"\[[^\]]+\]\(([^)]+)\)", period)
-    raw_link = f'<a href="{REPO + raw.group(1).replace("../", "")}" target="_blank" rel="noopener">원자료</a>' if raw else ""
     first = next((l for t, ls in secs if t == "이번 주 한눈에" for l in ls if l.startswith("- ")), "- ")
     head, dek = split_lead(first[2:])
-    counts = {t: sum(1 for l in ls if l.startswith("### ")) for t, ls in secs}
-    total = sum(counts.values())
-    rail = "".join(f'<a href="#{IDS[t]}"><span>{SHORT[t]}</span><i>{counts[t] or ""}</i></a>' for t, _ in secs if t in IDS)
-    key = f'<aside class="key">{blocks(pre)}</aside>' if any(l.strip() for l in pre) else ""
-    page = f"""<title>주간 트렌드 리포트</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
-<style>{CSS}</style>
+    return {"week": week, "num": week.split("W")[-1], "secs": secs, "pre": [l for l in pre if l != period],
+            "span": f"{dates.group(1)} → {dates.group(2)}" if dates else "",
+            "raw": REPO + raw.group(1).replace("../", "") if raw else "",
+            "head": head.rstrip(".") or f"{week} 리포트", "dek": dek}
+
+
+def issue(w, all_weeks, hidden):
+    prefix = "w" + w["week"].replace("-W", "-") + "-"
+    counts = {t: sum(1 for l in ls if l.startswith("### ")) for t, ls in w["secs"]}
+    rail = "".join(f'<a href="#{w["week"]}" data-go="{prefix}{IDS[t]}"><span>{SHORT[t]}</span><i>{counts[t] or ""}</i></a>' for t, _ in w["secs"] if t in IDS)
+    rail += f'<a href="#{w["week"]}" data-go="{prefix}archive"><span>지난 호</span><i>{len(all_weeks)}</i></a>'
+    chips = "".join(f'<a href="#{o["week"]}"{" class=cur aria-current=page" if o is w else ""}>W{o["num"]}</a>' for o in all_weeks)
+    back = "".join(f'<a class="back{" cur" if o is w else ""}" href="#{o["week"]}"><b>{o["week"]}<small>{o["span"]}</small></b><strong>{inline(o["head"])}</strong></a>' for o in all_weeks)
+    key = f'<aside class="key">{blocks(w["pre"])}</aside>' if any(l.strip() for l in w["pre"]) else ""
+    raw = f'<span><a href="{w["raw"]}" target="_blank" rel="noopener">원자료</a></span>' if w["raw"] else ""
+    return f"""<div class="issue" id="{w["week"]}"{" hidden" if hidden else ""}>
 <header class="slate"><div class="gut">
-<div class="strip"><span>주간 트렌드 리포트</span><span><b>{week}</b></span><span>{span}</span><span>항목 <b>{total}</b></span><span>{raw_link}</span></div>
-<div class="lead"><h1>{inline(head.rstrip("."))}</h1><div class="wk" aria-hidden="true">{num}</div><p class="dek">{inline(dek)}</p></div>
+<div class="strip"><span>주간 트렌드 리포트</span><span><b>{w["week"]}</b></span><span>{w["span"]}</span><span>항목 <b>{sum(counts.values())}</b></span>{raw}</div>
+<div class="lead"><h1>{inline(w["head"])}</h1><div class="wk" aria-hidden="true">{w["num"]}</div><p class="dek">{inline(w["dek"])}</p></div>
+<nav class="weeks" aria-label="주차 선택"><span>호</span>{chips}</nav>
 </div></header>
 <div class="gut shell">
 <nav class="rail" aria-label="목차">{rail}</nav>
 <main>
 {key}
-{"".join(section(t, ls) for t, ls in secs)}
-<footer>지난 호 · 수집 원자료 — <a href="https://github.com/HenryLee-KR-VN/mitsui" target="_blank" rel="noopener">github.com/HenryLee-KR-VN/mitsui</a></footer>
+{"".join(section(t, ls, prefix) for t, ls in w["secs"])}
+<section id="{prefix}archive"><h2>지난 호</h2>{back}</section>
+<footer>수집 원자료 · 원문 — <a href="https://github.com/HenryLee-KR-VN/mitsui" target="_blank" rel="noopener">github.com/HenryLee-KR-VN/mitsui</a></footer>
 </main>
 </div>
+</div>"""
+
+
+def main():
+    files = sorted((p for p in Path(sys.argv[1]).glob("*.md") if re.fullmatch(r"\d{4}-W\d{2}", p.stem)), reverse=True)
+    weeks = [parse(p) for p in files]
+    page = f"""<title>주간 트렌드 리포트</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>{CSS}</style>
+{"".join(issue(w, weeks, i > 0) for i, w in enumerate(weeks))}
 <script>{JS}</script>
 """
     Path(sys.argv[2]).write_text(page)
+    print(f"{len(weeks)}개 호: {', '.join(w['week'] for w in weeks)}")
 
 
 if __name__ == "__main__":
