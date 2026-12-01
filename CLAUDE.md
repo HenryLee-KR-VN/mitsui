@@ -41,4 +41,5 @@
 
 1. 리포트 커밋을 세션의 작업 브랜치에 푸시하고 `main` 대상 PR을 만든다 (제목 `report: YYYY-Www`).
 2. PR의 변경 파일이 `reports/`, `README.md`, `sources.json`뿐이면 squash 병합한다. 그 밖의 파일이 섞였으면 병합하지 않고 이유를 남긴다.
-3. 마지막 메시지에 "이번 주 한눈에"와 "해볼 것"을 요약하고 리포트 링크를 붙인다.
+3. `python3 scripts/render.py reports/YYYY-Www.md <출력>.html`로 페이지를 만들어 아티팩트 https://claude.ai/artifact/YcPzfDjVNkBXCjdiMLQb7B 를 같은 주소로 갱신한다 (label은 `YYYY-Www`). 독자는 저장소가 아니라 이 페이지로 리포트를 읽는다.
+4. 마지막 메시지에 "이번 주 한눈에"와 "해볼 것"을 요약하고 아티팩트 링크를 붙인다.
