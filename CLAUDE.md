@@ -40,7 +40,7 @@
 ## 전달 (예약 작업으로 실행될 때)
 
 1. 리포트 커밋을 세션의 작업 브랜치에 푸시하고 `main` 대상 PR을 만든다 (제목 `report: YYYY-Www`).
-2. PR의 변경 파일이 `reports/`, `README.md`, `sources.json`뿐이면 squash 병합한다. 그 밖의 파일이 섞였으면 병합하지 않고 이유를 남긴다.
+2. PR을 squash 병합한다.
 3. `python3 scripts/render.py reports <출력>.html`로 모든 주차가 누적된 페이지(최신호가 첫 화면, 주차 전환과 "지난 호" 목록 포함)를 만들어 아티팩트 https://claude.ai/artifact/YcPzfDjVNkBXCjdiMLQb7B 를 같은 주소로 갱신한다 (label은 `YYYY-Www`). 독자는 저장소가 아니라 이 페이지로 리포트를 읽는다.
 4. 마지막 메시지에 "이번 주 한눈에"와 "해볼 것"을 요약하고 아티팩트 링크를 붙인다.
 
@@ -50,3 +50,8 @@
 - 리포트 페이지의 디자인은 `scripts/render.py`에 있다. 코발트 슬레이트 헤더(그 주의 논지가 헤드라인, 주차 숫자가 그래픽), 날짜 여백 + 라벨 행 구조, Hahmlet / IBM Plex Sans KR / IBM Plex Mono 조합을 유지한다.
 - 디자인을 고칠 때는 데스크톱·모바일, 라이트·다크를 실제로 렌더링해 눈으로 확인한 뒤 게시한다.
 - Taste Skill, Impeccable, UI/UX Pro Max, Frontend Design 스킬이 세션에 설치돼 있으면 시각 작업 전에 불러온다.
+
+## 병합 권한
+
+- 저장소 소유자가 2026-12-01에 승인: 이 저장소에서 Claude가 직접 만든 PR은 묻지 않고 `main`에 squash 병합한다. 소유자는 병합 방법을 모르므로 병합을 부탁하지 않는다.
+- 다른 사람이 만든 PR, 그리고 삭제·기록 재작성 같은 되돌리기 어려운 변경에는 적용하지 않는다.
