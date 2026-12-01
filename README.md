@@ -1,0 +1,31 @@
+# 주간 AI·3D·디지털 트윈 트렌드 리서처
+
+AI 시네마/광고/애니메이션, 3D, 디지털 트윈, 로컬 AI 모델의 새 소식을 매주 조사해 한국어 리포트로 남깁니다.
+
+## 리포트
+
+<!-- 최신 리포트가 위로 오게 추가 -->
+- 아직 없음
+
+## 동작 방식
+
+1. **수집** — GitHub Actions `weekly-collect`가 매주 월요일 05:17(KST)에 `scripts/collect.py`를 실행해 1차 소스를 `data/YYYY-Www.md`(읽기용)와 `.json`으로 커밋합니다.
+2. **리서치** — Claude 예약 작업이 원자료를 읽고 웹 검색으로 보강해 `reports/YYYY-Www.md`를 씁니다. 지침은 [CLAUDE.md](CLAUDE.md), 형식은 [reports/TEMPLATE.md](reports/TEMPLATE.md).
+
+## 수집 소스 (`sources.json`)
+
+| 분야 | 소스 |
+|---|---|
+| 로컬 AI 모델 | Hugging Face Trending(전체·태스크별·Spaces), r/LocalLLaMA |
+| AI 영상·이미지 | r/comfyui, r/StableDiffusion, r/aivideo, Civitai 주간 상위, ComfyUI Blog |
+| 3D | r/GaussianSplatting, r/blender, r/unrealengine, Blender Developers Blog |
+| 디지털 트윈·피지컬 AI | NVIDIA Developer Blog, NVIDIA Blog, r/robotics |
+| 큐레이션 | GeekNews, TLDR AI, Hacker News |
+| 논문·코드 | arXiv 키워드 검색, GitHub 신규 인기 저장소 |
+
+소스를 추가·삭제하려면 `sources.json`만 고치면 됩니다. 수동 실행은 Actions 탭에서 `weekly-collect` → Run workflow, 또는 로컬에서 `python scripts/collect.py`.
+
+## 알려진 한계
+
+- Reddit은 GitHub Actions IP를 차단(HTTP 429)해 자동 수집이 되지 않습니다. 원자료의 `수집 실패` 항목으로 남고, 리서치 단계에서 웹 검색으로 대체 조사합니다.
+- X(트위터)는 수집 대상이 아니며 리서치 단계에서 검색으로 다룹니다.
