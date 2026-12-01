@@ -1,0 +1,211 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.hfd{display:grid;gap:var(--cds-gap-xl);max-width:980px;color:var(--color-fg);font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-body);line-height:1.6;word-break:keep-all}
+.hfd h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.25;margin:0}
+.hfd h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-xs)}
+.hfd p{margin:0}
+.hfd-take{font-size:var(--cds-font-size-heading);line-height:1.55;max-width:44em}
+.hfd-take b{font-weight:var(--cds-font-weight-medium)}
+.hfd-meta,.hfd-note{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.hfd-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:grid;gap:var(--cds-gap-md);min-width:0}
+.hfd-head{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm) var(--cds-gap-md);align-items:end;justify-content:space-between}
+.hfd-legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.hfd-legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.hfd-bars{position:relative;display:grid;gap:6px;min-height:420px;align-content:start}
+.hfd-row{display:grid;grid-template-columns:1.6em minmax(0,15em) minmax(40px,1fr) 4.6em;gap:10px;align-items:center;font-size:var(--cds-font-size-caption)}
+.hfd-row .rk{color:var(--color-fg-muted);font-variant-numeric:tabular-nums;text-align:right}
+.hfd-row .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--color-fg);text-decoration:none}
+.hfd-row a.nm:hover{text-decoration:underline}
+.hfd-row .tr{height:16px;border-radius:2px}
+.hfd-row .tr span{display:block;height:100%;border-radius:2px;min-width:2px}
+.hfd-row .vl{font-variant-numeric:tabular-nums;text-align:right}
+.hfd-fresh{display:grid;gap:8px;min-height:250px;align-content:start}
+.hfd-fresh .hfd-row{grid-template-columns:minmax(0,8em) minmax(40px,1fr) 5.4em}
+.hfd-tip{position:absolute;z-index:2;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:8px 10px;font-size:var(--cds-font-size-caption);line-height:1.5;max-width:260px}
+.hfd-tip small{display:block;color:var(--cds-text-secondary)}
+.hfd-tw{overflow-x:auto}
+.hfd table{border-collapse:collapse;width:100%;min-width:620px;font-size:var(--cds-font-size-caption)}
+.hfd th,.hfd td{text-align:left;padding:7px 12px 7px 0;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.hfd th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.hfd td.n,.hfd th.n{text-align:right;font-variant-numeric:tabular-nums}
+.hfd td a{color:var(--color-fg)}
+.hfd-how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--cds-gap-lg)}
+.hfd-how b{display:block;font-weight:var(--cds-font-weight-medium);margin-bottom:2px}
+.hfd-how p{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.hfd-err{color:var(--color-bad);font-size:var(--cds-font-size-caption)}
+@media (max-width:520px){.hfd-row{grid-template-columns:1.4em minmax(0,1fr) 4.2em}.hfd-row .tr{grid-column:1/-1;height:8px}.hfd-fresh .hfd-row{grid-template-columns:minmax(0,1fr) 5.4em}}
+</style>
+<div class="hfd" lang="ko">
+  <header id="top" style="display:grid;gap:var(--cds-gap-sm)">
+    <h1 id="title">허깅페이스 트렌드</h1>
+    <p class="hfd-take" id="takeaway">지금 전체 1위는 <b class="dash-skeleton" data-draw="top-name" data-source="hf" data-field="model" data-where="id=all-1">—</b>(좋아요 <b class="dash-skeleton" data-draw="top-likes" data-source="hf" data-field="likes" data-where="id=all-1">—</b>)이고, 새 모델은 <b class="dash-skeleton" data-draw="hot-task" data-source="fresh">—</b> 분야에 가장 많이 올라왔다. 이 분야 상위 <span data-draw="hot-total" data-source="fresh">—</span>개 중 <b class="dash-skeleton" data-draw="hot-n" data-source="fresh">—</b>개가 최근 <span data-draw="newdays-a">—</span>일 안에 올라왔다.</p>
+    <p class="hfd-meta">허깅페이스 Trending 순위를 분야별 상위 15개씩 모은 것이다. 수집 주차 <span data-draw="week" data-source="hf" data-field="week" data-row="0">—</span>. 매주 월요일 새 수집분으로 바뀐다.</p>
+  </header>
+
+  <section class="hfd-card" id="ranking">
+    <div class="hfd-head">
+      <div>
+        <h2 id="ranking-title">분야별 Trending 순위</h2>
+        <p class="hfd-note">막대는 좋아요 수다. 올라온 지 얼마 안 됐는데 막대가 길면 지금 주목받는 모델이다.</p>
+      </div>
+      <select class="dash-select" id="task-select" data-draw="task" aria-label="분야 선택" data-source="hf"></select>
+    </div>
+    <div class="hfd-legend"><span><i id="lg-new"></i>최근 <span data-draw="newdays-b">—</span>일 안에 올라옴</span><span><i id="lg-old"></i>그보다 오래됨</span></div>
+    <div class="hfd-bars dash-skeleton" id="bars" data-draw="bars" data-source="hf"></div>
+  </section>
+
+  <section class="hfd-card" id="freshness">
+    <div>
+      <h2 id="freshness-title">어느 분야가 지금 움직이나</h2>
+      <p class="hfd-note">분야별 상위 목록에서 최근 <span data-draw="newdays-c">—</span>일 안에 올라온 모델의 수다. 많을수록 그 분야에 새 모델이 몰리고 있다는 뜻이다.</p>
+    </div>
+    <div class="hfd-fresh dash-skeleton" id="fresh" data-draw="fresh" data-source="fresh"></div>
+  </section>
+
+  <section class="hfd-card" id="detail">
+    <div>
+      <h2 id="detail-title">선택한 분야의 목록</h2>
+      <p class="hfd-note">모델 이름을 누르면 허깅페이스의 모델 페이지가 열린다. 다운로드 수는 지난 한 달 기준이고, 데모(Spaces)에는 없다.</p>
+    </div>
+    <div class="hfd-tw">
+      <table id="detail-table" data-source="hf" data-row-key="id">
+        <thead><tr><th data-field="rank" class="n">순위</th><th data-field="model">모델</th><th data-field="org">올린 곳</th><th data-field="created">올라온 날</th><th data-field="likes" class="n">좋아요</th><th data-field="downloads" class="n">다운로드</th></tr></thead>
+        <tbody data-draw="table"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="howto" style="display:grid;gap:var(--cds-gap-md)">
+    <h2 id="howto-title">이 숫자를 읽는 법</h2>
+    <div class="hfd-how">
+      <div><b>좋아요 (♥)</b><p>사용자가 누른 관심 표시다. 누적 수치라 오래된 모델일수록 유리하다. 올라온 날과 함께 봐야 한다.</p></div>
+      <div><b>다운로드</b><p>지난 한 달 동안 받은 횟수다. 좋아요는 많은데 다운로드가 0이면 아직 파일이 공개되지 않았거나 접근 신청이 필요한 모델일 수 있다.</p></div>
+      <div><b>올라온 날</b><p>저장소가 만들어진 날이다. 실제 공개일과 며칠 다를 수 있다.</p></div>
+      <div><b>올린 곳</b><p>원 제작사인지, 다른 사람이 양자화하거나 고쳐서 다시 올린 것인지 구분한다. 이름 끝의 GGUF, fp8은 용량을 줄인 버전이다.</p></div>
+      <div><b>받기 전에</b><p>순위는 인기일 뿐이다. 라이선스, 파일 크기(VRAM 16GB에 들어가는지), ComfyUI 지원 여부는 모델 페이지에서 직접 확인한다.</p></div>
+    </div>
+  </section>
+</div>
+<script>
+window.HFD = {task: 'all', NEW_DAYS: 30};
+dash.calc('fresh', {
+  inputs: ['hf'],
+  title: '분야별 신규 모델 수',
+  description: '분야별 상위 목록 중 최근 30일 안에 올라온 모델의 수',
+  fn: (hf) => {
+    const days = window.HFD.NEW_DAYS, by = new Map();
+    for (const r of hf) {
+      if (r.task === 'all') continue;
+      if (!by.has(r.task)) by.set(r.task, {task: r.task, task_ko: r.task_ko, fresh: 0, total: 0});
+      const g = by.get(r.task);
+      g.total += 1;
+      if (r.age_days != null && +r.age_days <= days) g.fresh += 1;
+    }
+    return [...by.values()].sort((a, b) => b.fresh - a.fresh || a.task.localeCompare(b.task));
+  }
+});
+</script>
+<script>
+(() => {
+  const S = window.HFD, fmt = d3.format(','), C0 = dash.colors[0], MUTED = 'var(--cds-chart-muted)';
+  const enc = (v) => encodeURIComponent(String(v));
+  const safe = (u) => typeof u === 'string' && (u.startsWith('https://') || u.startsWith('http://'));
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const isNew = (r) => r.age_days != null && +r.age_days <= S.NEW_DAYS;
+  const state = (node, src) => { node.classList.toggle('dash-skeleton', src.status === 'loading'); return src.status === 'ok'; };
+  const fail = (node, src, what) => { node.replaceChildren(src.status === 'error' ? el('p', 'hfd-err', what + '을(를) 불러오지 못했습니다.') : document.createTextNode('')); };
+  const rowsFor = (hf) => hf.data.filter((r) => r.task === S.task).sort((a, b) => a.rank - b.rank);
+
+  dash.onData(() => {
+    document.querySelectorAll('#lg-new').forEach((n) => { n.style.background = C0; });
+    document.querySelectorAll('#lg-old').forEach((n) => { n.style.background = MUTED; });
+  });
+
+  for (const k of ['a', 'b', 'c']) dash.draw('newdays-' + k, (n) => { n.textContent = String(S.NEW_DAYS); });
+
+  const one = (name, src, pick) => dash.draw(name, (n) => {
+    const d = dash.data(src);
+    n.textContent = state(n, d) ? pick(d.data) : '—';
+  });
+  one('top-name', 'hf', (rows) => { const r = rows.find((x) => x.id === 'all-1'); return r ? r.model : '—'; });
+  one('top-likes', 'hf', (rows) => { const r = rows.find((x) => x.id === 'all-1'); return r ? fmt(r.likes) : '—'; });
+  one('week', 'hf', (rows) => rows.length ? rows[0].week : '—');
+  const hot = (name, field, f) => dash.draw(name, (n) => {
+    const d = dash.data('fresh'), r = d.status === 'ok' && d.data && d.data[0];
+    state(n, d);
+    n.textContent = r ? f(r[field]) : '—';
+    if (r) { n.setAttribute('data-field', field); n.setAttribute('data-where', 'task=' + enc(r.task)); }
+  });
+  hot('hot-task', 'task_ko', String); hot('hot-n', 'fresh', String); hot('hot-total', 'total', String);
+
+  dash.draw('task', (sel) => {
+    const d = dash.data('hf'), seen = new Map();
+    if (d.status === 'ok') for (const r of d.data) if (!seen.has(r.task)) seen.set(r.task, r.task_ko);
+    sel.replaceChildren(...[...seen].map(([v, t]) => new Option(t, v)));
+    if (seen.size && !seen.has(S.task)) S.task = [...seen.keys()][0];
+    sel.value = S.task;
+    sel.onchange = () => { S.task = sel.value; dash.draw('bars'); dash.draw('table'); };
+  });
+
+  dash.draw('bars', (box) => {
+    const d = dash.data('hf');
+    if (!state(box, d)) { fail(box, d, '순위'); return; }
+    const rows = rowsFor(d), max = d3.max(rows, (r) => +r.likes) || 1;
+    const tip = el('div', 'hfd-tip'); tip.hidden = true;
+    const out = rows.map((r) => {
+      const row = el('div', 'hfd-row');
+      const name = safe(r.url) ? Object.assign(el('a', 'nm', r.model), {href: r.url, target: '_blank', rel: 'noopener'}) : el('span', 'nm', r.model);
+      const tr = el('div', 'tr'), bar = el('span');
+      bar.style.width = (100 * r.likes / max) + '%';
+      bar.style.background = isNew(r) ? C0 : MUTED;
+      tr.append(bar);
+      const val = el('span', 'vl', fmt(r.likes));
+      val.setAttribute('data-source', 'hf'); val.setAttribute('data-field', 'likes'); val.setAttribute('data-where', 'id=' + enc(r.id));
+      row.append(el('span', 'rk', String(r.rank)), name, tr, val);
+      const show = (ev) => {
+        const b = box.getBoundingClientRect();
+        tip.replaceChildren(el('b', '', (r.org ? r.org + ' / ' : '') + r.model), el('small', '', '올라온 날 ' + (r.created || '알 수 없음') + (r.age_days != null ? ' · ' + r.age_days + '일 전' : '')), el('small', '', '좋아요 ' + fmt(r.likes) + (r.downloads != null ? ' · 다운로드 ' + fmt(r.downloads) : '')));
+        tip.hidden = false;
+        const x = Math.min(Math.max(ev.clientX - b.left + 12, 0), Math.max(b.width - tip.offsetWidth, 0));
+        tip.style.left = x + 'px'; tip.style.top = (ev.clientY - b.top + 14) + 'px';
+      };
+      row.addEventListener('pointermove', show);
+      row.addEventListener('pointerleave', () => { tip.hidden = true; });
+      return row;
+    });
+    box.replaceChildren(...out, tip);
+  });
+
+  dash.draw('fresh', (box) => {
+    const d = dash.data('fresh');
+    if (!state(box, d)) { fail(box, d, '분야별 신규 수'); return; }
+    const rows = d.data || [], max = d3.max(rows, (r) => r.total) || 1;
+    box.replaceChildren(...rows.map((r) => {
+      const row = el('div', 'hfd-row');
+      const tr = el('div', 'tr'), bar = el('span');
+      tr.style.background = 'var(--cds-chart-grid)';
+      bar.style.width = (100 * r.fresh / max) + '%'; bar.style.background = C0;
+      tr.append(bar);
+      const val = el('span', 'vl');
+      const n = el('span', '', String(r.fresh));
+      n.setAttribute('data-source', 'fresh'); n.setAttribute('data-field', 'fresh'); n.setAttribute('data-where', 'task=' + enc(r.task));
+      val.append(n, document.createTextNode(' / ' + r.total));
+      row.append(el('span', 'nm', r.task_ko), tr, val);
+      return row;
+    }));
+  });
+
+  dash.draw('table', (tb) => {
+    const d = dash.data('hf');
+    if (d.status !== 'ok') { tb.replaceChildren(); return; }
+    tb.replaceChildren(...rowsFor(d).map((r) => {
+      const tr = el('tr'); tr.setAttribute('data-key', r.id);
+      const m = el('td');
+      m.append(safe(r.url) ? Object.assign(el('a', '', r.model), {href: r.url, target: '_blank', rel: 'noopener'}) : document.createTextNode(r.model));
+      tr.append(el('td', 'n', String(r.rank)), m, el('td', '', r.org || '—'), el('td', '', r.created || '—'), el('td', 'n', fmt(r.likes)), el('td', 'n', r.downloads != null ? fmt(r.downloads) : '—'));
+      return tr;
+    }));
+  });
+})();
+</script>

@@ -13,7 +13,12 @@ AI 시네마/광고/애니메이션, 3D, 디지털 트윈, 로컬 AI 모델의 �
 
 ## 가이드
 
+- [ComfyUI 사용법](guides/comfyui.md) — 워크플로 읽는 법, 처음 30분, 자주 만지는 값, 막혔을 때
 - [허깅페이스 사용법](guides/huggingface.md) — 트렌드 확인 순서, 모델 페이지 읽는 법, 받기 전에 확인할 것
+
+## 허깅페이스 트렌드 대시보드
+
+https://claude.ai/artifact/NDtyxDr5RUB8ptRMh3s1Ks (소유자만 열람) — 분야별 Trending 순위와 신규 모델 비중. 데이터는 `scripts/hf_dashboard_data.py`가 주간 수집분에서 만들고, 페이지 원본 사본은 `dashboard/index.html`에 있습니다.
 
 ## 동작 방식
 

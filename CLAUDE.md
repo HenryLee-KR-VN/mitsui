@@ -60,7 +60,11 @@
 1. 리포트 커밋을 세션의 작업 브랜치에 푸시하고 `main` 대상 PR을 만든다 (제목 `report: YYYY-Www`).
 2. PR을 squash 병합한다.
 3. `python3 scripts/render.py reports <출력>.html`로 모든 주차가 누적된 페이지(최신호가 첫 화면, 주차 전환과 "지난 호" 목록 포함)를 만들어 아티팩트 https://claude.ai/artifact/YcPzfDjVNkBXCjdiMLQb7B 를 같은 주소로 갱신한다 (label은 `YYYY-Www`). 독자는 저장소가 아니라 이 페이지로 리포트를 읽는다.
-4. 마지막 메시지에 "이번 주 한눈에"와 "해볼 것"을 요약하고 아티팩트 링크를 붙인다.
+4. 허깅페이스 트렌드 대시보드 https://claude.ai/artifact/NDtyxDr5RUB8ptRMh3s1Ks 의 데이터를 새 수집분으로 바꾼다.
+   - `python3 scripts/hf_dashboard_data.py data/YYYY-Www.json <출력>/hf-trending.json`으로 파일을 만든다.
+   - 그 파일을 대시보드 아티팩트에 에셋으로 올린다(Artifact 도구, `url` + `file_path` + `asset: true`).
+   - ArtifactData로 `datasets/hf` 문서를 `update`한다: `source.url`을 새 에셋 주소(`/_blob/<id>`)로, `updated.at`을 수집 시각으로. 페이지(`files/index.html`)는 건드리지 않는다. 페이지 원본 사본은 `dashboard/index.html`에 있다.
+5. 마지막 메시지에 "이번 주 한눈에"와 "해볼 것"을 요약하고 리포트 아티팩트와 대시보드 링크를 붙인다.
 
 ## 디자인 (페이지·시각 산출물)
 
