@@ -86,6 +86,10 @@ p,ul{margin:0 0 12px}ul{padding-left:20px}li{margin-bottom:6px}li ul{margin-top:
 .go a{font-size:13.5px;text-decoration:none;border:1px solid var(--accent);padding:3px 11px;border-radius:2px;line-height:1.6}
 .go a::after{content:" \\2197";font-family:var(--mono)}
 .go a:hover{background:var(--accent);color:var(--bg)}
+.go.see a{background:var(--accent);color:var(--bg)}
+.go.see a::before{content:"\\25B6\\00A0";font-size:.8em}
+.go.see a::after{content:""}
+.go.see a:hover{background:var(--ink);border-color:var(--ink)}
 @media (max-width:560px){.job{grid-template-columns:minmax(0,1fr)}.job .dur small{display:inline;margin-left:8px}}
 
 .item{display:grid;grid-template-columns:118px minmax(0,1fr);gap:0 24px;padding:22px 0 20px;border-top:1px solid var(--line)}
@@ -253,7 +257,12 @@ def item(title, lines):
         for g in groups:
             label, text = g[0].split(":", 1)
             cls = ' class="use"' if label in ("써볼 수 있나", "이 PC에서") else ""
-            content = links_only(text) if label == "링크" else inline(text.strip()) + (blocks(g[1:]) if len(g) > 1 else "")
+            if label == "보기":
+                content = links_only(text).replace('class="go"', 'class="go see"')
+            elif label == "링크":
+                content = links_only(text)
+            else:
+                content = inline(text.strip()) + (blocks(g[1:]) if len(g) > 1 else "")
             body += f"<dt{cls}>{label}</dt><dd{cls}>{content}</dd>"
         body += "</dl>"
     else:
