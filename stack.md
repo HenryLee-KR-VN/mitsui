@@ -1,6 +1,6 @@
 # 내 PC 구성
 
-갱신: 2026-12-01
+갱신: 2026-12-02
 사양: RTX 5080 16GB · Ryzen 7 7800X3D · RAM 32GB · Windows
 헤드라인: 5080 한 대로 꾸리는 로컬 광고 스튜디오
 요약: 이미지, 영상, 음성, 음악, 업스케일, LLM까지 크레딧 없이 이 PC에서 돌리는 현재 권장 구성이다. 매주 리포트에서 더 나은 선택지가 확인되면 이 문서를 고친다.
@@ -21,7 +21,7 @@
 
 | 단계 | 준비물 | 소요 | 링크 |
 |---|---|---|---|
-| **ComfyUI Desktop 설치.** 모델 폴더를 여유 공간이 큰 F: 드라이브로 지정한다. D:는 9GB뿐이라 쓰지 않는다. | NVIDIA 최신 드라이버 | 30분 | [ComfyUI 다운로드](https://www.comfy.org/download) · [공식 문서](https://docs.comfy.org/) |
+| **ComfyUI Desktop 설치.** 모델은 기본 위치(C:, 내장 NVMe SSD)에 둔다. F:는 USB 외장 HDD라 모델 로딩이 수십 배 느려 보관용으로만 쓴다. D:는 9GB뿐이라 쓰지 않는다. | NVIDIA 최신 드라이버 | 30분 | [ComfyUI 다운로드](https://www.comfy.org/download) · [공식 문서](https://docs.comfy.org/) |
 | **키비주얼 한 장 만들기.** 템플릿에서 Z-Image-Turbo 워크플로를 열어 광고 제품 컷을 뽑는다. 여기서 구도와 조명을 정해야 영상이 따라온다. | 모델 약 10~20GB(미확인) | 1시간 | [Z-Image-Turbo](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) |
 | **그 이미지를 5초 영상으로.** Wan 2.2 I2V 템플릿에 키비주얼을 넣고 카메라 움직임을 글로 지시한다. 처음에는 480~720p로 시험한다. | 모델 약 30GB(FP8 두 개, 미확인) | 2~3시간 (다운로드 포함) | [Wan 2.2 ComfyUI 가이드](https://docs.comfy.org/tutorials/video/wan/wan2_2) |
 | **목소리와 음악 붙이기.** Qwen3-TTS로 내레이션을, ACE-Step 1.5로 배경음악을 만든다. | 모델 각 수 GB(미확인) | 2시간 | [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) · [ACE-Step ComfyUI 문서](https://docs.comfy.org/tutorials/audio/ace-step/ace-step-v1-5) |
@@ -32,8 +32,8 @@
 
 ### Z-Image-Turbo
 - 역할: 광고의 첫 프레임이 될 제품·인물 컷 생성. 영상 품질은 이 한 장의 품질을 넘지 못한다.
-- 추천 이유: 6B 모델이라 16GB에 여유 있게 들어가고 몇 스텝 만에 나온다. Apache 2.0. [스니펫]
-- 이 PC에서: 그대로 가능.
+- 추천 이유: 6B 모델이라 16GB에 여유 있게 들어가고 몇 스텝 만에 나온다. Apache 2.0. [원문 — 모델 카드와 Comfy-Org/z_image_turbo 저장소 메타데이터 확인]
+- 이 PC에서: 그대로 가능. 2026-12-02 실측: 1024×1024·8스텝 한 장에 10.5초(모델을 처음 불러올 때는 16.8초). GPU 메모리는 최대 15.5GB였고, 이 중 약 2.3GB는 다른 프로그램 몫이라 ComfyUI 사용량은 약 13.2GB다. 받은 파일: z_image_turbo_bf16 11.46GB, qwen_3_4b 7.49GB, ae 0.31GB.
 - 링크: [모델 카드](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo)
 
 ### FLUX.2 [klein] 4B
@@ -105,7 +105,7 @@
 ### 1단계 — 로컬에서 돌리기 (Ollama + Open WebUI)
 - 역할: 광고 컨셉, 대본, 숏리스트, 영상 프롬프트 작성. 인터넷과 과금 없이 쓴다.
 - 추천 이유: 16GB에서 가장 많이 권하는 기본값은 gpt-oss:20b다. Gemma 4 26B-A4B(QAT, 약 15GB)가 두 번째 선택지다. W49 리포트의 Inkling 2 Mini는 런타임 지원이 정리되면 비교한다. 4비트로 양자화한 더 큰 밀집 모델은 17GB를 넘어 들어가지 않는다. [스니펫]
-- 이 PC에서: 그대로 가능. 단, ComfyUI와 동시에는 못 쓴다.
+- 이 PC에서: 그대로 가능. 단, ComfyUI와 동시에는 못 쓴다. 2026-12-02 실측(Ollama 0.40.19): gpt-oss:20b(20.9B, MXFP4, 라이브러리 표기 14GB, `ollama ps` 기준 12GB, 100% GPU). 생성 속도는 초당 약 178토큰이고, 질문 읽기는 짧은 질문 기준 초당 약 380토큰이었다. 다시 불러오는 데는 약 4초 걸린다. 처음 설치 직후에는 CUDA 오류가 났는데, 해결 방법은 아래 "이 PC에서 측정한 값" 절에 있다.
 - 링크: [gpt-oss](https://ollama.com/library/gpt-oss) · [Ollama](https://ollama.com/) · [Open WebUI](https://github.com/open-webui/open-webui)
 
 ### 2단계 — 내 자료를 읽게 하기 (RAG)
@@ -124,6 +124,24 @@
 - 역할: 모델을 백지에서 학습시키는 것.
 - 추천 이유: 쓸 만한 LLM의 사전 학습은 GPU 수백~수천 대 규모의 일이다. 개인 PC에서의 "자체 LLM"은 공개 모델을 받아 위 세 단계로 내 것으로 만드는 것을 뜻한다.
 - 이 PC에서: 불가.
+
+## 이 PC에서 측정한 값 (2026-12-02)
+
+검색 요약보다 이 값이 우선한다.
+
+- **GPU**: RTX 5080, 드라이버 610.88(CUDA 13.3). `nvidia-smi`가 보고한 VRAM은 16303MiB. 평소에도 다른 프로그램이 2~4GB를 쓴다.
+- **저장 장치**: C:는 내장 NVMe SSD(Crucial P3, 여유 약 1TB), F:는 USB 외장 HDD(Seagate One Touch). 모델은 C:에 둔다.
+- **ComfyUI Desktop 1.2.3**(ComfyUI v0.47.0): `winget`의 공식 배포 주소로 설치 파일을 받았다(서명 Drip Artificial Inc). 모델 위치는 `%LOCALAPPDATA%\Comfy-Desktop\ComfyUI-Shared\models`.
+- **이미지**: Z-Image-Turbo 1024×1024 한 장에 10.5초. GPU 메모리는 ComfyUI만 약 13.2GB를 쓴다.
+- **LLM**: Ollama 0.40.19 + gpt-oss:20b. 생성 속도는 초당 약 178토큰. 모델은 기본 위치(`%USERPROFILE%\.ollama\models`)에 둔다.
+- **동시 사용**: ComfyUI 약 13GB와 gpt-oss 약 12GB를 합치면 16GB를 넘는다. 이미지를 만들기 전에 `ollama stop gpt-oss:20b`로 모델을 내린다.
+
+### 막힌 지점과 해결 방법
+
+- **ComfyUI 설정에 폴더 메뉴가 없었다.** 작업 화면의 설정이 아니라 위쪽 **Home → Desktop settings → Folders**에 있다.
+- **템플릿을 열어도 모델 받기 창이 뜨지 않았다.** 공식 저장소 `Comfy-Org/z_image_turbo`의 `split_files/` 아래 파일을 `models\diffusion_models`, `text_encoders`, `vae`에 직접 받아 해결했다.
+- **새로 연 PowerShell에서 `ollama` 명령을 찾지 못했다.** 설치 전에 연 창이라 생긴 일이다. 창을 새로 열면 된다.
+- **Ollama가 `CUDA error: shared object initialization failed`로 멈췄다.** 첫 실행은 초당 13토큰으로 비정상적으로 느렸고, 그 뒤로는 모델을 불러올 때마다 이 오류가 났다. 원인은 NVIDIA의 CUDA 컴파일 캐시(`%APPDATA%\NVIDIA\ComputeCache`)가 꼬인 것이었다. 이 폴더 이름을 `ComputeCache.bak-20261202`로 바꿔 캐시를 새로 만들게 하자, 첫 로드 한 번은 실패했고 그 뒤로는 계속 정상이었다. 다시 생기면 Ollama를 끄고 같은 폴더의 이름을 바꾼 뒤 두 번 실행해 본다.
 
 ## 한계와 다음 업그레이드
 
