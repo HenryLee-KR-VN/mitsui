@@ -20,8 +20,9 @@ def get(url, headers=None, timeout=30):
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read()
-        except Exception:
-            if attempt == 2:
+        except Exception as e:
+            # 차단·없음 응답은 다시 시도해도 같으므로 바로 실패 처리한다
+            if attempt == 2 or getattr(e, "code", None) in (403, 404, 429):
                 raise
             time.sleep(3 * (attempt + 1))
 
