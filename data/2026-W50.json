@@ -1,13 +1,13 @@
 {
  "week": "2026-W50",
- "collected_at": "2026-12-06T22:44:22+00:00",
+ "collected_at": "2026-12-06T22:48:01+00:00",
  "huggingface": {
   "all": [
    {
     "title": "Qwen/Qwen4-35B-A3B",
     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
     "date": "2026-12-03",
-    "summary": "image-text-to-text · ♥5802 · ↓102783"
+    "summary": "image-text-to-text · ♥5803 · ↓102783"
    },
    {
     "title": "Amazon-FMR/Ergo",
@@ -19,7 +19,7 @@
     "title": "unsloth/Qwen4-35B-A3B-GGUF",
     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
     "date": "2026-12-03",
-    "summary": "image-text-to-text · ♥2093 · ↓11246009"
+    "summary": "image-text-to-text · ♥2094 · ↓11246009"
    },
    {
     "title": "baidu/Unlimited-SVG",
@@ -37,7 +37,7 @@
     "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "date": "2026-12-04",
-    "summary": "image-text-to-text · ♥1059 · ↓1876298"
+    "summary": "image-text-to-text · ♥1060 · ↓1876298"
    },
    {
     "title": "google/cellgemma-e4b",
@@ -61,7 +61,7 @@
     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "date": "2026-12-05",
-    "summary": "text-generation · ♥480 · ↓0"
+    "summary": "text-generation · ♥483 · ↓0"
    },
    {
     "title": "openbmb/MiniCPM5-15B-A2.5B",
@@ -70,16 +70,16 @@
     "summary": "text-generation · ♥868 · ↓11332"
    },
    {
+    "title": "strata-engine/Qwen4-35B-A3B-Strata",
+    "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+    "date": "2026-12-04",
+    "summary": "text-generation · ♥293 · ↓593545"
+   },
+   {
     "title": "ibm-granite/granite-docling-v2-2b",
     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
     "date": "2026-11-23",
     "summary": "image-text-to-text · ♥671 · ↓12872"
-   },
-   {
-    "title": "strata-engine/Qwen4-35B-A3B-Strata",
-    "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-    "date": "2026-12-04",
-    "summary": "text-generation · ♥292 · ↓593545"
    },
    {
     "title": "sliderforthewin/Looped-Qwen4-35B-A3B",
@@ -117,7 +117,7 @@
     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "date": "2026-12-05",
-    "summary": "text-generation · ♥480 · ↓0"
+    "summary": "text-generation · ♥483 · ↓0"
    },
    {
     "title": "openbmb/MiniCPM5-15B-A2.5B",
@@ -129,7 +129,7 @@
     "title": "strata-engine/Qwen4-35B-A3B-Strata",
     "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
     "date": "2026-12-04",
-    "summary": "text-generation · ♥292 · ↓593545"
+    "summary": "text-generation · ♥293 · ↓593545"
    },
    {
     "title": "black-forest-labs/flung-8b",
@@ -473,7 +473,7 @@
     "title": "speridlabs/idol",
     "url": "https://huggingface.co/speridlabs/idol",
     "date": "2026-10-28",
-    "summary": "image-to-3d · ♥1912 · ↓25563"
+    "summary": "image-to-3d · ♥1913 · ↓25563"
    },
    {
     "title": "stabilityai/stable-fast-3d",
