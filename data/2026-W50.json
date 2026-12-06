@@ -1,13 +1,13 @@
 {
  "week": "2026-W50",
- "collected_at": "2026-12-06T22:48:01+00:00",
+ "collected_at": "2026-12-06T22:54:42+00:00",
  "huggingface": {
   "all": [
    {
     "title": "Qwen/Qwen4-35B-A3B",
     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
     "date": "2026-12-03",
-    "summary": "image-text-to-text · ♥5803 · ↓102783"
+    "summary": "image-text-to-text · ♥5806 · ↓102783"
    },
    {
     "title": "Amazon-FMR/Ergo",
@@ -19,13 +19,13 @@
     "title": "unsloth/Qwen4-35B-A3B-GGUF",
     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
     "date": "2026-12-03",
-    "summary": "image-text-to-text · ♥2094 · ↓11246009"
+    "summary": "image-text-to-text · ♥2095 · ↓11246009"
    },
    {
     "title": "baidu/Unlimited-SVG",
     "url": "https://huggingface.co/baidu/Unlimited-SVG",
     "date": "2026-11-25",
-    "summary": "image-text-to-text · ♥2477 · ↓25432"
+    "summary": "image-text-to-text · ♥2478 · ↓25432"
    },
    {
     "title": "thinkingmachines/Inkling-2-Mini",
@@ -61,7 +61,7 @@
     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "date": "2026-12-05",
-    "summary": "text-generation · ♥483 · ↓0"
+    "summary": "text-generation · ♥486 · ↓0"
    },
    {
     "title": "openbmb/MiniCPM5-15B-A2.5B",
@@ -79,7 +79,7 @@
     "title": "ibm-granite/granite-docling-v2-2b",
     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
     "date": "2026-11-23",
-    "summary": "image-text-to-text · ♥671 · ↓12872"
+    "summary": "image-text-to-text · ♥672 · ↓12872"
    },
    {
     "title": "sliderforthewin/Looped-Qwen4-35B-A3B",
@@ -91,7 +91,7 @@
     "title": "google/medgemma-2-E4B-it",
     "url": "https://huggingface.co/google/medgemma-2-E4B-it",
     "date": "2026-12-01",
-    "summary": "any-to-any · ♥310 · ↓4575"
+    "summary": "any-to-any · ♥311 · ↓4575"
    }
   ],
   "text-generation": [
@@ -117,7 +117,7 @@
     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "date": "2026-12-05",
-    "summary": "text-generation · ♥483 · ↓0"
+    "summary": "text-generation · ♥486 · ↓0"
    },
    {
     "title": "openbmb/MiniCPM5-15B-A2.5B",
@@ -165,7 +165,7 @@
     "title": "InfiX-ai/InfiX-V1-base",
     "url": "https://huggingface.co/InfiX-ai/InfiX-V1-base",
     "date": "2026-11-20",
-    "summary": "text-generation · ♥600 · ↓4872"
+    "summary": "text-generation · ♥601 · ↓4872"
    },
    {
     "title": "orcarouter/Qwen4-35B-A3B-abliterated-MLX",
@@ -283,7 +283,7 @@
     "title": "Lightricks/LTX-2.5",
     "url": "https://huggingface.co/Lightricks/LTX-2.5",
     "date": "2026-07-23",
-    "summary": "image-to-video · ♥14462 · ↓3151674"
+    "summary": "image-to-video · ♥14463 · ↓3151674"
    },
    {
     "title": "Ashmotv/H3-Style-Transfer-LoRA",
@@ -372,16 +372,16 @@
   ],
   "text-to-image": [
    {
-    "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
-    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-    "date": "2026-09-24",
-    "summary": "text-to-image · ♥583 · ↓4399"
-   },
-   {
     "title": "inclusionAI/Ming-Image-0.2-Design",
     "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
     "date": "2026-11-25",
     "summary": "text-to-image · ♥458 · ↓3238"
+   },
+   {
+    "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+    "date": "2026-09-24",
+    "summary": "text-to-image · ♥583 · ↓4399"
    },
    {
     "title": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
@@ -393,7 +393,7 @@
     "title": "black-forest-labs/FLUX.1-dev",
     "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
     "date": "2024-07-31",
-    "summary": "text-to-image · ♥16144 · ↓330224"
+    "summary": "text-to-image · ♥16145 · ↓330224"
    },
    {
     "title": "krea/Krea-2-Raw",
@@ -776,16 +776,16 @@
     "summary": "space · ♥483"
    },
    {
-    "title": "rdata92/LTX-2.3-10Eros",
-    "url": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros",
-    "date": "2026-10-15",
-    "summary": "space · ♥371"
-   },
-   {
     "title": "hugging-apps/bfs-best-face-swap",
     "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
     "date": "2026-09-27",
-    "summary": "space · ♥1113"
+    "summary": "space · ♥1114"
+   },
+   {
+    "title": "rdata92/LTX-2.3-10Eros",
+    "url": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros",
+    "date": "2026-10-15",
+    "summary": "space · ♥372"
    },
    {
     "title": "rdata92/qwen-image-21-uncensored",
@@ -812,22 +812,22 @@
     "summary": "space · ♥99"
    },
    {
-    "title": "amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
-    "url": "https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
-    "date": "2026-09-25",
-    "summary": "space · ♥229"
-   },
-   {
     "title": "waitinghere/Krea2T-Revamped",
     "url": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped",
     "date": "2026-10-19",
     "summary": "space · ♥277"
    },
    {
+    "title": "amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "url": "https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "date": "2026-09-25",
+    "summary": "space · ♥229"
+   },
+   {
     "title": "hugging-apps/inkling-2-mini-3d-coder",
     "url": "https://huggingface.co/spaces/hugging-apps/inkling-2-mini-3d-coder",
     "date": "2026-11-29",
-    "summary": "space · ♥50"
+    "summary": "space · ♥51"
    }
   ]
  },
@@ -846,7 +846,7 @@
    "title": "Anima",
    "url": "https://civitai.com/models/2458426",
    "date": "",
-   "summary": "Checkpoint · base: Anima · ↓335579"
+   "summary": "Checkpoint · base: Anima · ↓335588"
   },
   {
    "title": "Big Love",
@@ -858,49 +858,49 @@
    "title": "【WAN2.1】IMG to VIDEO",
    "url": "https://civitai.com/models/1309369",
    "date": "",
-   "summary": "Workflows · base: Wan Video 14B i2v 480p · ↓107950"
+   "summary": "Workflows · base: Wan Video 14B i2v 480p · ↓107951"
   },
   {
    "title": "Nova Anime AM",
    "url": "https://civitai.com/models/2604424",
    "date": "",
-   "summary": "Checkpoint · base: Anima · ↓74123"
+   "summary": "Checkpoint · base: Anima · ↓74124"
   },
   {
    "title": "UltraReal - Moss, Krea2, Klein9b",
    "url": "https://civitai.com/models/2462105",
    "date": "",
-   "summary": "LORA · base: Krea 2 Turbo · ↓61896"
+   "summary": "LORA · base: Krea 2 Turbo · ↓61900"
   },
   {
    "title": "Realism by Stable Yogi Krea2",
    "url": "https://civitai.com/models/2786499",
    "date": "",
-   "summary": "Checkpoint · base: Krea 2 · ↓55689"
+   "summary": "Checkpoint · base: Krea 2 · ↓55691"
   },
   {
    "title": "Minimax H3 SEED HUNTER - Latent Upscaler, Seamless Video Continuation, Dialogue Gen Tool, Speedups, Ref Mods",
    "url": "https://civitai.com/models/2881362",
    "date": "",
-   "summary": "Workflows · base: MiniMax H3 · ↓52416"
+   "summary": "Workflows · base: MiniMax H3 · ↓52425"
   },
   {
    "title": "80s Fantasy Movie",
    "url": "https://civitai.com/models/789313",
    "date": "",
-   "summary": "LORA · base: MiniMax H3 Image · ↓48778"
+   "summary": "LORA · base: MiniMax H3 Image · ↓48779"
   },
   {
    "title": "Moss Image Turbo LoRas",
    "url": "https://civitai.com/models/3006599",
    "date": "",
-   "summary": "LORA · base: MOSS Image · ↓45213"
+   "summary": "LORA · base: MOSS Image · ↓45215"
   },
   {
    "title": "Anima Workflows",
    "url": "https://civitai.com/models/2426853",
    "date": "",
-   "summary": "Workflows · base: Anima · ↓44962"
+   "summary": "Workflows · base: Anima · ↓44965"
   },
   {
    "title": "REED_XXX_illustrious_SDXL",
@@ -912,19 +912,19 @@
    "title": "Lonecat’s Simple Speed Boost 🚀 Workflows | 简易加速工作流 (MiniMax H3, Krea 2, Qwen 2.1, ZIT, Klein_9b, Illustrious, Flux, Wan2.2, Qwen Image Edit)",
    "url": "https://civitai.com/models/2600919",
    "date": "",
-   "summary": "Workflows · base: MiniMax H3 · ↓35641"
+   "summary": "Workflows · base: MiniMax H3 · ↓35645"
   },
   {
    "title": "TURBO for ANIMA (less steps)",
    "url": "https://civitai.com/models/2619830",
    "date": "",
-   "summary": "LORA · base: Anima · ↓32263"
+   "summary": "LORA · base: Anima · ↓32264"
   },
   {
    "title": "Moody Moss Mix (Free download 免费下载)",
    "url": "https://civitai.com/models/3007871",
    "date": "",
-   "summary": "Checkpoint · base: MOSS Image · ↓29142"
+   "summary": "Checkpoint · base: MOSS Image · ↓29143"
   },
   {
    "title": "Dark Ghibli Fairytales",
@@ -1900,7 +1900,7 @@
     "title": "michaelrubloff/splat-walkthrough",
     "url": "https://github.com/michaelrubloff/splat-walkthrough",
     "date": "2026-12-03",
-    "summary": "★87 · Turn a Gaussian splat into video that looks filmed on a phone. A free skill for Claude Code and other AI coding agents, rendering with Remotion, HyperFrames or PlayCanvas."
+    "summary": "★88 · Turn a Gaussian splat into video that looks filmed on a phone. A free skill for Claude Code and other AI coding agents, rendering with Remotion, HyperFrames or PlayCanvas."
    },
    {
     "title": "alanfeiyuchang/out-of-body",
