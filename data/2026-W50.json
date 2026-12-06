@@ -1,0 +1,2375 @@
+{
+ "week": "2026-W50",
+ "collected_at": "2026-12-06T22:44:22+00:00",
+ "huggingface": {
+  "all": [
+   {
+    "title": "Qwen/Qwen4-35B-A3B",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "date": "2026-12-03",
+    "summary": "image-text-to-text · ♥5802 · ↓102783"
+   },
+   {
+    "title": "Amazon-FMR/Ergo",
+    "url": "https://huggingface.co/Amazon-FMR/Ergo",
+    "date": "2026-11-23",
+    "summary": "text-generation · ♥2486 · ↓22534"
+   },
+   {
+    "title": "unsloth/Qwen4-35B-A3B-GGUF",
+    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "date": "2026-12-03",
+    "summary": "image-text-to-text · ♥2093 · ↓11246009"
+   },
+   {
+    "title": "baidu/Unlimited-SVG",
+    "url": "https://huggingface.co/baidu/Unlimited-SVG",
+    "date": "2026-11-25",
+    "summary": "image-text-to-text · ♥2477 · ↓25432"
+   },
+   {
+    "title": "thinkingmachines/Inkling-2-Mini",
+    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+    "date": "2026-11-17",
+    "summary": "image-text-to-text · ♥4020 · ↓350195"
+   },
+   {
+    "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "date": "2026-12-04",
+    "summary": "image-text-to-text · ♥1059 · ↓1876298"
+   },
+   {
+    "title": "google/cellgemma-e4b",
+    "url": "https://huggingface.co/google/cellgemma-e4b",
+    "date": "2026-09-27",
+    "summary": "text-generation · ♥624 · ↓14517"
+   },
+   {
+    "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "date": "2026-11-24",
+    "summary": "text-generation · ♥1324 · ↓1163594"
+   },
+   {
+    "title": "Qwen/Qwen4-35B-A3B-FP8",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+    "date": "2026-12-03",
+    "summary": "image-text-to-text · ♥546 · ↓62978"
+   },
+   {
+    "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "date": "2026-12-05",
+    "summary": "text-generation · ♥480 · ↓0"
+   },
+   {
+    "title": "openbmb/MiniCPM5-15B-A2.5B",
+    "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+    "date": "2026-11-18",
+    "summary": "text-generation · ♥868 · ↓11332"
+   },
+   {
+    "title": "ibm-granite/granite-docling-v2-2b",
+    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+    "date": "2026-11-23",
+    "summary": "image-text-to-text · ♥671 · ↓12872"
+   },
+   {
+    "title": "strata-engine/Qwen4-35B-A3B-Strata",
+    "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+    "date": "2026-12-04",
+    "summary": "text-generation · ♥292 · ↓593545"
+   },
+   {
+    "title": "sliderforthewin/Looped-Qwen4-35B-A3B",
+    "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+    "date": "2026-12-05",
+    "summary": "- · ♥233 · ↓0"
+   },
+   {
+    "title": "google/medgemma-2-E4B-it",
+    "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+    "date": "2026-12-01",
+    "summary": "any-to-any · ♥310 · ↓4575"
+   }
+  ],
+  "text-generation": [
+   {
+    "title": "Amazon-FMR/Ergo",
+    "url": "https://huggingface.co/Amazon-FMR/Ergo",
+    "date": "2026-11-23",
+    "summary": "text-generation · ♥2486 · ↓22534"
+   },
+   {
+    "title": "google/cellgemma-e4b",
+    "url": "https://huggingface.co/google/cellgemma-e4b",
+    "date": "2026-09-27",
+    "summary": "text-generation · ♥624 · ↓14517"
+   },
+   {
+    "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "date": "2026-11-24",
+    "summary": "text-generation · ♥1324 · ↓1163594"
+   },
+   {
+    "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "date": "2026-12-05",
+    "summary": "text-generation · ♥480 · ↓0"
+   },
+   {
+    "title": "openbmb/MiniCPM5-15B-A2.5B",
+    "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+    "date": "2026-11-18",
+    "summary": "text-generation · ♥868 · ↓11332"
+   },
+   {
+    "title": "strata-engine/Qwen4-35B-A3B-Strata",
+    "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+    "date": "2026-12-04",
+    "summary": "text-generation · ♥292 · ↓593545"
+   },
+   {
+    "title": "black-forest-labs/flung-8b",
+    "url": "https://huggingface.co/black-forest-labs/flung-8b",
+    "date": "2026-12-04",
+    "summary": "text-generation · ♥259 · ↓1456"
+   },
+   {
+    "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+    "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+    "date": "2026-12-04",
+    "summary": "text-generation · ♥702 · ↓228587"
+   },
+   {
+    "title": "OpenUncensored/Ergo-Uncensored",
+    "url": "https://huggingface.co/OpenUncensored/Ergo-Uncensored",
+    "date": "2026-12-01",
+    "summary": "text-generation · ♥371 · ↓3420"
+   },
+   {
+    "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "date": "2026-11-26",
+    "summary": "text-generation · ♥978 · ↓334878"
+   },
+   {
+    "title": "RecursiveSI/flint-v1.1",
+    "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+    "date": "2026-12-02",
+    "summary": "text-generation · ♥246 · ↓2659"
+   },
+   {
+    "title": "InfiX-ai/InfiX-V1-base",
+    "url": "https://huggingface.co/InfiX-ai/InfiX-V1-base",
+    "date": "2026-11-20",
+    "summary": "text-generation · ♥600 · ↓4872"
+   },
+   {
+    "title": "orcarouter/Qwen4-35B-A3B-abliterated-MLX",
+    "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-MLX",
+    "date": "2026-12-04",
+    "summary": "text-generation · ♥107 · ↓0"
+   },
+   {
+    "title": "openbmb/MiniCPM5-15B-A2.5B-GGUF",
+    "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF",
+    "date": "2026-11-18",
+    "summary": "text-generation · ♥190 · ↓98504"
+   },
+   {
+    "title": "meta-llama/Meta-Llama-3-8B-Instruct",
+    "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
+    "date": "2024-04-17",
+    "summary": "text-generation · ♥6801 · ↓540249"
+   }
+  ],
+  "text-to-video": [
+   {
+    "title": "Wan-AI/Wan2.2-TI2V-5B",
+    "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B",
+    "date": "2025-07-18",
+    "summary": "text-to-video · ♥1122 · ↓20011"
+   },
+   {
+    "title": "SulphurAI/Sulphur-2-base",
+    "url": "https://huggingface.co/SulphurAI/Sulphur-2-base",
+    "date": "2026-05-03",
+    "summary": "text-to-video · ♥2223 · ↓70263"
+   },
+   {
+    "title": "larryvrh/MiniMax-H3-Turbo-Lora",
+    "url": "https://huggingface.co/larryvrh/MiniMax-H3-Turbo-Lora",
+    "date": "2026-08-05",
+    "summary": "text-to-video · ♥1268 · ↓171689"
+   },
+   {
+    "title": "smhfacct/Minimax-H3-fl2va-ref2va-hybrid-models",
+    "url": "https://huggingface.co/smhfacct/Minimax-H3-fl2va-ref2va-hybrid-models",
+    "date": "2026-08-11",
+    "summary": "text-to-video · ♥439 · ↓0"
+   },
+   {
+    "title": "apple/FastFrames-L",
+    "url": "https://huggingface.co/apple/FastFrames-L",
+    "date": "2026-11-16",
+    "summary": "text-to-video · ♥442 · ↓0"
+   },
+   {
+    "title": "Wan-AI/Wan2.1-T2V-1.3B",
+    "url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B",
+    "date": "2025-02-25",
+    "summary": "text-to-video · ♥702 · ↓97331"
+   },
+   {
+    "title": "Lightricks/LTX-2.5-Diffusers",
+    "url": "https://huggingface.co/Lightricks/LTX-2.5-Diffusers",
+    "date": "2026-07-26",
+    "summary": "text-to-video · ♥172 · ↓41301"
+   },
+   {
+    "title": "Abiray/Sulphur-3-GGUF",
+    "url": "https://huggingface.co/Abiray/Sulphur-3-GGUF",
+    "date": "2026-11-22",
+    "summary": "text-to-video · ♥27 · ↓136838"
+   },
+   {
+    "title": "nvidia/MiniMax-H3-NVFP4",
+    "url": "https://huggingface.co/nvidia/MiniMax-H3-NVFP4",
+    "date": "2026-11-25",
+    "summary": "text-to-video · ♥7 · ↓1"
+   },
+   {
+    "title": "ZhengmingYu/DMAD",
+    "url": "https://huggingface.co/ZhengmingYu/DMAD",
+    "date": "2026-10-02",
+    "summary": "text-to-video · ♥209 · ↓72070"
+   },
+   {
+    "title": "H3-Tiny/MiniMax-H3-Tiny-ComfyUI",
+    "url": "https://huggingface.co/H3-Tiny/MiniMax-H3-Tiny-ComfyUI",
+    "date": "2026-11-21",
+    "summary": "text-to-video · ♥44 · ↓110216"
+   },
+   {
+    "title": "unsloth/Wan2.2-TI2V-5B-GGUF",
+    "url": "https://huggingface.co/unsloth/Wan2.2-TI2V-5B-GGUF",
+    "date": "2026-08-06",
+    "summary": "text-to-video · ♥35 · ↓345893"
+   },
+   {
+    "title": "NicoLab28/ClipProj-MiniMax-H3",
+    "url": "https://huggingface.co/NicoLab28/ClipProj-MiniMax-H3",
+    "date": "2026-08-09",
+    "summary": "text-to-video · ♥199 · ↓0"
+   },
+   {
+    "title": "Alissonerdx/Qwen3.5-9B-Minimax-H3",
+    "url": "https://huggingface.co/Alissonerdx/Qwen3.5-9B-Minimax-H3",
+    "date": "2026-11-24",
+    "summary": "text-to-video · ♥43 · ↓0"
+   },
+   {
+    "title": "MATLOWAI/MiniMax-H3-Variable-Clock",
+    "url": "https://huggingface.co/MATLOWAI/MiniMax-H3-Variable-Clock",
+    "date": "2026-11-26",
+    "summary": "text-to-video · ♥9 · ↓1011"
+   }
+  ],
+  "image-to-video": [
+   {
+    "title": "Lightricks/LTX-2.5",
+    "url": "https://huggingface.co/Lightricks/LTX-2.5",
+    "date": "2026-07-23",
+    "summary": "image-to-video · ♥14462 · ↓3151674"
+   },
+   {
+    "title": "Ashmotv/H3-Style-Transfer-LoRA",
+    "url": "https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA",
+    "date": "2026-11-25",
+    "summary": "image-to-video · ♥326 · ↓10807"
+   },
+   {
+    "title": "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
+    "url": "https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
+    "date": "2026-11-24",
+    "summary": "image-to-video · ♥220 · ↓0"
+   },
+   {
+    "title": "nihui-szyl/h3-ncnn",
+    "url": "https://huggingface.co/nihui-szyl/h3-ncnn",
+    "date": "2026-11-19",
+    "summary": "image-to-video · ♥31 · ↓926"
+   },
+   {
+    "title": "WarmBloodAban/Minimax-h3_Singularity",
+    "url": "https://huggingface.co/WarmBloodAban/Minimax-h3_Singularity",
+    "date": "2026-09-05",
+    "summary": "image-to-video · ♥971 · ↓1142671"
+   },
+   {
+    "title": "Comfy-Org/Wan-2.2",
+    "url": "https://huggingface.co/Comfy-Org/Wan-2.2",
+    "date": "2025-07-27",
+    "summary": "image-to-video · ♥1063 · ↓12102850"
+   },
+   {
+    "title": "sfumato-ai/MiniMax-H3-INT4",
+    "url": "https://huggingface.co/sfumato-ai/MiniMax-H3-INT4",
+    "date": "2026-11-29",
+    "summary": "image-to-video · ♥18 · ↓119450"
+   },
+   {
+    "title": "Pika-Labs/Pika-H3-Flex",
+    "url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex",
+    "date": "2026-10-29",
+    "summary": "image-to-video · ♥618 · ↓141318"
+   },
+   {
+    "title": "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
+    "url": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
+    "date": "2026-11-16",
+    "summary": "image-to-video · ♥57 · ↓28227"
+   },
+   {
+    "title": "kandinskylab/Kandinsky-WM-1.5-AV",
+    "url": "https://huggingface.co/kandinskylab/Kandinsky-WM-1.5-AV",
+    "date": "2026-11-26",
+    "summary": "image-to-video · ♥14 · ↓0"
+   },
+   {
+    "title": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+    "url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+    "date": "2026-10-29",
+    "summary": "image-to-video · ♥207 · ↓208230"
+   },
+   {
+    "title": "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-Merge",
+    "url": "https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-Merge",
+    "date": "2026-11-22",
+    "summary": "image-to-video · ♥51 · ↓0"
+   },
+   {
+    "title": "OrientLuna/MiniMini-H3-FL2VA",
+    "url": "https://huggingface.co/OrientLuna/MiniMini-H3-FL2VA",
+    "date": "2026-12-04",
+    "summary": "image-to-video · ♥9 · ↓1113"
+   },
+   {
+    "title": "Lightricks/LTX-2.3",
+    "url": "https://huggingface.co/Lightricks/LTX-2.3",
+    "date": "2026-03-04",
+    "summary": "image-to-video · ♥2042 · ↓1009332"
+   },
+   {
+    "title": "alvdansen/h3-keyframe-animation",
+    "url": "https://huggingface.co/alvdansen/h3-keyframe-animation",
+    "date": "2026-08-14",
+    "summary": "image-to-video · ♥139 · ↓0"
+   }
+  ],
+  "text-to-image": [
+   {
+    "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+    "date": "2026-09-24",
+    "summary": "text-to-image · ♥583 · ↓4399"
+   },
+   {
+    "title": "inclusionAI/Ming-Image-0.2-Design",
+    "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+    "date": "2026-11-25",
+    "summary": "text-to-image · ♥458 · ↓3238"
+   },
+   {
+    "title": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+    "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+    "date": "2026-11-03",
+    "summary": "text-to-image · ♥1096 · ↓924282"
+   },
+   {
+    "title": "black-forest-labs/FLUX.1-dev",
+    "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
+    "date": "2024-07-31",
+    "summary": "text-to-image · ♥16144 · ↓330224"
+   },
+   {
+    "title": "krea/Krea-2-Raw",
+    "url": "https://huggingface.co/krea/Krea-2-Raw",
+    "date": "2026-06-18",
+    "summary": "text-to-image · ♥1552 · ↓88108"
+   },
+   {
+    "title": "krea/Krea-2-Turbo",
+    "url": "https://huggingface.co/krea/Krea-2-Turbo",
+    "date": "2026-06-18",
+    "summary": "text-to-image · ♥2162 · ↓87855"
+   },
+   {
+    "title": "0ppxnhximxr/SnapRef-Moss-PRE1",
+    "url": "https://huggingface.co/0ppxnhximxr/SnapRef-Moss-PRE1",
+    "date": "2026-12-01",
+    "summary": "text-to-image · ♥96 · ↓3443"
+   },
+   {
+    "title": "black-forest-labs/FLUX.1-schnell",
+    "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+    "date": "2024-07-31",
+    "summary": "text-to-image · ♥6999 · ↓299625"
+   },
+   {
+    "title": "Qwen/Qwen-Image-2.1",
+    "url": "https://huggingface.co/Qwen/Qwen-Image-2.1",
+    "date": "2026-09-14",
+    "summary": "text-to-image · ♥3737 · ↓295249"
+   },
+   {
+    "title": "Comfy-Org/MiniMax-H3-Image",
+    "url": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image",
+    "date": "2026-11-08",
+    "summary": "text-to-image · ♥552 · ↓6489189"
+   },
+   {
+    "title": "GrayShine/WeGen2",
+    "url": "https://huggingface.co/GrayShine/WeGen2",
+    "date": "2026-11-17",
+    "summary": "text-to-image · ♥27 · ↓258"
+   },
+   {
+    "title": "Tongyi-MAI/Z-Image-Turbo",
+    "url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+    "date": "2025-11-25",
+    "summary": "text-to-image · ♥5365 · ↓874252"
+   },
+   {
+    "title": "Comfy-Org/Krea-2",
+    "url": "https://huggingface.co/Comfy-Org/Krea-2",
+    "date": "2026-06-16",
+    "summary": "text-to-image · ♥917 · ↓5477394"
+   },
+   {
+    "title": "sensenova/SenseNova-U1.6-8B-MoT",
+    "url": "https://huggingface.co/sensenova/SenseNova-U1.6-8B-MoT",
+    "date": "2026-11-16",
+    "summary": "text-to-image · ♥96 · ↓2150"
+   },
+   {
+    "title": "0ppxnhximxr/snapref-v2s",
+    "url": "https://huggingface.co/0ppxnhximxr/snapref-v2s",
+    "date": "2026-11-23",
+    "summary": "text-to-image · ♥69 · ↓12205"
+   }
+  ],
+  "image-to-3d": [
+   {
+    "title": "tencent/Hunyuan3D-2.1",
+    "url": "https://huggingface.co/tencent/Hunyuan3D-2.1",
+    "date": "2025-06-13",
+    "summary": "image-to-3d · ♥1437 · ↓150305"
+   },
+   {
+    "title": "speridlabs/idol",
+    "url": "https://huggingface.co/speridlabs/idol",
+    "date": "2026-10-28",
+    "summary": "image-to-3d · ♥1912 · ↓25563"
+   },
+   {
+    "title": "stabilityai/stable-fast-3d",
+    "url": "https://huggingface.co/stabilityai/stable-fast-3d",
+    "date": "2024-07-17",
+    "summary": "image-to-3d · ♥1710 · ↓866983"
+   },
+   {
+    "title": "wushuang98/Direct3D-V3",
+    "url": "https://huggingface.co/wushuang98/Direct3D-V3",
+    "date": "2026-11-19",
+    "summary": "image-to-3d · ♥25 · ↓3031"
+   },
+   {
+    "title": "microsoft/TRELLIS.2-4B",
+    "url": "https://huggingface.co/microsoft/TRELLIS.2-4B",
+    "date": "2025-12-01",
+    "summary": "image-to-3d · ♥1585 · ↓2498713"
+   },
+   {
+    "title": "AlayaLab/MeshAxiom-Base",
+    "url": "https://huggingface.co/AlayaLab/MeshAxiom-Base",
+    "date": "2026-10-15",
+    "summary": "image-to-3d · ♥20 · ↓316"
+   },
+   {
+    "title": "robbyant/lingbot-map-v2-base-streaming",
+    "url": "https://huggingface.co/robbyant/lingbot-map-v2-base-streaming",
+    "date": "2026-11-26",
+    "summary": "image-to-3d · ♥15 · ↓16695"
+   },
+   {
+    "title": "ncc2/4DAnything",
+    "url": "https://huggingface.co/ncc2/4DAnything",
+    "date": "2026-11-30",
+    "summary": "image-to-3d · ♥11 · ↓0"
+   },
+   {
+    "title": "TencentARC/Pixal3D",
+    "url": "https://huggingface.co/TencentARC/Pixal3D",
+    "date": "2026-04-30",
+    "summary": "image-to-3d · ♥419 · ↓0"
+   },
+   {
+    "title": "stabilityai/TripoSR",
+    "url": "https://huggingface.co/stabilityai/TripoSR",
+    "date": "2024-02-29",
+    "summary": "image-to-3d · ♥704 · ↓402446"
+   },
+   {
+    "title": "apple/Sharp",
+    "url": "https://huggingface.co/apple/Sharp",
+    "date": "2025-12-12",
+    "summary": "image-to-3d · ♥435 · ↓22384"
+   },
+   {
+    "title": "robbyant/lingbot-map",
+    "url": "https://huggingface.co/robbyant/lingbot-map",
+    "date": "2026-04-16",
+    "summary": "image-to-3d · ♥375 · ↓30829"
+   },
+   {
+    "title": "hi3d-official/Hi3Dv1.0",
+    "url": "https://huggingface.co/hi3d-official/Hi3Dv1.0",
+    "date": "2026-10-16",
+    "summary": "image-to-3d · ♥186 · ↓0"
+   },
+   {
+    "title": "wushuang98/VecShape",
+    "url": "https://huggingface.co/wushuang98/VecShape",
+    "date": "2026-11-27",
+    "summary": "image-to-3d · ♥5 · ↓1633"
+   },
+   {
+    "title": "WANGAndyYucheng/SAFE-Hair",
+    "url": "https://huggingface.co/WANGAndyYucheng/SAFE-Hair",
+    "date": "2026-12-03",
+    "summary": "image-to-3d · ♥5 · ↓0"
+   }
+  ],
+  "text-to-3d": [
+   {
+    "title": "stabilityai/stable-zero123",
+    "url": "https://huggingface.co/stabilityai/stable-zero123",
+    "date": "2023-12-08",
+    "summary": "text-to-3d · ♥787 · ↓0"
+   },
+   {
+    "title": "jajmangold/gemma-4-12b-constraintkit-GGUF",
+    "url": "https://huggingface.co/jajmangold/gemma-4-12b-constraintkit-GGUF",
+    "date": "2026-09-24",
+    "summary": "text-to-3d · ♥8 · ↓914"
+   },
+   {
+    "title": "3DTopia/3DTopia",
+    "url": "https://huggingface.co/3DTopia/3DTopia",
+    "date": "2024-01-19",
+    "summary": "text-to-3d · ♥28 · ↓0"
+   },
+   {
+    "title": "ashawkey/LGM",
+    "url": "https://huggingface.co/ashawkey/LGM",
+    "date": "2024-02-07",
+    "summary": "text-to-3d · ♥168 · ↓0"
+   },
+   {
+    "title": "MarcusLoren/MeshGPT-preview",
+    "url": "https://huggingface.co/MarcusLoren/MeshGPT-preview",
+    "date": "2024-06-06",
+    "summary": "text-to-3d · ♥51 · ↓63"
+   },
+   {
+    "title": "jobs-git/Hunyuan3D-1",
+    "url": "https://huggingface.co/jobs-git/Hunyuan3D-1",
+    "date": "2025-01-29",
+    "summary": "text-to-3d · ♥1 · ↓6"
+   },
+   {
+    "title": "hellork/BlenderLLM-IQ3_XXS-GGUF",
+    "url": "https://huggingface.co/hellork/BlenderLLM-IQ3_XXS-GGUF",
+    "date": "2025-02-02",
+    "summary": "text-to-3d · ♥9 · ↓246"
+   },
+   {
+    "title": "pixofix/BlenderLLM",
+    "url": "https://huggingface.co/pixofix/BlenderLLM",
+    "date": "2026-08-12",
+    "summary": "text-to-3d · ♥16 · ↓46"
+   },
+   {
+    "title": "tarn59/UniMate-Weights",
+    "url": "https://huggingface.co/tarn59/UniMate-Weights",
+    "date": "2026-09-19",
+    "summary": "text-to-3d · ♥8 · ↓68"
+   },
+   {
+    "title": "shib79/gemma-4-12b-constraintkit-GGUF",
+    "url": "https://huggingface.co/shib79/gemma-4-12b-constraintkit-GGUF",
+    "date": "2026-10-16",
+    "summary": "text-to-3d · ♥15 · ↓1242"
+   },
+   {
+    "title": "IvanBanny/dirtflow-v0",
+    "url": "https://huggingface.co/IvanBanny/dirtflow-v0",
+    "date": "2026-11-06",
+    "summary": "text-to-3d · ♥3 · ↓0"
+   },
+   {
+    "title": "Renedffd/gemma-4-12b-constraintkit-GGUF",
+    "url": "https://huggingface.co/Renedffd/gemma-4-12b-constraintkit-GGUF",
+    "date": "2026-11-19",
+    "summary": "text-to-3d · ♥2 · ↓650"
+   },
+   {
+    "title": "HaploApps/trellis-text-coreml",
+    "url": "https://huggingface.co/HaploApps/trellis-text-coreml",
+    "date": "2026-12-04",
+    "summary": "text-to-3d · ♥1 · ↓57"
+   },
+   {
+    "title": "Intel/ldm3d",
+    "url": "https://huggingface.co/Intel/ldm3d",
+    "date": "2023-06-01",
+    "summary": "text-to-3d · ♥66 · ↓70"
+   },
+   {
+    "title": "Intel/ldm3d-4c",
+    "url": "https://huggingface.co/Intel/ldm3d-4c",
+    "date": "2023-06-22",
+    "summary": "text-to-3d · ♥49 · ↓81"
+   }
+  ],
+  "text-to-speech": [
+   {
+    "title": "Ekam/Libra-TTS",
+    "url": "https://huggingface.co/Ekam/Libra-TTS",
+    "date": "2026-11-19",
+    "summary": "text-to-speech · ♥300 · ↓5450"
+   },
+   {
+    "title": "hexgrad/Kokoro-82M",
+    "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "date": "2024-12-26",
+    "summary": "text-to-speech · ♥7426 · ↓13718511"
+   },
+   {
+    "title": "k2-fsa/OmniVoice",
+    "url": "https://huggingface.co/k2-fsa/OmniVoice",
+    "date": "2026-03-30",
+    "summary": "text-to-speech · ♥1780 · ↓4271699"
+   },
+   {
+    "title": "lion-ai/wilga",
+    "url": "https://huggingface.co/lion-ai/wilga",
+    "date": "2026-11-24",
+    "summary": "text-to-speech · ♥33 · ↓302"
+   },
+   {
+    "title": "cloud0day3/spero-1",
+    "url": "https://huggingface.co/cloud0day3/spero-1",
+    "date": "2026-12-03",
+    "summary": "text-to-speech · ♥30 · ↓165"
+   },
+   {
+    "title": "ai4bharat/IndicF5",
+    "url": "https://huggingface.co/ai4bharat/IndicF5",
+    "date": "2025-03-11",
+    "summary": "text-to-speech · ♥606 · ↓51684"
+   },
+   {
+    "title": "fishaudio/drama-3",
+    "url": "https://huggingface.co/fishaudio/drama-3",
+    "date": "2026-10-01",
+    "summary": "text-to-speech · ♥1344 · ↓97913"
+   },
+   {
+    "title": "YatharthS/VelvetVoice",
+    "url": "https://huggingface.co/YatharthS/VelvetVoice",
+    "date": "2026-11-28",
+    "summary": "text-to-speech · ♥28 · ↓917"
+   },
+   {
+    "title": "bosonai/higgs-tts-3-4b",
+    "url": "https://huggingface.co/bosonai/higgs-tts-3-4b",
+    "date": "2026-06-04",
+    "summary": "text-to-speech · ♥885 · ↓47178"
+   },
+   {
+    "title": "TontaubeAI/TontaubeV1.1-int4",
+    "url": "https://huggingface.co/TontaubeAI/TontaubeV1.1-int4",
+    "date": "2026-11-10",
+    "summary": "text-to-speech · ♥46 · ↓319"
+   },
+   {
+    "title": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+    "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+    "date": "2026-01-21",
+    "summary": "text-to-speech · ♥2290 · ↓1033817"
+   },
+   {
+    "title": "Aratako/Drama-3-Japanese",
+    "url": "https://huggingface.co/Aratako/Drama-3-Japanese",
+    "date": "2026-10-22",
+    "summary": "text-to-speech · ♥78 · ↓1611"
+   },
+   {
+    "title": "Zyphra/ZONOS3-Mini",
+    "url": "https://huggingface.co/Zyphra/ZONOS3-Mini",
+    "date": "2026-11-09",
+    "summary": "text-to-speech · ♥482 · ↓326868"
+   },
+   {
+    "title": "ai4bharat/indic-parler-tts",
+    "url": "https://huggingface.co/ai4bharat/indic-parler-tts",
+    "date": "2024-10-28",
+    "summary": "text-to-speech · ♥727 · ↓196741"
+   },
+   {
+    "title": "n4ze3m/tiny-voca",
+    "url": "https://huggingface.co/n4ze3m/tiny-voca",
+    "date": "2026-11-14",
+    "summary": "text-to-speech · ♥317 · ↓31157"
+   }
+  ],
+  "spaces": [
+   {
+    "title": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+    "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+    "date": "2026-11-25",
+    "summary": "space · ♥299"
+   },
+   {
+    "title": "baidu/Unlimited-SVG",
+    "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
+    "date": "2026-11-30",
+    "summary": "space · ♥142"
+   },
+   {
+    "title": "google/cellgemma",
+    "url": "https://huggingface.co/spaces/google/cellgemma",
+    "date": "2026-10-30",
+    "summary": "space · ♥140"
+   },
+   {
+    "title": "traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora",
+    "url": "https://huggingface.co/spaces/traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora",
+    "date": "2026-08-17",
+    "summary": "space · ♥177"
+   },
+   {
+    "title": "dlouapre/looped-transformers",
+    "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
+    "date": "2026-11-25",
+    "summary": "space · ♥176"
+   },
+   {
+    "title": "MiniMaxAI/minimax-h3-image",
+    "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
+    "date": "2026-11-09",
+    "summary": "space · ♥483"
+   },
+   {
+    "title": "rdata92/LTX-2.3-10Eros",
+    "url": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros",
+    "date": "2026-10-15",
+    "summary": "space · ♥371"
+   },
+   {
+    "title": "hugging-apps/bfs-best-face-swap",
+    "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+    "date": "2026-09-27",
+    "summary": "space · ♥1113"
+   },
+   {
+    "title": "rdata92/qwen-image-21-uncensored",
+    "url": "https://huggingface.co/spaces/rdata92/qwen-image-21-uncensored",
+    "date": "2026-11-15",
+    "summary": "space · ♥226"
+   },
+   {
+    "title": "ibm-granite/granite-docling-v2-playground",
+    "url": "https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground",
+    "date": "2026-10-13",
+    "summary": "space · ♥88"
+   },
+   {
+    "title": "harness-hub/harness-leaderboard",
+    "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+    "date": "2026-10-15",
+    "summary": "space · ♥625"
+   },
+   {
+    "title": "Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing",
+    "url": "https://huggingface.co/spaces/Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing",
+    "date": "2026-11-05",
+    "summary": "space · ♥99"
+   },
+   {
+    "title": "amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "url": "https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "date": "2026-09-25",
+    "summary": "space · ♥229"
+   },
+   {
+    "title": "waitinghere/Krea2T-Revamped",
+    "url": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped",
+    "date": "2026-10-19",
+    "summary": "space · ♥277"
+   },
+   {
+    "title": "hugging-apps/inkling-2-mini-3d-coder",
+    "url": "https://huggingface.co/spaces/hugging-apps/inkling-2-mini-3d-coder",
+    "date": "2026-11-29",
+    "summary": "space · ♥50"
+   }
+  ]
+ },
+ "reddit": {
+  "LocalLLaMA": [],
+  "comfyui": [],
+  "StableDiffusion": [],
+  "aivideo": [],
+  "GaussianSplatting": [],
+  "blender": [],
+  "unrealengine": [],
+  "robotics": []
+ },
+ "civitai": [
+  {
+   "title": "Anima",
+   "url": "https://civitai.com/models/2458426",
+   "date": "",
+   "summary": "Checkpoint · base: Anima · ↓335579"
+  },
+  {
+   "title": "Big Love",
+   "url": "https://civitai.com/models/897413",
+   "date": "",
+   "summary": "Checkpoint · base: Krea 2 · ↓216306"
+  },
+  {
+   "title": "【WAN2.1】IMG to VIDEO",
+   "url": "https://civitai.com/models/1309369",
+   "date": "",
+   "summary": "Workflows · base: Wan Video 14B i2v 480p · ↓107950"
+  },
+  {
+   "title": "Nova Anime AM",
+   "url": "https://civitai.com/models/2604424",
+   "date": "",
+   "summary": "Checkpoint · base: Anima · ↓74123"
+  },
+  {
+   "title": "UltraReal - Moss, Krea2, Klein9b",
+   "url": "https://civitai.com/models/2462105",
+   "date": "",
+   "summary": "LORA · base: Krea 2 Turbo · ↓61896"
+  },
+  {
+   "title": "Realism by Stable Yogi Krea2",
+   "url": "https://civitai.com/models/2786499",
+   "date": "",
+   "summary": "Checkpoint · base: Krea 2 · ↓55689"
+  },
+  {
+   "title": "Minimax H3 SEED HUNTER - Latent Upscaler, Seamless Video Continuation, Dialogue Gen Tool, Speedups, Ref Mods",
+   "url": "https://civitai.com/models/2881362",
+   "date": "",
+   "summary": "Workflows · base: MiniMax H3 · ↓52416"
+  },
+  {
+   "title": "80s Fantasy Movie",
+   "url": "https://civitai.com/models/789313",
+   "date": "",
+   "summary": "LORA · base: MiniMax H3 Image · ↓48778"
+  },
+  {
+   "title": "Moss Image Turbo LoRas",
+   "url": "https://civitai.com/models/3006599",
+   "date": "",
+   "summary": "LORA · base: MOSS Image · ↓45213"
+  },
+  {
+   "title": "Anima Workflows",
+   "url": "https://civitai.com/models/2426853",
+   "date": "",
+   "summary": "Workflows · base: Anima · ↓44962"
+  },
+  {
+   "title": "REED_XXX_illustrious_SDXL",
+   "url": "https://civitai.com/models/1717562",
+   "date": "",
+   "summary": "Checkpoint · base: Illustrious · ↓42293"
+  },
+  {
+   "title": "Lonecat’s Simple Speed Boost 🚀 Workflows | 简易加速工作流 (MiniMax H3, Krea 2, Qwen 2.1, ZIT, Klein_9b, Illustrious, Flux, Wan2.2, Qwen Image Edit)",
+   "url": "https://civitai.com/models/2600919",
+   "date": "",
+   "summary": "Workflows · base: MiniMax H3 · ↓35641"
+  },
+  {
+   "title": "TURBO for ANIMA (less steps)",
+   "url": "https://civitai.com/models/2619830",
+   "date": "",
+   "summary": "LORA · base: Anima · ↓32263"
+  },
+  {
+   "title": "Moody Moss Mix (Free download 免费下载)",
+   "url": "https://civitai.com/models/3007871",
+   "date": "",
+   "summary": "Checkpoint · base: MOSS Image · ↓29142"
+  },
+  {
+   "title": "Dark Ghibli Fairytales",
+   "url": "https://civitai.com/models/1349631",
+   "date": "",
+   "summary": "LORA · base: MiniMax H3 Image · ↓28744"
+  }
+ ],
+ "rss": {
+  "NVIDIA Developer Blog": [
+   {
+    "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+    "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+    "date": "2026-12-04",
+    "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,..."
+   },
+   {
+    "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+    "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+    "date": "2026-12-04",
+    "summary": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at..."
+   },
+   {
+    "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+    "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+    "date": "2026-12-03",
+    "summary": "NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result...."
+   },
+   {
+    "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+    "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+    "date": "2026-12-03",
+    "summary": "Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most..."
+   },
+   {
+    "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+    "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+    "date": "2026-12-03",
+    "summary": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and..."
+   },
+   {
+    "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+    "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
+    "date": "2026-12-02",
+    "summary": "Different RNA sequences can encode the same protein but produce different amounts, making sequence selection a major challenge for therapeutic RNA design. The..."
+   },
+   {
+    "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+    "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
+    "date": "2026-12-02",
+    "summary": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents..."
+   },
+   {
+    "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+    "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+    "date": "2026-12-02",
+    "summary": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding...."
+   },
+   {
+    "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+    "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+    "date": "2026-12-01",
+    "summary": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,..."
+   },
+   {
+    "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+    "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+    "date": "2026-12-01",
+    "summary": "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand,..."
+   },
+   {
+    "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+    "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
+    "date": "2026-12-01",
+    "summary": "Cellular networks continuously exchange radio signals with devices. Those signals also reflect off vehicles, buildings, and moving objects. Integrated sensing..."
+   },
+   {
+    "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+    "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+    "date": "2026-12-01",
+    "summary": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,..."
+   },
+   {
+    "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+    "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+    "date": "2026-11-30",
+    "summary": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is..."
+   }
+  ],
+  "NVIDIA Blog": [
+   {
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+    "date": "2026-12-03",
+    "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotli…"
+   },
+   {
+    "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+    "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+    "date": "2026-12-03",
+    "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and incr…"
+   },
+   {
+    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+    "date": "2026-12-03",
+    "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: bui…"
+   },
+   {
+    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+    "date": "2026-12-03",
+    "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washingt…"
+   },
+   {
+    "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+    "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+    "date": "2026-12-02",
+    "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and h…"
+   },
+   {
+    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+    "date": "2026-12-02",
+    "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and…"
+   },
+   {
+    "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+    "date": "2026-12-01",
+    "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instr…"
+   },
+   {
+    "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+    "date": "2026-12-01",
+    "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new …"
+   },
+   {
+    "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+    "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+    "date": "2026-12-01",
+    "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hy…"
+   },
+   {
+    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+    "date": "2026-12-01",
+    "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers …"
+   },
+   {
+    "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+    "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+    "date": "2026-12-01",
+    "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects witho…"
+   },
+   {
+    "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+    "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+    "date": "2026-12-01",
+    "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers…"
+   },
+   {
+    "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+    "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+    "date": "2026-12-01",
+    "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library fo…"
+   },
+   {
+    "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+    "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+    "date": "2026-12-01",
+    "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experi…"
+   },
+   {
+    "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+    "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+    "date": "2026-12-01",
+    "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only fu…"
+   },
+   {
+    "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+    "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+    "date": "2026-12-01",
+    "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to h…"
+   },
+   {
+    "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+    "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+    "date": "2026-12-01",
+    "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners ac…"
+   },
+   {
+    "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+    "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+    "date": "2026-12-01",
+    "summary": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally…"
+   }
+  ],
+  "GeekNews": [
+   {
+    "title": "SF를 싫어하는 사람들을 위한 SF",
+    "url": "https://news.hada.io/topic?id=38491&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "Flowers for Algernon 은 SF를 읽지 않는 사람에게도 다가가는 사례로, 지능을 높이는 실험적 수술이라는 설정 외에는 현실에 밀착한 이야기를 펼침 현재를 배경으로 평범한 사람에게 비범한 일이 벌어지는 이야기 가 일반 독자에게 더 잘 다가갈 수 있다는 가설을 탐색함 일반 독자가 SF를 접하는 경로는 주류 문학 작가가 SF 요소를 활용하는 경우 와 SF 작가가 일반 독자에게 호소력 있는 이야기를 쓰는 경우로 나뉨 현실과 가까운 SF가 베스트셀러가 될 것이라는 확장된 가설에는 Dune 이…"
+   },
+   {
+    "title": "타원곡선을 얼마나 빨리 깰 수 있을까?",
+    "url": "https://news.hada.io/topic?id=38490&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "ecdlp.live 는 타원곡선을 실제로 얼마나 빨리 깰 수 있는지 추적하는 일일 스피드런과 실시간 카나리 서비스임 36비트 브라우저 풀이 부터 TLS, Bitcoin, Ethereum, BLS12-381까지 범위를 넓혀, 연습용 문제와 실서비스용 곡선의 카나리를 함께 다룸 소수체 곡선 목록은 Pollard's rho 연산량 을 기준으로 브라우저 준비 운동, 일일 단거리, 단일/다중 GPU 마라톤, 레거시 단계, 실서비스 카나리로 나뉨 페어링 친화적 곡선 은 준비 운동부터 실서비스 카나리까지 포함…"
+   },
+   {
+    "title": "집중 공격받는 전자건강기록 플랫폼 OpenEMR",
+    "url": "https://news.hada.io/topic?id=38489&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "VulnCheck의 OpenEMR 카나리 인스턴스 에서 데이터베이스 자격 증명 탈취, 웹셸 배포, 지속성 확보와 SSH 백도어를 갖춘 악성 프로그램 실행이 관측됨 2026년 11월 8일 CVE가 할당된 취약점 가운데 5개는 24시간 안에 악용 되기 시작했으며, 전체 관측에서는 12개 IP가 8개 CVE를 겨냥해 1,000건 넘는 공격을 수행함 공격자는 임의 파일 읽기/쓰기와 SQL 삽입 으로 데이터베이스 접속 정보와 사용자 자격 증명을 노렸으며, 한 공격에서는 자격 증명 탈취부터 웹셸 배포 확인까…"
+   },
+   {
+    "title": "Mt. Gox, 12년이 지나도 채권자 상환을 끝내지 못함",
+    "url": "https://news.hada.io/topic?id=38488&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "Mt. Gox의 상환 기한이 네 번째로 연장돼 2027년 10월 31일 로 바뀜. 거래소가 출금을 중단한 지 13년 이상 지난 시점까지 절차가 이어지게 됨 2024년 7월 비트코인 상환 이 시작된 뒤 1년 안에 보유 비트코인의 약 4분의 3이 지급됐지만, 나머지 자산은 이후 거의 움직이지 않음 남은 상환은 거래소 계정 등록 미완료, 신원 확인 실패, 이체 문제 등으로 지연되고 있음. 필요한 서류 절차를 마친 채권자 대부분은 일찍 지급받음 상환 재원은 도난당한 코인을 회수한 것이 아니라, 주로 잊혀…"
+   },
+   {
+    "title": "Rust(게임), C#으로 재작성 중",
+    "url": "https://news.hada.io/topic?id=38487&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "Facepunch가 Rust를 자체 개발 전용 엔진 으로 옮기고 있으며, Steam의 new-engine 브랜치에 서버 빌드를 공개함 일부 대규모 공식 서버에 새 엔진을 적용한 테스트에서 기존 대비 약 10배의 서버 성능 을 확인함. 클라이언트에서도 비슷한 성과를 기대하지만 아직 결과를 공개하지 않음 새 렌더러는 GPU 주도 방식 으로 설계됐으며, Vulkan만 지원하고 셰이더를 전면 재작성함. 거의 모든 부분에 .NET 11 을 사용하고 적합한 곳에는 NativeAOT를 적용함 별도의 네트워크 …"
+   },
+   {
+    "title": "AI 주도 사기 경제: 설득 지식, 소비자 취약성과 역량 강화",
+    "url": "https://news.hada.io/topic?id=38486&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "온라인 사기는 빠르게 증가하며 디지털 시장 전반에서 소비자에게 상당한 피해를 주는 AI 기반 악의적 설득 시도 임 AI는 사기를 만들고 실행하기 쉽게 만드는 동시에 정교함과 규모 를 높임 소비자 취약성 은 악의적 설득에 넘어갈 가능성을 높일 수 있으며, 사기 피해의 결과로 새롭게 발생하거나 심화될 수도 있음 규제와 자율규제를 보완하려면 소비자가 사기에 대응할 수 있도록 역량 강화 가 필요함 대응 역량은 악의적 설득의 인식과 저항 , 피해 신고, 시간에 따른 회복과 적응을 통한 회복탄력성 에 초점을…"
+   },
+   {
+    "title": "Dario Amodei의 아내에 관한 정보 공유를 거부한 Claude",
+    "url": "https://news.hada.io/topic?id=38485&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "Dario Amodei의 아내에 관한 정보 공유를 거부한 Claude"
+   },
+   {
+    "title": "취리히 법률사무소 창문의 암호문 해독하기",
+    "url": "https://news.hada.io/topic?id=38484&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "취리히 Walder Wyss 법률사무소 의 창문에 설치된 기호 패널 6개를 해독한 결과, Ovid의 『변신 이야기』 중 세계의 네 시대를 다룬 라틴어 시와 작품 제작 기록이 드러남 기호를 모서리 위치와 선의 높이 로 코드화하고 반복되는 단어를 분석해, 글자마다 고정된 기호를 대응시키는 단순 치환 암호일 가능성을 확인함 모의 담금질과 4-그램 점수화 로 문자 대응 관계를 탐색함. 독일어 통계로는 실패했지만 라틴어 통계로 바꾸자 대부분 같은 정답에 수렴함 마지막 패널의 제작 기록 은 작품이 2015년…"
+   },
+   {
+    "title": "Show GN: Idiolect – 쓸수록 내 말귀를 알아듣는 1인용 로컬 macOS 음성 입력기 (Swift 6 + Rust + MLX)",
+    "url": "https://news.hada.io/topic?id=38483&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "클라우드 전송이나 구독료 없이 Apple Silicon 맥에서 오른쪽 Option 키를 누르고 평소처럼 말하면 커서에 바로 입력되는 로컬 macOS 음성 입력기입니다. (macOS 15+, MIT 라이선스) 1. 한국어·한영 실사용에 맞춘 <1ms Rust 정제 (외부 크레이트 0개) 추임새 제거 및 한영 조사 보존: \"어... 리액트로 풀리퀘스트 올릴게요\" → React로 PR 올릴게요 자가 정정(Self-Repair) 반영: \"두 시 아니 세 시에 슬랙으로 말고 메일로 보내줘\" → 세 시에 메…"
+   },
+   {
+    "title": "오픈소스 볼류메트릭 캡처 시스템",
+    "url": "https://news.hada.io/topic?id=38482&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "OpenVolCap 은 사람의 퍼포먼스를 4차원 데이터로 기록하는 무료 오픈소스 볼류메트릭 캡처 시스템으로, DIY 카메라 기반의 촬영과 데이터 처리 파이프라인을 제공함 Raspberry Pi 기반 카메라 로 24 또는 30fps 동기화 PoE 캡처 시스템을 구성할 수 있으며, 모노/스테레오/RGB-D 구성을 지원함 Apriltag 기반 자동 보정 으로 촬영 단위 또는 프레임 단위의 카메라 보정이 가능하며, 빠른 설정과 희소 카메라 배열을 지원함 한 번의 클릭으로 Postshot 또는 Instan…"
+   },
+   {
+    "title": "Minisign 2 출시, 양자내성 SLH-DSA 서명 지원",
+    "url": "https://news.hada.io/topic?id=38481&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "Minisign 2 가 양자내성 서명인 SLH-DSA 를 지원하며 출시됨. 장기간 유효하고 안전한 서명을 위해 기존 Ed25519 이후의 선택지를 도입함 SLH-DSA는 보수적인 해시 기반 서명 방식 으로, 알려진 양자 알고리듬 중 고전 알고리듬보다 효율적으로 이를 깨는 방법은 없음 128비트 보안 수준의 공개키가 32바이트 로 기존 Ed25519와 같음. 속도는 느리지만 주 용도인 소프트웨어 업데이트에서는 추가 비용이 실질적으로 미미함 점진적 업데이트 로 설계돼 기존 구현에서 SLH-DSA 구현…"
+   },
+   {
+    "title": "OpenAI CFO, “광고 매출 연환산 30억 달러”는 단 하루 실적을 연간으로 환산한 수치라고 밝혀",
+    "url": "https://news.hada.io/topic?id=38480&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "게시물에 따르면 OpenAI CFO 가 광고 매출 연환산 30억 달러를 단 하루 실적 으로 계산했다고 밝힘 연환산 30억 달러 는 실제 연간 매출이 아니라 하루 실적을 연간으로 환산한 값임 기준이 된 날은 사이버 먼데이(Cyber Monday) 였음 이 수치는 WSJ에 전달됐던 수치 임 제공된 본문에는 CFO의 직접 인용문 이나 별도 근거 링크, 구체적인 환산 계산식은 없음 광고 매출 연환산 수치의 기준 게시물에 따르면 OpenAI CFO 가 WSJ에 전달한 광고 매출 연환산 30억 달러 수치가 …"
+   },
+   {
+    "title": "운동은 주로 단백질 분해를 줄여 근육 크기를 키울 수도 있음",
+    "url": "https://news.hada.io/topic?id=38478&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "생쥐의 mTORC1 신호를 억제 하자 지속적인 기계적 과부하에 따른 근원섬유 수와 굵기 증가가 크게 줄어들어, 근육 성장의 초미세구조 적응에서 이 신호의 역할을 확인함 mTORC1은 단백질 합성을 촉진하기보다 단백질 분해를 제한해 축적을 허용 할 수 있다는 모델을 제안함 다만 이번 실험은 단백질 합성과 분해를 직접 측정하지 않았으며 , 운동의 근육 성장 효과가 주로 분해 감소 때문이라는 해석은 아직 검증할 가설임 FIM-ID 형광 영상법 으로 근원섬유를 정량화하고 근절 길이와 부피를 비교해, 관찰…"
+   },
+   {
+    "title": "기본 하드웨어의 4MB Macintosh Plus에서 실행하는 Linux 7.3",
+    "url": "https://news.hada.io/topic?id=38477&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "Nugget Linux 는 MMU가 없는 7.83MHz 68000 CPU와 RAM 4MB를 갖춘 Macintosh Plus에서 메인라인 Linux를 실행하며, 800KB 플로피로 부팅함 단일 플로피 구성 은 네트워크 없는 BusyBox 셸을, 플로피 2장 구성 은 네트워크와 데스크톱을 제공함 NADS 는 Nano-X 기반 초경량 데스크톱으로, Mac/Lisa/NeXT 스타일을 결합하고 Plus용 창 관리자와 파일 관리자를 갖춤 HFS 플로피 읽기/쓰기 를 지원하며, 데스크톱 설정을 Mac 플로피에…"
+   },
+   {
+    "title": "Tinybrowser: 브라우저 안에서 직접 실행되는 브라우저",
+    "url": "https://news.hada.io/topic?id=38476&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "tinybrowser 는 약 19MB의 단일 Rust 바이너리로 제공되는 실험적 헤드리스 브라우저이며, WebAssembly로 컴파일해 브라우저 안에서도 실행할 수 있음 Chrome DevTools Protocol 과 W3C WebDriver Classic/BiDi를 지원하며, Playwright와 Selenium도 작동할 것으로 예상하지만 호환성을 보장하지는 않음 Web Platform Tests 하위 테스트의 70.4%, 파일 기준 62.5%를 통과하며, 아직 모든 Web API를 구현하지는 …"
+   },
+   {
+    "title": "Tencent, 오픈 웨이트 모델과 추론 기록으로 미해결 수학 문제 65개 해결",
+    "url": "https://news.hada.io/topic?id=38475&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "Tencent의 평가에서 Hy4가 미해결 수학 문제 52개를 해결 했으며, 다중 에이전트 정리 증명 시스템 HyProver 와 결합해 추가로 13개를 해결함 기하학부터 이론 컴퓨터과학까지 140개 공개 미해결 문제 로 모델을 비교했으며, 웹 검색을 허용하고 모델 심사를 인간 전문가 검증으로 보완함 GPT-6.1 Sol 이 단일 시도 성공률 59.3%, 실행당 평균 비용 1.55달러로 가장 높은 성공률을 기록했으며, Hy4는 26.4%, 4.81달러를 기록함 Hy4가 완성됐다고 선언한 증명의 오류율…"
+   },
+   {
+    "title": "최첨단 AI 개발 속도를 조절하기 위한 모델 역량 측정",
+    "url": "https://news.hada.io/topic?id=38474&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "Anthropic이 사전학습 손실 곡선 을 공개하며, AI 개발 속도를 조절하려면 손실뿐 아니라 학습 후 역량, 감시 회피 능력, AI 연구 가속 정도를 함께 측정해야 한다고 제안함 사전학습 손실 은 모델 역량을 예측하는 유용한 지표지만 강화학습(RL)의 성과를 반영하지 못하며, 손실이 거의 같은 모델 사이에서도 종합 역량 점수에 큰 차이가 나타남 손실을 규제 기준으로 삼으면 실제 성능을 낮추지 않고 측정 손실만 높이는 학습 선택 이 유리해짐 사전학습만 제한하면 개발 자원이 강화학습으로 이동 해 …"
+   },
+   {
+    "title": "LLM UI의 문제 징후와 피하는 방법",
+    "url": "https://news.hada.io/topic?id=38473&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "UI의 시각 효과와 배치는 사용자의 위치 파악, 상태 전달, 인지적 마찰 감소 에 기여해야 하며, 도구의 기능이나 다음 행동을 이해하는 데 도움이 되지 않는 장식은 제거해야 함 LLM은 학습 데이터의 통계적 평균으로의 수렴 , 화려한 결과를 보상하는 RLHF, 내부 프롬프트 맥락의 사용자 화면 유출로 획일적이고 과장된 UI를 만듦 불필요한 고정폭 보조 라벨, 가짜 실시간 상태 배지, 보라색 그라데이션, 중첩 카드, 과도한 이모지 등은 기능보다 장식을 앞세우는 징후 임 사용자 문구는 기술 스택이나 …"
+   },
+   {
+    "title": "로컬 모델은 이제 충분히 쓸 만함",
+    "url": "https://news.hada.io/topic?id=38472&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "Qwen3.8-27B 는 개인적인 사용 경험에서 작업 영역의 거의 모든 과제를 해결했고, Inkling 2 Mini 도 비공개 벤치마크에서 충분히 쓸 만한 수준에 도달함 두 모델은 양자화하면 24GB 그래픽 카드 에서 실행되며, 이미지 입력과 20만 토큰 이상의 문맥 을 지원하는 8비트 양자화 KV 캐시를 활용할 수 있음 속도를 양보하면 약 1,000달러대 소비자용 GPU 로 유용한 로컬 에이전트를 시작할 수 있지만, 누구나 감당할 수 있는 비용은 아님 로컬 환경에는 호스팅 서비스 수준의 속도나 …"
+   },
+   {
+    "title": "Show GN: Claude Code·Cursor 토큰 소모를 줄이는 100% 로컬 MCP 서버 CDX Code Booster (MIT 오픈코어)",
+    "url": "https://news.hada.io/topic?id=38471&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-07",
+    "summary": "안녕하세요. 평소 Claude Code, Cursor, Codex, Antigravity 등을 오가며 개발하다가, 매번 수백~수천 줄짜리 소스 파일을 통째로 읽고 500줄짜리 테스트/빌드 에러 로그를 붙여 넣느라 5시간 세션 쿼터와 토큰이 금방 소진되는 문제가 답답해서 직접 만든 로컬 MCP 서버를 공유합니다. 핵심 기능 (100% 로컬 실행 · 외부 전송 없음) AST 스마트 파일 읽기 ( cdx_smart_file_read ) 120줄 이상 파일을 통째로 읽지 않고, 먼저 클래스·함수 심볼 지…"
+   }
+  ],
+  "TLDR AI": [
+   {
+    "title": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯",
+    "url": "https://tldr.tech/ai/2026-12-04",
+    "date": "2026-12-04",
+    "summary": ""
+   },
+   {
+    "title": "Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐",
+    "url": "https://tldr.tech/ai/2026-12-03",
+    "date": "2026-12-03",
+    "summary": ""
+   },
+   {
+    "title": "Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠",
+    "url": "https://tldr.tech/ai/2026-12-02",
+    "date": "2026-12-02",
+    "summary": ""
+   },
+   {
+    "title": "OpenAI’s manifestos 📜, Anthropic delays pretraining ⏳, Google flips Anthropic 📈",
+    "url": "https://tldr.tech/ai/2026-12-01",
+    "date": "2026-12-01",
+    "summary": ""
+   },
+   {
+    "title": "Gemini account bans 🛑, Nvidia Auto-ontology 🧠, Claude sabotage rumors 🥷",
+    "url": "https://tldr.tech/ai/2026-11-30",
+    "date": "2026-11-30",
+    "summary": ""
+   }
+  ],
+  "Hugging Face Blog": [
+   {
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "date": "2026-12-04",
+    "summary": ""
+   },
+   {
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://huggingface.co/blog/qwen4",
+    "date": "2026-12-04",
+    "summary": ""
+   },
+   {
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "date": "2026-12-03",
+    "summary": ""
+   },
+   {
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "date": "2026-12-03",
+    "summary": ""
+   },
+   {
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "date": "2026-12-02",
+    "summary": ""
+   },
+   {
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "url": "https://huggingface.co/blog/voice-code-bench",
+    "date": "2026-12-02",
+    "summary": ""
+   },
+   {
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "date": "2026-12-01",
+    "summary": ""
+   },
+   {
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "date": "2026-11-30",
+    "summary": ""
+   },
+   {
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "date": "2026-11-30",
+    "summary": ""
+   },
+   {
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "date": "2026-11-30",
+    "summary": ""
+   },
+   {
+    "title": "Edge AI in wonderland",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "date": "2026-11-30",
+    "summary": ""
+   }
+  ],
+  "ComfyUI Blog": [
+   {
+    "title": "Comfy Agent is now available in Desktop",
+    "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+    "date": "2026-12-04",
+    "summary": "Skills, custom node writing, and better knowledge. Help you in all comfy environments."
+   },
+   {
+    "title": "The little things that shipped in November",
+    "url": "https://blog.comfy.org/p/the-little-things-that-shipped-in-8a1",
+    "date": "2026-12-01",
+    "summary": "A fullscreen Bounding Boxes editor, video deflicker, tidier links in local ComfyUI, and faster model downloads are just the tip of the iceberg"
+   }
+  ],
+  "Blender Developers Blog": []
+ },
+ "arxiv": {
+  "all:\"video diffusion\" OR all:\"video generation\"": [
+   {
+    "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+    "url": "https://arxiv.org/abs/2612.06312v1",
+    "date": "2026-12-03",
+    "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-so…"
+   },
+   {
+    "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+    "url": "https://arxiv.org/abs/2612.06310v1",
+    "date": "2026-12-03",
+    "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional co…"
+   },
+   {
+    "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+    "url": "https://arxiv.org/abs/2612.06298v1",
+    "date": "2026-12-03",
+    "summary": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is particularly…"
+   },
+   {
+    "title": "IPE: Inverse Physics Engine for Video",
+    "url": "https://arxiv.org/abs/2612.06280v1",
+    "date": "2026-12-03",
+    "summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausibl…"
+   },
+   {
+    "title": "Diffusion-Based View Synthesis Revisited",
+    "url": "https://arxiv.org/abs/2612.06207v1",
+    "date": "2026-12-03",
+    "summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion mode…"
+   },
+   {
+    "title": "LayersAsFrames: Image Layer Decomposition as Video Generation",
+    "url": "https://arxiv.org/abs/2612.06004v1",
+    "date": "2026-12-03",
+    "summary": "Image layer decomposition unlocks fine-grained editability from flattened visuals by recovering an ordered stack of editable RGBA layers. Existing generative methods achieve this by heavily retrofitting image diffusion models with dedicated RGBA autoencoders, custom layer-axis mo…"
+   },
+   {
+    "title": "More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions",
+    "url": "https://arxiv.org/abs/2612.05906v1",
+    "date": "2026-12-03",
+    "summary": "Two people rarely perform the same action the same way. One may use a different grasp, hand, tool, or speed, yet reach the same outcome. We call these different ways of performing an action 'manners'. In contrast, current video generators often default to a single common manner w…"
+   },
+   {
+    "title": "Beyond Similarity: Rethinking Temporal Modeling for AI-Generated Video Detection",
+    "url": "https://arxiv.org/abs/2612.05826v1",
+    "date": "2026-12-03",
+    "summary": "As video generation models produce increasingly realistic frames, temporal relationships provide important forensic evidence beyond individual-frame appearance. Existing temporal detectors primarily characterize feature variations and similarities across frames, overlooking an im…"
+   },
+   {
+    "title": "One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit",
+    "url": "https://arxiv.org/abs/2612.05638v1",
+    "date": "2026-12-03",
+    "summary": "World models now keep persistent, geometry-consistent latent memory, but each consumer rebuilds its own copy: a latent cache for video generation, a rendered snapshot for language queries, a token bank for action policies. The same opened drawer is stored three times, and the cop…"
+   },
+   {
+    "title": "Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation",
+    "url": "https://arxiv.org/abs/2612.05610v1",
+    "date": "2026-12-03",
+    "summary": "Dense correspondence between non-rigid 3D shapes remains challenging under large changes in pose and geometry, irregular sampling, and topological noise. In this work, we show that the spatiotemporal prior of a pretrained video model can be repurposed for this task. Our key insig…"
+   },
+   {
+    "title": "PRProducer: Automated Video Creation with a Human-Like Creative Workflow",
+    "url": "https://arxiv.org/abs/2612.05608v1",
+    "date": "2026-12-03",
+    "summary": "Video creation is a creative process central to applications such as advertising, marketing, and digital storytelling. However, building an automated system that faithfully translates user intentions into editable video projects remains challenging. Although recent approaches emp…"
+   },
+   {
+    "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+    "url": "https://arxiv.org/abs/2612.05524v1",
+    "date": "2026-12-03",
+    "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insu…"
+   }
+  ],
+  "all:\"gaussian splatting\"": [
+   {
+    "title": "Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes",
+    "url": "https://arxiv.org/abs/2612.06255v1",
+    "date": "2026-12-03",
+    "summary": "Despite its ability to generate photorealistic scene reconstructions, 3D Gaussian Splatting (3DGS) SLAM still faces challenges in reliable camera tracking in scenes with limited texture or poor geometric structure. Recent approaches address degeneracies through Hessian analysis a…"
+   },
+   {
+    "title": "KeyLoc: Keypoints, Not Gaussians, as Landmarks for Visual Relocalization",
+    "url": "https://arxiv.org/abs/2612.05821v1",
+    "date": "2026-12-03",
+    "summary": "Visual relocalization methods based on 3D Gaussian Splatting have recently gained attention, achieving promising results. State-of-the-art methods typically adopt a coarse-to-fine pipeline, where the coarse stage initializes the camera pose by matching query keypoints to Gaussian…"
+   },
+   {
+    "title": "ML-2DGS: Real-Time 2D Gaussian Image Fitting for Individual Targets via Learned Gradient Dynamics",
+    "url": "https://arxiv.org/abs/2612.05695v1",
+    "date": "2026-12-03",
+    "summary": "Two-dimensional Gaussian splatting provides an explicit image representation that renders efficiently, but fitting a previously unseen image still requires costly optimization for that target. We present ML-2DGS, a learned optimizer that retains feedback from differentiable rende…"
+   },
+   {
+    "title": "CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting",
+    "url": "https://arxiv.org/abs/2612.05662v1",
+    "date": "2026-12-03",
+    "summary": "Query-based feed-forward 3D Gaussian reconstruction enables flexible primitive placement with a fixed query budget. Its effectiveness depends on allocating these queries to cover image observations and aggregating multi-view evidence through appropriate geometric relationships. W…"
+   },
+   {
+    "title": "EGSplat: Multiview Evidence-Guided Optimization for Sparse-View 3D Gaussian Splatting",
+    "url": "https://arxiv.org/abs/2612.05541v1",
+    "date": "2026-12-03",
+    "summary": "Sparse-view 3D Gaussian Splatting can fit input images with primitives that appear plausible near the training trajectory but produce floaters, billboard-like structures, and geometric drift under larger viewpoint changes. We view this instability as an evidence-allocation proble…"
+   },
+   {
+    "title": "MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting",
+    "url": "https://arxiv.org/abs/2612.05465v1",
+    "date": "2026-12-03",
+    "summary": "Dynamic Gaussian Splatting has recently emerged as a high-performance paradigm for the real-time reconstruction and rendering of non-rigid scenes. Despite its potential, existing methodologies for autonomous driving often necessitate costly manual 3D annotations, such as bounding…"
+   },
+   {
+    "title": "StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting",
+    "url": "https://arxiv.org/abs/2612.05243v1",
+    "date": "2026-12-03",
+    "summary": "Vision-based 4D occupancy forecasting provides future scene states for autonomous-driving planning. Existing methods typically predict discrete future frames through latent transition or motion propagation, making them sensitive to accumulated errors and fixed output timestamps. …"
+   },
+   {
+    "title": "Geometry-Aware Neural Rendering for High-Resolution Novel View Synthesis",
+    "url": "https://arxiv.org/abs/2612.04927v1",
+    "date": "2026-12-03",
+    "summary": "High-resolution feed-forward 3D Gaussian Splatting (3DGS) remains constrained by costly geometric reconstruction and difficulty preserving fine appearance details. Rendering refiners can improve visual quality but may produce source-inconsistent details when cross-view correspond…"
+   },
+   {
+    "title": "Wayfarer: Expanding Explorable 3D Worlds via Consistency-Driven Image Generation",
+    "url": "https://arxiv.org/abs/2612.04915v1",
+    "date": "2026-12-03",
+    "summary": "We present Wayfarer, a training-free method that builds and expands 3D Gaussian Splatting (3DGS) worlds from an image or text prompt, supporting all-direction viewing and exploration far from the starting position. Maintaining consistency over such expansion is challenging: video…"
+   },
+   {
+    "title": "GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos",
+    "url": "https://arxiv.org/abs/2612.04905v1",
+    "date": "2026-12-03",
+    "summary": "We present GAMMA, a feed-forward model that reconstructs 4D Gaussian Splatting from monocular videos, enabling dynamic novel view synthesis in real-time. Most existing approaches for dynamic scene modeling require multi-view videos as input or costly per-scene optimization. In co…"
+   },
+   {
+    "title": "UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains",
+    "url": "https://arxiv.org/abs/2612.04822v1",
+    "date": "2026-12-03",
+    "summary": "Legged robots require accurate perception of both their internal states and surrounding environments to traverse challenging terrains. Recent end-to-end perceptive locomotion approaches leverage world models to encode high-dimensional visual observations into compact latent repre…"
+   },
+   {
+    "title": "HOD: The Hyperspectral Object Dataset",
+    "url": "https://arxiv.org/abs/2612.04602v1",
+    "date": "2026-12-02",
+    "summary": "RGB images compress wavelength-dependent appearance into three channels, obscuring material and physical-state details that hyperspectral imaging can reveal. We introduce HOD, the largest high-resolution multi-view hyperspectral dataset and the first such dataset with paired high…"
+   }
+  ],
+  "all:\"digital twin\"": [
+   {
+    "title": "RECOON - Research Environment for Cyber Offensive Operations on Networks",
+    "url": "https://arxiv.org/abs/2612.05992v1",
+    "date": "2026-12-03",
+    "summary": "Cyber Ranges, usually known as digital twins for Cybersecurity used to learn and practice, are currently in their automation and integration era. The use of safe environments for Pentesting playgrounds is the optimal approach when referring to the Ethical Hacking learning process…"
+   },
+   {
+    "title": "Z-Twin: From Anatomy Atlas to Physics Simulation of the Human Body - Contracting Soft-Tissue Muscles Produce Functional Movement",
+    "url": "https://arxiv.org/abs/2612.05768v1",
+    "date": "2026-12-03",
+    "summary": "Human digital twins require models in which anatomical structures relate to physical function. We propose an anatomy-first approach that starts from an open anatomical atlas (Z-Anatomy) and progressively gives its structures mechanical function. As a proof of concept, we implemen…"
+   },
+   {
+    "title": "Robust Site-Specific Learning for Cellular Positioning Using Digital Twins",
+    "url": "https://arxiv.org/abs/2612.04913v1",
+    "date": "2026-12-03",
+    "summary": "We investigate data-driven models for positioning based on uplink RF signatures in wideband MIMO cellular systems, focusing on dense urban environments where GNSS-based positioning often incurs large errors. Multipath propagation in such settings leads to spatio-temporal signatur…"
+   },
+   {
+    "title": "Digital twins for blood pressure during cardiac surgery: Sky bridge functional autoencoders",
+    "url": "https://arxiv.org/abs/2612.04875v1",
+    "date": "2026-12-03",
+    "summary": "Arterial blood pressure (ABP) is measured continuously and is a primary monitoring and clinical decision tool during cardiac surgery. Patient-level ABP data is typically collected at high resolution (e.g., 120 Hz), consists of repeated cycles that correspond to individual heartbe…"
+   },
+   {
+    "title": "A digital twin of non-equilibrium flow in a strongly interacting Fermi gas",
+    "url": "https://arxiv.org/abs/2612.04514v1",
+    "date": "2026-12-02",
+    "summary": "Describing the non-equilibrium dynamics of strongly interacting quantum matter is a fundamental challenge across many areas of modern physics. The breakdown of the conventional quasiparticle picture makes it prohibitively complex to predict the dynamics of strongly correlated sys…"
+   },
+   {
+    "title": "Predictive-reactive digital twin for thermal-aware scheduling in multi-part wire arc additive manufacturing",
+    "url": "https://arxiv.org/abs/2612.04040v1",
+    "date": "2026-12-02",
+    "summary": "Heat accumulation limits productivity in wire arc additive manufacturing (WAAM): interpass cooling required for deposition quality leaves the machine idle for substantial periods. Interleaving deposition across parts can convert these intervals into productive operation, but requ…"
+   },
+   {
+    "title": "A Scalable Mobility-Aware Network Digital Twin for Full-Stack Beyond 5G Experimentation",
+    "url": "https://arxiv.org/abs/2612.03714v1",
+    "date": "2026-12-02",
+    "summary": "Realistic experimentation in urban 5G networks requires accounting for the interaction between user mobility, radio conditions, and network behavior. This paper proposes a Network Digital Twin (NDT) that combines realistic urban mobility representation with full-stack 5G emulatio…"
+   },
+   {
+    "title": "Toward Explainable Causal Digital Twins for Task-Oriented RAN Optimization",
+    "url": "https://arxiv.org/abs/2612.03535v1",
+    "date": "2026-12-02",
+    "summary": "Digital twins (DTs) enable pre-deployment validation of ubiquitous artificial intelligence in sustainable sixth-generation networks. Radio access network (RAN) DTs capture traffic dynamics, protocol operations, and radio conditions to evaluate resource-management and quality-of-s…"
+   },
+   {
+    "title": "Joint Information Freshness and Energy Optimization in Energy-Harvesting Digital Twin Networks",
+    "url": "https://arxiv.org/abs/2612.03501v1",
+    "date": "2026-12-02",
+    "summary": "Maintaining timely synchronization between physical systems and their digital twins (DTs) is challenging in large-scale wireless sensor networks, particularly when sensors rely on intermittent energy harvesting and contend for shared communication resources. This paper proposes a…"
+   },
+   {
+    "title": "EPGS-World: Contactable Physical Gaussian Worlds for Real-Time Simulation of Robot Interaction with Elastoplastic Environments",
+    "url": "https://arxiv.org/abs/2612.03496v1",
+    "date": "2026-12-02",
+    "summary": "Physically augmented Gaussian splatting can turn real environments into digital twins for training embodied agents. Extending these worlds to deformable terrain is difficult: Gaussian primitives usually serve only as a visual layer, so contact acts on geometry other than the rend…"
+   },
+   {
+    "title": "Articulating Static Splats: Skill-Evolving Agents for Parameterized 3DGS via Replay-based Policy Improvement",
+    "url": "https://arxiv.org/abs/2612.03233v1",
+    "date": "2026-12-02",
+    "summary": "Articulating a static 3D Gaussian Splatting (3DGS) asset enables controllable interaction with visual reconstructions, supporting interactive digital twins and virtual environments. LLM agents offer a promising route by combining semantic priors of object functionality with progr…"
+   },
+   {
+    "title": "Jev Digital Twin: Accurate, Cheap Twins of Individuals for Millions, via Theory of Mind Learned from Choices",
+    "url": "https://arxiv.org/abs/2612.03130v1",
+    "date": "2026-12-02",
+    "summary": "Market and financial researchers, policymakers and platforms need digital twins that know each person, say how sure they are and run affordably for millions. Prompted LLM twins vary too little across people and are often poorly calibrated: on held-out purchases, a released GPT-4.…"
+   }
+  ],
+  "all:\"3D generation\" OR all:\"text-to-3D\" OR all:\"image-to-3D\"": [
+   {
+    "title": "Dr. SAM3: Towards Generalizable Text-Prompted 3D Medical Segmentation",
+    "url": "https://arxiv.org/abs/2612.06248v1",
+    "date": "2026-12-03",
+    "summary": "Text-prompted medical segmentation offers a simple interface: name a target and obtain its mask. However, even strong benchmark accuracy does not guarantee transfer: existing models, including medical adaptations of SAM3, degrade on external datasets or when computed tomography (…"
+   },
+   {
+    "title": "RealRecon: Learning 3D Reconstruction on Real-World Data",
+    "url": "https://arxiv.org/abs/2612.06201v1",
+    "date": "2026-12-03",
+    "summary": "3D generative models reconstruct complete and detailed geometry from a handful of images, yet they learn almost exclusively from synthetic data, since real-world captures are incomplete and cannot trivially serve as targets for denoising-based training. We present RealRecon, whic…"
+   },
+   {
+    "title": "DuetCrafter: Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation",
+    "url": "https://arxiv.org/abs/2612.06105v1",
+    "date": "2026-12-03",
+    "summary": "Agentic coding has made 3D modeling increasingly interactive, yet existing modeling agents rely primarily on procedural scripts and struggle to represent intricate free-form geometry. We present \\method, a hybrid agentic 3D modeling framework that integrates native 3D generation …"
+   },
+   {
+    "title": "A2O: Asset-to-Occupancy for Vision-Only Semantic 3D Occupancy Auto-Labeling",
+    "url": "https://arxiv.org/abs/2612.05727v1",
+    "date": "2026-12-03",
+    "summary": "Vision-only automatic annotation has emerged as a scalable alternative to LiDAR-based manual labeling for 3D semantic occupancy. However, existing methods struggle to recover complete object geometry under occlusion and limited viewpoints, producing incomplete labels for downstre…"
+   },
+   {
+    "title": "TopoRefine: Geometry-Guided Topology Refinement for Native 3D Generation",
+    "url": "https://arxiv.org/abs/2612.05606v1",
+    "date": "2026-12-03",
+    "summary": "Recent advances in 3D generation have enabled the direct mesh generation with explicit vertices and faces, but their outputs may still lack fine details or contain unintended surface gaps. These defects can stem from misplaced or insufficient local vertices and may persist despit…"
+   },
+   {
+    "title": "ContiStyle3D: Continuous Reference-Guided 3D Stylization with Texture-Color Control",
+    "url": "https://arxiv.org/abs/2612.05511v1",
+    "date": "2026-12-03",
+    "summary": "Disentangling texture and color in 3D stylization remains challenging, as both attributes interact through a shared nonlinear decoder, making independent control difficult. We propose \\textbf{\\ourmethod}, a novel framework for continuous and disentangled texture-color stylization…"
+   },
+   {
+    "title": "A Simulation Framework for Evaluating Deep-Sea Nodule Collection Using Digital Asset Decoupling and Robot-Centric Streaming",
+    "url": "https://arxiv.org/abs/2612.05073v1",
+    "date": "2026-12-03",
+    "summary": "Deep-sea polymetallic nodules are a potential source of critical metals, and their collection requires sustained operation over wide seabed areas. Costly, poorly repeatable offshore trials make simulation important for comparing collection concepts. Scene construction requires ac…"
+   },
+   {
+    "title": "ArticuLatent: Grounding Articulation in Generative Latent Space",
+    "url": "https://arxiv.org/abs/2612.04937v1",
+    "date": "2026-12-03",
+    "summary": "Creating articulated 3D assets requires precise part geometry modeling and joint estimation, which remain challenging under scarce articulation supervision. Recent advances in static 3D generation offer a promising solution, allowing us to decouple geometry modeling from articula…"
+   },
+   {
+    "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
+    "url": "https://arxiv.org/abs/2612.04855v1",
+    "date": "2026-12-03",
+    "summary": "Generating 3D assets from text, images, or multiple views requires reconciling semantic understanding with geometric precision. Yet existing 3D generators largely specialize in individual input modalities, and it remains unclear how to unify them without sacrificing generation qu…"
+   },
+   {
+    "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+    "url": "https://arxiv.org/abs/2612.04328v1",
+    "date": "2026-12-02",
+    "summary": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointmap, and a sequence of intended human or robot motions, we pre…"
+   },
+   {
+    "title": "SimSure: Towards Behavior Guarantees for Interactive 3D Assets",
+    "url": "https://arxiv.org/abs/2612.04156v1",
+    "date": "2026-12-02",
+    "summary": "Large 3D datasets have transformed 3D vision and graphics, making it possible to train models that produce assets with high visual fidelity. However, visually convincing assets can fail under simulated interaction: a cabinet may tip over when its door is pulled, or its door may s…"
+   },
+   {
+    "title": "DEAL: Dense Multi-Modal Alignment of Frozen Unimodal Encoders",
+    "url": "https://arxiv.org/abs/2612.03913v1",
+    "date": "2026-12-02",
+    "summary": "Self-supervised learning on spatial modalities, such as images and 3D point clouds, produces token features that capture rich spatial structure. However, existing cross-modal alignment methods typically operate on whole inputs, discarding fine-grained spatial information. We prop…"
+   }
+  ],
+  "all:\"character animation\" OR all:\"motion generation\"": [
+   {
+    "title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model",
+    "url": "https://arxiv.org/abs/2612.06159v1",
+    "date": "2026-12-03",
+    "summary": "Humanoid robots have made significant progress in motion control and whole-body motion tracking. However, existing systems predominantly rely on preplanned trajectories or teleoperation. Enabling autonomous and stable whole-body motion control from high-level task instructions re…"
+   },
+   {
+    "title": "MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions",
+    "url": "https://arxiv.org/abs/2612.05191v1",
+    "date": "2026-12-03",
+    "summary": "Recent advances in multimodal motion generation and whole-body control have enabled humanoid robots to perform expressive motions conditioned on text or music. However, generating an entire reference trajectory before execution delays motion onset and prevents the robot from resp…"
+   },
+   {
+    "title": "LangSteer: Inference-Time Steering of Generative Policies with Language-Derived Value Maps",
+    "url": "https://arxiv.org/abs/2612.04646v1",
+    "date": "2026-12-02",
+    "summary": "A robot helping a person in unstructured environments must adapt the same skill to many situations to align with the person's directed preference. Natural language is an intuitive interface for this kind of guidance, yet the dominant approach to language-conditioned manipulation …"
+   },
+   {
+    "title": "RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
+    "url": "https://arxiv.org/abs/2612.02450v1",
+    "date": "2026-12-01",
+    "summary": "Animation of human characters and control of humanoid robots both require generative models of interaction. Generated interactions should adhere to input instructions, scene context, social norms and physical plausibility. While recent work has made great progress in human motion…"
+   },
+   {
+    "title": "RIVEN: Reaction Intent Vector and Evidence Network for Egocentric Reaction Motion Generation",
+    "url": "https://arxiv.org/abs/2612.02003v1",
+    "date": "2026-12-01",
+    "summary": "Egocentric reaction motion generation requires predicting how a camera wearer may physically respond to an observed event, rather than recognizing the event or synthesizing motion from an explicit action description. We study this task with real first-person videos that end befor…"
+   },
+   {
+    "title": "Pace Motion Your Way: Decoupling Content and Timing in Motion Tokenization",
+    "url": "https://arxiv.org/abs/2612.01596v1",
+    "date": "2026-12-01",
+    "summary": "Discrete motion tokenization has been widely adopted for text-to-motion generation, enabling compact representations for generative modeling. However, existing tokenization typically encodes motion at fixed temporal intervals, coupling motion content with execution speed. This le…"
+   },
+   {
+    "title": "Reinforcement Learning for Diverse Motion Tracking in Musculoskeletal Simulation with Biased Sampling",
+    "url": "https://arxiv.org/abs/2612.01350v1",
+    "date": "2026-12-01",
+    "summary": "Musculoskeletal simulation is an important tool that gives insights into the kinematics, kinetics and most importantly joint loads for human motion. Recent approaches have focused on training controllers using reinforcement learning to track a given reference trajectory under the…"
+   },
+   {
+    "title": "Gravity- and Shear-Driven Turbulence in Multiphase Galactic Disks: Fluid Reynolds Stress and Bidirectional Cross-Scale Coupling",
+    "url": "https://arxiv.org/abs/2612.00872v1",
+    "date": "2026-12-01",
+    "summary": "What sustains supersonic turbulence in galactic gas disks remains unsettled. We present three-dimensional global hydrodynamic simulations of a self-gravitating gas disk (radius ~2 kpc) with radiative cooling and heating that produce a multiphase medium, rather than a shearing box…"
+   },
+   {
+    "title": "ManyBody: Towards Physics in Body-Aware Text-to-Motion Generation",
+    "url": "https://arxiv.org/abs/2612.00865v1",
+    "date": "2026-12-01",
+    "summary": "Text-to-motion models generate plausible movement, but for no one in particular: their output is a generic skeleton, with no mass and no contact with the ground. Three gaps stand in the way of physically meaningful generation: there are no data in which the same motions are perfo…"
+   },
+   {
+    "title": "Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot",
+    "url": "https://arxiv.org/abs/2612.00551v2",
+    "date": "2026-11-30",
+    "summary": "Text-to-motion generators are judged by kinematic metrics such as foot skating, ground penetration and floating, and their output now drives humanoid robots. We test whether these metrics predict which generated motions a simulated Unitree G1 can execute. We send 7,920 motions fr…"
+   },
+   {
+    "title": "AdjointMimic: Hybrid Physics-Neural Adjoints for Generalizable Musculoskeletal Motion Imitation",
+    "url": "https://arxiv.org/abs/2612.00517v1",
+    "date": "2026-11-30",
+    "summary": "Musculoskeletal humanoids have many muscles actuating far fewer joints, resulting in a high-dimensional, underdetermined control problem that makes efficient and generalizable policy learning challenging. Learned world models enable efficient first-order optimization through diff…"
+   },
+   {
+    "title": "HumanBridge: Bridging Dissimilar Human Motions with Contact Planning",
+    "url": "https://arxiv.org/abs/2611.39566v1",
+    "date": "2026-11-29",
+    "summary": "Connecting two existing motions is a fundamental operation in character animation. Both clips must be played back unchanged, yet they usually come from different motions and disagree in pose, velocity, and gait phase, so no ground-truth transition exists. Inertialization keeps th…"
+   }
+  ],
+  "all:\"world model\" AND cat:cs.CV": [
+   {
+    "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+    "url": "https://arxiv.org/abs/2612.06312v1",
+    "date": "2026-12-03",
+    "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-so…"
+   },
+   {
+    "title": "Decodable, Not Transferable: Latent Actions Across Worlds",
+    "url": "https://arxiv.org/abs/2612.06101v1",
+    "date": "2026-12-03",
+    "summary": "Latent action models aim to make unlabeled video useful for learning controllable world models by inferring latent actions from visual transitions. For these latents to serve as reusable action representations, however, their semantics must remain consistent across changes in vis…"
+   },
+   {
+    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+    "url": "https://arxiv.org/abs/2612.05986v1",
+    "date": "2026-12-03",
+    "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing …"
+   },
+   {
+    "title": "The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences",
+    "url": "https://arxiv.org/abs/2612.05956v1",
+    "date": "2026-12-03",
+    "summary": "Move the camera away from its training view, and a robot policy often fails, although the task has not changed. The move changes what the policy sees, not what its actions do to the scene. Existing methods treat this failure as a problem of perception. They imitate rendered views…"
+   },
+   {
+    "title": "Cosmos as a Few-Shot Robot Learner",
+    "url": "https://arxiv.org/abs/2612.05803v1",
+    "date": "2026-12-03",
+    "summary": "Pretrained world models offer a potential foundation for data-efficient robot learning, yet the best way to extract useful representations for control is unclear. We investigate Cosmos3-Nano-16B as a few-shot robot learner, freezing its weights and training only a lightweight beh…"
+   },
+   {
+    "title": "GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction",
+    "url": "https://arxiv.org/abs/2612.05724v1",
+    "date": "2026-12-03",
+    "summary": "Reconstructing a three-dimensional computed tomography from a pair of two-dimensional chest radiographs could bring volumetric information to low-cost, point-of-care settings. However, the problem is severely ill-posed, and existing methods trained under pixel-fidelity objectives…"
+   },
+   {
+    "title": "One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit",
+    "url": "https://arxiv.org/abs/2612.05638v1",
+    "date": "2026-12-03",
+    "summary": "World models now keep persistent, geometry-consistent latent memory, but each consumer rebuilds its own copy: a latent cache for video generation, a rendered snapshot for language queries, a token bank for action policies. The same opened drawer is stored three times, and the cop…"
+   },
+   {
+    "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+    "url": "https://arxiv.org/abs/2612.05524v1",
+    "date": "2026-12-03",
+    "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insu…"
+   },
+   {
+    "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+    "url": "https://arxiv.org/abs/2612.05396v1",
+    "date": "2026-12-03",
+    "summary": "Interactive world models must follow navigation commands and preserve spatial memory over long interactions. Existing benchmarks rarely evaluate interactions beyond several minutes. We introduce WBench-Long, a benchmark of 840 first-person navigation sessions across 120 environme…"
+   },
+   {
+    "title": "Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching",
+    "url": "https://arxiv.org/abs/2612.05187v1",
+    "date": "2026-12-03",
+    "summary": "World-Action Models (WAMs) unify predictive world modeling with closed-loop policy generation for autonomous driving, yet prevailing pixel-level and unconstrained latent reconstruction objectives suffer from a severe objective mismatch in complex urban scenes. We propose MinSu-WA…"
+   },
+   {
+    "title": "AwakenWM: Scaling Video World Models by Eliciting Broad Visual Dynamics",
+    "url": "https://arxiv.org/abs/2612.05175v1",
+    "date": "2026-12-03",
+    "summary": "Video world models predict future video frames conditioned on current visual state and input actions. Many approaches adapt pretrained video models into interactive video world models by fine-tuning them on some carefully curated action-labeled videos. However, acquiring such dat…"
+   },
+   {
+    "title": "Non-Equilibrium Steady State Flow Model",
+    "url": "https://arxiv.org/abs/2612.05097v1",
+    "date": "2026-12-03",
+    "summary": "We propose the Non-Equilibrium Steady State Flow Model (NessFlow), a novel generative paradigm motivated by non-equilibrium steady-state thermodynamics. Unlike diffusion-based models, which learn a time-dependent transport between distributions, NessFlow learns a field that prese…"
+   }
+  ]
+ },
+ "github": {
+  "topic:comfyui created:>{month_ago}": [
+   {
+    "title": "phil-haderer/pxc",
+    "url": "https://github.com/phil-haderer/pxc",
+    "date": "2026-11-17",
+    "summary": "★260 · Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as new layers. Windows and Linux (tested on Linux Mint)."
+   },
+   {
+    "title": "PrivateInverter/ComfyUI",
+    "url": "https://github.com/PrivateInverter/ComfyUI",
+    "date": "2026-12-02",
+    "summary": "★208 · Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible."
+   },
+   {
+    "title": "benjiyaya/ComfyUI-ReaVideoBreakdown",
+    "url": "https://github.com/benjiyaya/ComfyUI-ReaVideoBreakdown",
+    "date": "2026-11-22",
+    "summary": "★197 · Shot-by-shot video reverse engineering for ComfyUI — rea-video style breakdowns (VIDEO.md) using the native VLM text encoder"
+   },
+   {
+    "title": "fuyi25/MiniMax-H3-Tiny",
+    "url": "https://github.com/fuyi25/MiniMax-H3-Tiny",
+    "date": "2026-11-19",
+    "summary": "★196 · H3-Tiny: pruned MiniMax-H3 (33B → 17B → 14B) for video + audio generation, with ComfyUI support"
+   },
+   {
+    "title": "pixelaigc/ComfyUI-MiniMax-H3-pi-H3-Workflow",
+    "url": "https://github.com/pixelaigc/ComfyUI-MiniMax-H3-pi-H3-Workflow",
+    "date": "2026-11-23",
+    "summary": "★177 · Accelerated MiniMax H3 FL2VA workflow for ComfyUI: first/last-frame video with synchronized audio, pi-H3 2/4-step adapters, Sol attention and DWD decoding. RTX 3060 12GB tested."
+   },
+   {
+    "title": "Sleiman-Eid/ralor-dlss5-enhancer",
+    "url": "https://github.com/Sleiman-Eid/ralor-dlss5-enhancer",
+    "date": "2026-11-27",
+    "summary": "★175 · Tune your visual pipeline, swap presets, and shape the look you want."
+   },
+   {
+    "title": "tensorforger/ComfyUI-Steppe",
+    "url": "https://github.com/tensorforger/ComfyUI-Steppe",
+    "date": "2026-11-21",
+    "summary": "★174 · Generative latent upscaler for ComfyUI: 2×/4× image and video upscaling and 2× frame rate in Wan 2.1 / Qwen-Image latent space. One step, decoded directly by the VAE, no second sampling pass."
+   },
+   {
+    "title": "Pixelailabs/ComfyUI-H3-FaceFix-PixelAILabs",
+    "url": "https://github.com/Pixelailabs/ComfyUI-H3-FaceFix-PixelAILabs",
+    "date": "2026-11-19",
+    "summary": "★137 · Fix melted, blurry far faces in MiniMax H3 videos in ComfyUI. No re-render, original audio kept. Workflow + H3 Face Size Fade node by PixelAI Labs."
+   },
+   {
+    "title": "lingdongbudong/Comfyui-K2-Editorial",
+    "url": "https://github.com/lingdongbudong/Comfyui-K2-Editorial",
+    "date": "2026-11-14",
+    "summary": "★133 · ComfyUI 节点：Krea2 白垩光长文提示词自动装配 · 710 母题 × 2432 角色 · 纯本地零联网 · 只生成提示词不生成图片 ｜ 作者灵冻不冻，B 站有插件使用教学视频：space.bilibili.com/516891894 ｜ ⛔ 未经许可禁止商用 · 禁止二次包装分发 / Commercial use & redistribution prohibited"
+   },
+   {
+    "title": "Overstar66/prompt-workbench",
+    "url": "https://github.com/Overstar66/prompt-workbench",
+    "date": "2026-11-09",
+    "summary": "★116 · Local anime prompt workbench — WD14 image-to-tags, AI expand, 18k+ tag library, one-click MOSS / WAI / Pony prompts. 本地运行的动漫提示词工作台：图反推 · AI 扩写 · 标签拼装 · 三种模型提示词"
+   }
+  ],
+  "topic:gaussian-splatting created:>{month_ago}": [
+   {
+    "title": "electronicarts/perf-gs",
+    "url": "https://github.com/electronicarts/perf-gs",
+    "date": "2026-11-11",
+    "summary": "★356 · Fast. Lean. Cross-vendor. Slang-based 3D Gaussian Splatting (3DGS) training in 10 seconds: extensible & efficient differentiable rendering."
+   },
+   {
+    "title": "cobanov/pixelart-gaussiansplat",
+    "url": "https://github.com/cobanov/pixelart-gaussiansplat",
+    "date": "2026-11-15",
+    "summary": "★182 · Pixel-art Gaussian splats in the browser: scenes written in code, converted 3D models, and the tools to make your own."
+   },
+   {
+    "title": "niconielsen32/open-reality-view",
+    "url": "https://github.com/niconielsen32/open-reality-view",
+    "date": "2026-12-01",
+    "summary": "★163 · Research replica of a surround-camera 'reality view': a causal, streaming 3D world rendered from a free virtual camera. Non-commercial research use."
+   },
+   {
+    "title": "NicolasDrum/splat-repair",
+    "url": "https://github.com/NicolasDrum/splat-repair",
+    "date": "2026-11-16",
+    "summary": "★156 · Editor for Gaussian splats with a repair brush: paint over what should go and the surface is rebuilt."
+   },
+   {
+    "title": "michaelrubloff/splat-walkthrough",
+    "url": "https://github.com/michaelrubloff/splat-walkthrough",
+    "date": "2026-12-03",
+    "summary": "★87 · Turn a Gaussian splat into video that looks filmed on a phone. A free skill for Claude Code and other AI coding agents, rendering with Remotion, HyperFrames or PlayCanvas."
+   },
+   {
+    "title": "alanfeiyuchang/out-of-body",
+    "url": "https://github.com/alanfeiyuchang/out-of-body",
+    "date": "2026-11-24",
+    "summary": "★50 · A third-person \"reality view\" of yourself from a single phone camera. Inspired by Tesla FSD's visualization."
+   },
+   {
+    "title": "voyager-so/vauss",
+    "url": "https://github.com/voyager-so/vauss",
+    "date": "2026-11-12",
+    "summary": "★48 · Fast Gaussian splat reconstruction for Blender, agents, and reusable 3D worlds"
+   },
+   {
+    "title": "hh-hang/spark-shadow",
+    "url": "https://github.com/hh-hang/spark-shadow",
+    "date": "2026-11-30",
+    "summary": "★25 · Real-time Gaussian splat shadows for Spark"
+   },
+   {
+    "title": "fabianfreund/SplatCraft",
+    "url": "https://github.com/fabianfreund/SplatCraft",
+    "date": "2026-11-18",
+    "summary": "★22 · Cross-platform Gaussian Splatting studio: drop photos/videos, align, train with live preview, export. Plugin-based, non-destructive."
+   },
+   {
+    "title": "Well-Made/ComfyUI-SHARP-Gaussian-Stereo",
+    "url": "https://github.com/Well-Made/ComfyUI-SHARP-Gaussian-Stereo",
+    "date": "2026-11-26",
+    "summary": "★22 · A standalone ComfyUI extension for Apple SHARP, bringing single-image 3D Gaussian Splatting and an interactive stereo viewer with adjustable depth, splat size, and camera controls."
+   }
+  ],
+  "topic:digital-twin created:>{month_ago}": [
+   {
+    "title": "james-joobs/awesome-nvidia-physical-ai",
+    "url": "https://github.com/james-joobs/awesome-nvidia-physical-ai",
+    "date": "2026-11-09",
+    "summary": "★53 · An independent bilingual guide to NVIDIA Physical AI. Find tools, models, and workflows for robotics, simulation, and autonomous driving."
+   },
+   {
+    "title": "Real2SimHub/Real2SimLab",
+    "url": "https://github.com/Real2SimHub/Real2SimLab",
+    "date": "2026-11-17",
+    "summary": "★48 · A unified platform for real-to-simulation. Any method, any benchmark: true to each, together on one scorecard."
+   },
+   {
+    "title": "DicoLian/tmcm-6110-3d-simulator",
+    "url": "https://github.com/DicoLian/tmcm-6110-3d-simulator",
+    "date": "2026-11-18",
+    "summary": "★40 · Trinamic TMCM-6110 1–6 Axes 3D Motion Controller Simulator & Digital Twin (9-Byte Binary TMCL / WPF 3D)"
+   },
+   {
+    "title": "RealMithrandir/living-boston",
+    "url": "https://github.com/RealMithrandir/living-boston",
+    "date": "2026-12-01",
+    "summary": "★33 · A live 3D miniature of Greater Boston in the browser: real trains, planes, ships, weather and tides from about 150 open data feeds."
+   },
+   {
+    "title": "claudiakitova/lifekeeper",
+    "url": "https://github.com/claudiakitova/lifekeeper",
+    "date": "2026-11-16",
+    "summary": "★21 · Reclaim your data and start your digital self: everything about you in one place, on your own computer"
+   },
+   {
+    "title": "OkbaBenatia/AIoT-Autonomous-Security-Lab",
+    "url": "https://github.com/OkbaBenatia/AIoT-Autonomous-Security-Lab",
+    "date": "2026-12-01",
+    "summary": "★6 · Interactive, deterministic educational simulation of an agentic AI workflow securing a smart-building IoT digital twin (React + TypeScript, fully offline)."
+   },
+   {
+    "title": "mskvarc/andromeda",
+    "url": "https://github.com/mskvarc/andromeda",
+    "date": "2026-11-08",
+    "summary": "★5 · Strict NGSI-LD context broker in Rust, with the full ETSI v1.9.1 API. Built for smart cities, digital twins and data spaces."
+   },
+   {
+    "title": "2993845045zhy/openarm_studio",
+    "url": "https://github.com/2993845045zhy/openarm_studio",
+    "date": "2026-11-17",
+    "summary": "★4 · OpenArm v1.0 双臂直连上位机：力控（重力/摩擦/关节阻抗）+ 示教录制回放 + IK + 3D 数字孪生（PySide6 + openarm_driver，无 ROS）"
+   },
+   {
+    "title": "Sirl1314/ai-persona-clone",
+    "url": "https://github.com/Sirl1314/ai-persona-clone",
+    "date": "2026-11-25",
+    "summary": "★4 · Your chat history in, a persona agent out. 9,815 条真实对话训出的 AI 分身：QLoRA 微调 Qwen2.5-7B，再挂 11 个 AstrBot 插件。看得懂图，发得出表情包，搜得了实时信息，记得住提醒和上下文。4.7GB，单张 10GB 显卡常驻。"
+   },
+   {
+    "title": "HoneyMeta/SimFactory",
+    "url": "https://github.com/HoneyMeta/SimFactory",
+    "date": "2026-11-12",
+    "summary": "★4 · Open-source virtual factory (智能仿真工厂): process-model simulation with real OPC UA / Modbus TCP / MQTT, soft PLC, 3D workbench, teaching platform. Pairs with SmartMOM."
+   }
+  ],
+  "topic:video-generation created:>{month_ago}": [
+   {
+    "title": "JamesDimachkie/make-the-film",
+    "url": "https://github.com/JamesDimachkie/make-the-film",
+    "date": "2026-11-29",
+    "summary": "★659 · Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief"
+   },
+   {
+    "title": "lumtekvn/lumreels",
+    "url": "https://github.com/lumtekvn/lumreels",
+    "date": "2026-11-27",
+    "summary": "★572 · Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents."
+   },
+   {
+    "title": "sirioberati/ai-filmmaking-camera-control-seedance-2-5",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5",
+    "date": "2026-11-07",
+    "summary": "★470 · AI filmmaking camera control with Seedance 2.5 and three.js: direct the camera with a reference video. 137 cinematic camera moves and templates, prompts, Tein MCP and API setup. Get a Seedance 2.5 key…"
+   },
+   {
+    "title": "fujc683/seedance-2-5-flash-free-tier",
+    "url": "https://github.com/fujc683/seedance-2-5-flash-free-tier",
+    "date": "2026-11-16",
+    "summary": "★454 · How many seconds of Seedance 2.5 Flash free credits buy."
+   },
+   {
+    "title": "fujc683/seedance-2-5-flash-api-proxy",
+    "url": "https://github.com/fujc683/seedance-2-5-flash-api-proxy",
+    "date": "2026-11-16",
+    "summary": "★443 · Seedance 2.5 Flash relay API: one key, Alipay payment, no VPN needed."
+   },
+   {
+    "title": "fujc683/seedance-2-5-flash-alternatives",
+    "url": "https://github.com/fujc683/seedance-2-5-flash-alternatives",
+    "date": "2026-11-16",
+    "summary": "★442 · Seedance 2.5 Flash vs Seedance 2.0, Kling 4.0 Flash and Veo 3."
+   },
+   {
+    "title": "fujc683/seedance-2-5-flash-reference-video",
+    "url": "https://github.com/fujc683/seedance-2-5-flash-reference-video",
+    "date": "2026-11-16",
+    "summary": "★437 · Control Seedance 2.5 Flash motion with a first frame or reference clip."
+   },
+   {
+    "title": "fujc683/seedance-2-5-flash-camera-movements",
+    "url": "https://github.com/fujc683/seedance-2-5-flash-camera-movements",
+    "date": "2026-11-16",
+    "summary": "★434 · 12 camera moves for text-to-video, with copy-paste prompt phrases."
+   },
+   {
+    "title": "fujc683/cheap-video-api",
+    "url": "https://github.com/fujc683/cheap-video-api",
+    "date": "2026-11-16",
+    "summary": "★434 · Every video model ranked by price per second, with a realistic workflow budget."
+   },
+   {
+    "title": "fujc683/seedance-2-5-flash-api",
+    "url": "https://github.com/fujc683/seedance-2-5-flash-api",
+    "date": "2026-11-16",
+    "summary": "★432 · Seedance 2.5 Flash API: text-to-video endpoint, parameters and errors."
+   }
+  ],
+  "topic:text-to-video created:>{month_ago}": [
+   {
+    "title": "threerocks/article2media",
+    "url": "https://github.com/threerocks/article2media",
+    "date": "2026-11-08",
+    "summary": "★634 · 把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code / Codex Skill。21 套主题，自动验收，零 npm 依赖。"
+   },
+   {
+    "title": "lumtekvn/lumreels",
+    "url": "https://github.com/lumtekvn/lumreels",
+    "date": "2026-11-27",
+    "summary": "★572 · Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents."
+   },
+   {
+    "title": "fujc683/seedance-2-5-flash-free-tier",
+    "url": "https://github.com/fujc683/seedance-2-5-flash-free-tier",
+    "date": "2026-11-16",
+    "summary": "★454 · How many seconds of Seedance 2.5 Flash free credits buy."
+   },
+   {
+    "title": "fujc683/seedance-2-5-flash-api-proxy",
+    "url": "https://github.com/fujc683/seedance-2-5-flash-api-proxy",
+    "date": "2026-11-16",
+    "summary": "★443 · Seedance 2.5 Flash relay API: one key, Alipay payment, no VPN needed."
+   },
+   {
+    "title": "fujc683/seedance-2-5-flash-alternatives",
+    "url": "https://github.com/fujc683/seedance-2-5-flash-alternatives",
+    "date": "2026-11-16",
+    "summary": "★442 · Seedance 2.5 Flash vs Seedance 2.0, Kling 4.0 Flash and Veo 3."
+   },
+   {
+    "title": "fujc683/seedance-2-5-flash-reference-video",
+    "url": "https://github.com/fujc683/seedance-2-5-flash-reference-video",
+    "date": "2026-11-16",
+    "summary": "★437 · Control Seedance 2.5 Flash motion with a first frame or reference clip."
+   },
+   {
+    "title": "fujc683/seedance-2-5-flash-camera-movements",
+    "url": "https://github.com/fujc683/seedance-2-5-flash-camera-movements",
+    "date": "2026-11-16",
+    "summary": "★434 · 12 camera moves for text-to-video, with copy-paste prompt phrases."
+   },
+   {
+    "title": "fujc683/cheap-video-api",
+    "url": "https://github.com/fujc683/cheap-video-api",
+    "date": "2026-11-16",
+    "summary": "★434 · Every video model ranked by price per second, with a realistic workflow budget."
+   },
+   {
+    "title": "fujc683/seedance-2-5-flash-api",
+    "url": "https://github.com/fujc683/seedance-2-5-flash-api",
+    "date": "2026-11-16",
+    "summary": "★432 · Seedance 2.5 Flash API: text-to-video endpoint, parameters and errors."
+   },
+   {
+    "title": "fujc683/ai-video-api-gateway",
+    "url": "https://github.com/fujc683/ai-video-api-gateway",
+    "date": "2026-11-16",
+    "summary": "★431 · One OpenAI-compatible endpoint for Seedance, Kling, Wan, PixVerse and Veo."
+   }
+  ],
+  "topic:3d-generation created:>{month_ago}": [
+   {
+    "title": "Halley-Lab/Awesome-3D-Coding",
+    "url": "https://github.com/Halley-Lab/Awesome-3D-Coding",
+    "date": "2026-11-20",
+    "summary": "★113 · A curated collection of benchmarks, datasets, models, and agents for creating and editing 3D content through executable code."
+   },
+   {
+    "title": "Tripo-Developer/Tripo-Studio-MCP",
+    "url": "https://github.com/Tripo-Developer/Tripo-Studio-MCP",
+    "date": "2026-11-10",
+    "summary": "★46 · Official Skill and OAuth setup for Tripo Studio MCP — generate, edit, rig, and export 3D models from any MCP-compatible AI agent."
+   },
+   {
+    "title": "Windkaiser21553/resp-namvis",
+    "url": "https://github.com/Windkaiser21553/resp-namvis",
+    "date": "2026-11-23",
+    "summary": "★28 · Generate consistent multi-view images from sparse views with fast next-scale autoregressive synthesis for 3D content creation."
+   },
+   {
+    "title": "PolyzonOrg/PolyzonMaker",
+    "url": "https://github.com/PolyzonOrg/PolyzonMaker",
+    "date": "2026-11-11",
+    "summary": "★7 · Turn a photo or a few words into a print-ready 3D model on your own computer. Free and open source for Windows, macOS and Linux."
+   },
+   {
+    "title": "TwelveNights/ComfyUI-3D-rocm",
+    "url": "https://github.com/TwelveNights/ComfyUI-3D-rocm",
+    "date": "2026-11-13",
+    "summary": "★5 · Image to textured 3D asset in ComfyUI on AMD GPUs (ROCm, Windows + Linux): TripoSG and Hunyuan3D-2.1 PBR texturing nodes, no CUDA extensions"
+   },
+   {
+    "title": "Leizhidong-creator/modelpick",
+    "url": "https://github.com/Leizhidong-creator/modelpick",
+    "date": "2026-11-19",
+    "summary": "★5 · The model router for AI agents — pick the best model at every node and price it in cost per solved task."
+   },
+   {
+    "title": "suvadityamuk/trellis2-torchtpu",
+    "url": "https://github.com/suvadityamuk/trellis2-torchtpu",
+    "date": "2026-11-30",
+    "summary": "★2 · TRELLIS.2 image-to-3D on Cloud TPU: PyTorch/TorchTPU port, benchmarked on TPU v6e vs A100"
+   },
+   {
+    "title": "Nixie-Project/Nixie-AI",
+    "url": "https://github.com/Nixie-Project/Nixie-AI",
+    "date": "2026-12-01",
+    "summary": "★2 · AI-powered text-to-3D generation service for creating game-ready assets using LLMs and Blender, with glTF/GLB export and Pixel Engine integration."
+   },
+   {
+    "title": "A-bps/ez3D",
+    "url": "https://github.com/A-bps/ez3D",
+    "date": "2026-11-25",
+    "summary": "★2 · Transforme imagens em modelos 3D (.glb) no seu PC, com TRELLIS.2 ou Hunyuan3D. Beta · Windows + NVIDIA 24 GB"
+   },
+   {
+    "title": "0xra0/ComfyUI-Trellis2-GGUF",
+    "url": "https://github.com/0xra0/ComfyUI-Trellis2-GGUF",
+    "date": "2026-11-09",
+    "summary": "★1 · ComfyUI-Trellis2-GGUF fork with AMD ROCm/gfx1030 patches: Pixal3D MultiView camera-projected conditioning, sparse VAE fixes, safe bake, cascade coordinate fix for 16 GB VRAM"
+   }
+  ],
+  "topic:local-llm created:>{month_ago}": [
+   {
+    "title": "simplexai-labs/linger",
+    "url": "https://github.com/simplexai-labs/linger",
+    "date": "2026-11-10",
+    "summary": "★6292 · Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design,…"
+   },
+   {
+    "title": "opensetlabs/openset-llm",
+    "url": "https://github.com/opensetlabs/openset-llm",
+    "date": "2026-11-13",
+    "summary": "★3542 · Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server."
+   },
+   {
+    "title": "iamajmeena/neonclipping",
+    "url": "https://github.com/iamajmeena/neonclipping",
+    "date": "2026-11-19",
+    "summary": "★3354 · Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM)."
+   },
+   {
+    "title": "sous-labs/songe",
+    "url": "https://github.com/sous-labs/songe",
+    "date": "2026-11-20",
+    "summary": "★1281 · A training engine for your local model, using your idle compute"
+   },
+   {
+    "title": "CapriChooms/CapriCore",
+    "url": "https://github.com/CapriChooms/CapriCore",
+    "date": "2026-11-08",
+    "summary": "★461 · Capri — an AI desktop companion for Windows with local/API models, Hugging Face, optional voice, memory and permission-based desktop tools."
+   },
+   {
+    "title": "EricTechPro/jarvis",
+    "url": "https://github.com/EricTechPro/jarvis",
+    "date": "2026-11-22",
+    "summary": "★460 · Talk to your computer like Jarvis. It sees your screen, points, draws, clicks and calls tools, all grounded in your second brain."
+   },
+   {
+    "title": "enwove/flyx",
+    "url": "https://github.com/enwove/flyx",
+    "date": "2026-11-23",
+    "summary": "★255 · FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard."
+   },
+   {
+    "title": "yasakani-dev/yasakani",
+    "url": "https://github.com/yasakani-dev/yasakani",
+    "date": "2026-11-12",
+    "summary": "★184 · Fast local LLM engine for Qwen3.8-27B, Inkling-2 Mini & Gemma 4 31B: 4-bit RotG4 KV, 2-GPU TP=2, browser GUI, OpenAI API, Windows CUDA + Linux/V100/AMD ROCm HIP source builds"
+   },
+   {
+    "title": "MathewJames044/ai-api-proxy",
+    "url": "https://github.com/MathewJames044/ai-api-proxy",
+    "date": "2026-11-26",
+    "summary": "★172 · AI API Proxy: Unified Endpoint Router for Multi-Model AI Request Management"
+   },
+   {
+    "title": "Niruthiya04/echomind-voice-assistant",
+    "url": "https://github.com/Niruthiya04/echomind-voice-assistant",
+    "date": "2026-11-26",
+    "summary": "★163 · EchoMind: Local-First Voice Memory Assistant with Live Transcription and Private RAG"
+   }
+  ],
+  "omniverse OR \"isaac sim\" OR openusd created:>{month_ago}": [
+   {
+    "title": "north-cli55/nvidia-omniverse-create",
+    "url": "https://github.com/north-cli55/nvidia-omniverse-create",
+    "date": "2026-11-25",
+    "summary": "★328 · Nvidia Omniverse Create: real-time 3D scene composition tool for Windows 10/11, with USD-based scene assembly, physics simulation, RTX path tracing and AI-assisted extension building for 3D artists an…"
+   },
+   {
+    "title": "james-joobs/awesome-nvidia-physical-ai",
+    "url": "https://github.com/james-joobs/awesome-nvidia-physical-ai",
+    "date": "2026-11-09",
+    "summary": "★53 · An independent bilingual guide to NVIDIA Physical AI. Find tools, models, and workflows for robotics, simulation, and autonomous driving."
+   },
+   {
+    "title": "Peaceful-World-X/PiPER-ExpSort",
+    "url": "https://github.com/Peaceful-World-X/PiPER-ExpSort",
+    "date": "2026-11-24",
+    "summary": "★33 · 松灵 PiPER 双臂传送带快递分拣的 Isaac Sim 仿真与真机对比"
+   },
+   {
+    "title": "an-robotics/turtlebot3-lime-isaac-sim",
+    "url": "https://github.com/an-robotics/turtlebot3-lime-isaac-sim",
+    "date": "2026-11-10",
+    "summary": "★23 · Beginner tutorials for NVIDIA Isaac Sim 6.2 + ROS 2 Jazzy with the TurtleBot3 Lime mobile manipulator (GUI + standalone Python, Nav2, MoveIt 2, YOLO)"
+   },
+   {
+    "title": "timfmartin/egohand-live",
+    "url": "https://github.com/timfmartin/egohand-live",
+    "date": "2026-11-13",
+    "summary": "★15 · One camera instead of a VR headset: real-time NVIDIA EgoHand hand tracking that teleoperates robot hands in Isaac Sim / Isaac Lab, on a single laptop."
+   },
+   {
+    "title": "Maxlium/isaac-vla-lab",
+    "url": "https://github.com/Maxlium/isaac-vla-lab",
+    "date": "2026-12-01",
+    "summary": "★9 · End-to-end Vision-Language-Action (VLA) manipulation benchmark connecting Isaac Sim 6.2 / Isaac Lab 3.0, cuRobo, LeRobot v0.6.1, and SmolVLA."
+   },
+   {
+    "title": "francoisgfx/ue-hydra",
+    "url": "https://github.com/francoisgfx/ue-hydra",
+    "date": "2026-11-20",
+    "summary": "★9 · POC of Unreal scene delegate for Hydra"
+   },
+   {
+    "title": "JunhaoWu7/RIFT",
+    "url": "https://github.com/JunhaoWu7/RIFT",
+    "date": "2026-11-30",
+    "summary": "★7 · RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds? A single-image benchmark for reconstructing interactive scenes in MuJoCo, Isaac Sim and SAPIEN."
+   },
+   {
+    "title": "PinkWink/nvidia-dli-lecture",
+    "url": "https://github.com/PinkWink/nvidia-dli-lecture",
+    "date": "2026-11-15",
+    "summary": "★5 · NVIDIA Isaac Sim 온라인 강의 예제 코드 (Isaac Sim 5.1)"
+   },
+   {
+    "title": "miracle-techlink/video-to-simready",
+    "url": "https://github.com/miracle-techlink/video-to-simready",
+    "date": "2026-11-10",
+    "summary": "★5 · Video-to-simulation pipeline for 3D Gaussian reconstruction, USD/Isaac Sim scene preparation, robot control, and evidence-driven repair with reusable agent memory and skills."
+   }
+  ]
+ },
+ "hackernews": [
+  {
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "date": "2026-12-01",
+   "summary": "▲1829 · 댓글 717 · https://news.ycombinator.com/item?id=50718402"
+  },
+  {
+   "title": "How far behind are open-weight models?",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "date": "2026-12-03",
+   "summary": "▲823 · 댓글 628 · https://news.ycombinator.com/item?id=50748168"
+  },
+  {
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "date": "2026-12-03",
+   "summary": "▲567 · 댓글 204 · https://news.ycombinator.com/item?id=50747624"
+  },
+  {
+   "title": "Clairic and Clairic-flash are now open-weight",
+   "url": "https://blog.cloudflare.com/open-clairic/",
+   "date": "2026-12-01",
+   "summary": "▲320 · 댓글 62 · https://news.ycombinator.com/item?id=50710269"
+  },
+  {
+   "title": "Amazon releases its first open-weight model, Ergo",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "date": "2026-12-01",
+   "summary": "▲177 · 댓글 4 · https://news.ycombinator.com/item?id=50718410"
+  }
+ ],
+ "errors": [
+  {
+   "source": "reddit/LocalLLaMA",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit/comfyui",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit/StableDiffusion",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit/aivideo",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit/GaussianSplatting",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit/blender",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit/unrealengine",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit/robotics",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
