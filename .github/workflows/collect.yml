@@ -5,6 +5,7 @@ on:
     - cron: "17 20 * * 0" # 월요일 05:17 KST
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - "scripts/collect.py"
       - "sources.json"
