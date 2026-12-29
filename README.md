@@ -5,6 +5,7 @@ AI 시네마/광고/애니메이션, 3D, 디지털 트윈, 로컬 AI 모델의 �
 ## 리포트
 
 <!-- 최신 리포트가 위로 오게 추가 -->
+- [2026-W53](reports/2026-W53.md) — 3주 합본. 영상 배경 교체 MoBack-Turbo, LTX-2.5 재평가, 노래하는 ACE Music V1 Flash, 메시 텍스처 GameAsset-Tex-4B, Vidu S3 한국 제외 확인
 - [2026-W50](reports/2026-W50.md) — Qwen4-35B-A3B 공개, 잠재공간 업스케일러 Steppe, Direct3D-V3로 이미지→디테일 메시, MiniMax H3 계열 전체 한국 제외 확인
 - [2026-W49](reports/2026-W49.md) — 3D 스플랫 도구 3종(PERF-GS, Splat Repair, LichtFeld for Blender), MiniMax H3 라이선스의 한국 제외, Cosmos 3 Nano 12GB 구동, Inkling 2 Mini
 
@@ -15,6 +16,7 @@ AI 시네마/광고/애니메이션, 3D, 디지털 트윈, 로컬 AI 모델의 �
 ## 가이드
 
 - [ComfyUI 사용법](guides/comfyui.md) — 워크플로 읽는 법, 처음 30분, 자주 만지는 값, 막혔을 때
+- [딱이 1화 제작 노트](guides/ttagi-ep1.md) — 영상 대본과 로컬 영상 모델 테스트 순서표
 - [허깅페이스 사용법](guides/huggingface.md) — 트렌드 확인 순서, 모델 페이지 읽는 법, 받기 전에 확인할 것
 
 ## 허깅페이스 트렌드 대시보드
