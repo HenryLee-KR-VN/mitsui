@@ -19,6 +19,7 @@
 
 | 날짜 | 논문 | 무엇을 밝혔나 | 운영에 쓰면 | 확인 |
 |---|---|---|---|---|
+| 2026-12-25 | [Solo or Spawn](https://arxiv.org/abs/2612.41716) | 코딩 시스템 8종에 수리 과제 15개. 5종은 스스로 방식을 골라 모두 고쳤지만, 5종 각각에 다른 방식이면 시간이나 비용이 절반 이하인 과제가 있었음 | 나눌지 말지를 에이전트 판단에만 맡기지 않는다 | 요약 |
 | 2026-12 | [Who Is Watching Now, LLM or Human?](https://arxiv.org/abs/2612.36092) | 코딩 에이전트의 승인 요청을 개발자들이 거의 모두 허용. 저자들은 업체 집계 93~97%와 맞는다고 봄 | 결재는 돈·공개·삭제처럼 중요한 것만 | 요약 |
 | 2026-11 | [More Agents, More Samples, or More Thinking?](https://arxiv.org/abs/2611.17610) | 연구 9건, 구성 516가지. 혼자 일하는 쪽에도 같은 계산량을 주면 여러 에이전트의 일관된 우위가 없음 | 인원을 늘리기 전에 한 명에게 시간을 더 줘 본다 | 요약 |
 | 2026-10 | [The Coordination Tax and the Heterogeneity Dividend](https://arxiv.org/abs/2610.37700) | 한 과제 묶음에서 정답률은 같고 비용은 한 번 호출 약 $0.006, 여러 단계 약 $0.028. 모델을 섞으면 약 $0.007. 어려운 과제에서는 섞기가 정확도를 낮춤 | 쉬운 일에만 싼 모델을 섞는다 | 요약 |
@@ -46,3 +47,6 @@
 
 - [ParallelPilot](https://arxiv.org/abs/2609.33113): 나란히 도는 코딩 에이전트의 조율과 감시 화면. 제목만 확인
 - [Structure-Guided Orchestration](https://arxiv.org/abs/2605.25746): 토큰을 약 43% 줄였다는 저자 주장
+- [Do AI Agent Teams Earn Their Keep?](https://arxiv.org/abs/2612.09314): 에이전트 팀이 사람의 감독을 얼마나 대신할 수 있는가. 제목만 확인
+- [Software Delegation Contracts](https://arxiv.org/abs/2606.17099): 맡긴 일을 검수하기 쉽게 만드는 계약. 제목만 확인
+- [Cost or Coverage](https://arxiv.org/abs/2612.43082): 접근 권한과 비용이 다른 에이전트의 배치. 초록 일부만 확인
