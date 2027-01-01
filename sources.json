@@ -68,7 +68,7 @@
       "all:\"character animation\" OR all:\"motion generation\"",
       "all:\"world model\" AND cat:cs.CV",
       "all:\"multi-agent\" AND all:\"LLM\" AND all:\"coordination\"",
-      "all:\"AI agents\" AND all:\"human oversight\"",
+      "all:\"oversight\" AND all:\"agents\" AND all:\"LLM\"",
       "all:\"coding agents\" AND all:\"parallel\""
     ]
   },
