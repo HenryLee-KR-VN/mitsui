@@ -1,13 +1,13 @@
 {
  "week": "2026-W53",
- "collected_at": "2027-01-01T12:38:28+00:00",
+ "collected_at": "2027-01-01T12:47:59+00:00",
  "huggingface": {
   "all": [
    {
     "title": "TelegramMessenger/TinyASR",
     "url": "https://huggingface.co/TelegramMessenger/TinyASR",
     "date": "2026-12-17",
-    "summary": "automatic-speech-recognition · ♥3934 · ↓0"
+    "summary": "automatic-speech-recognition · ♥3936 · ↓0"
    },
    {
     "title": "openbmb/MiniCPM-o-5_5",
@@ -19,13 +19,13 @@
     "title": "Qwen/Qwen4-35B-A3B",
     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
     "date": "2026-12-03",
-    "summary": "image-text-to-text · ♥12746 · ↓639930"
+    "summary": "image-text-to-text · ♥12747 · ↓639930"
    },
    {
     "title": "sand-ai/MAGI-2",
     "url": "https://huggingface.co/sand-ai/MAGI-2",
     "date": "2026-12-20",
-    "summary": "text-to-video · ♥705 · ↓1919"
+    "summary": "text-to-video · ♥707 · ↓1919"
    },
    {
     "title": "FermionResearch/Neutrino-2",
@@ -43,13 +43,13 @@
     "title": "meta-models/Muse-Glimmer-1.5-30B",
     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
     "date": "2026-12-10",
-    "summary": "image-text-to-text · ♥2621 · ↓115570"
+    "summary": "image-text-to-text · ♥2622 · ↓115570"
    },
    {
     "title": "unsloth/Qwen4-35B-A3B-GGUF",
     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
     "date": "2026-12-03",
-    "summary": "image-text-to-text · ♥5491 · ↓52172787"
+    "summary": "image-text-to-text · ♥5492 · ↓52172787"
    },
    {
     "title": "inclusionAI/Ling-3.3-flash",
@@ -67,13 +67,13 @@
     "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "date": "2026-12-16",
-    "summary": "image-text-to-text · ♥3319 · ↓63506"
+    "summary": "image-text-to-text · ♥3320 · ↓63506"
    },
    {
     "title": "zai-org/GLM-5.4",
     "url": "https://huggingface.co/zai-org/GLM-5.4",
     "date": "2026-12-01",
-    "summary": "image-text-to-text · ♥1463 · ↓26325"
+    "summary": "image-text-to-text · ♥1464 · ↓26325"
    },
    {
     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -91,7 +91,7 @@
     "title": "riverai-org/River-1-Base",
     "url": "https://huggingface.co/riverai-org/River-1-Base",
     "date": "2026-12-31",
-    "summary": "text-generation · ♥302 · ↓0"
+    "summary": "text-generation · ♥304 · ↓0"
    }
   ],
   "text-generation": [
@@ -105,7 +105,7 @@
     "title": "riverai-org/River-1-Base",
     "url": "https://huggingface.co/riverai-org/River-1-Base",
     "date": "2026-12-31",
-    "summary": "text-generation · ♥302 · ↓0"
+    "summary": "text-generation · ♥304 · ↓0"
    },
    {
     "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
@@ -191,13 +191,13 @@
     "title": "sand-ai/MAGI-2",
     "url": "https://huggingface.co/sand-ai/MAGI-2",
     "date": "2026-12-20",
-    "summary": "text-to-video · ♥705 · ↓1919"
+    "summary": "text-to-video · ♥707 · ↓1919"
    },
    {
     "title": "Alissonerdx/MAGI-2-ComfyUI",
     "url": "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI",
     "date": "2026-12-28",
-    "summary": "text-to-video · ♥249 · ↓0"
+    "summary": "text-to-video · ♥250 · ↓0"
    },
    {
     "title": "AtomicChat/MAGI-2-W3A8",
@@ -206,22 +206,22 @@
     "summary": "text-to-video · ♥111 · ↓435"
    },
    {
+    "title": "JonathanColetti/MAGI-2-ComfyUI-Turbo",
+    "url": "https://huggingface.co/JonathanColetti/MAGI-2-ComfyUI-Turbo",
+    "date": "2026-12-30",
+    "summary": "text-to-video · ♥40 · ↓0"
+   },
+   {
     "title": "Wan-AI/Wan2.2-TI2V-5B",
     "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B",
     "date": "2025-07-18",
     "summary": "text-to-video · ♥1403 · ↓25089"
    },
    {
-    "title": "JonathanColetti/MAGI-2-ComfyUI-Turbo",
-    "url": "https://huggingface.co/JonathanColetti/MAGI-2-ComfyUI-Turbo",
-    "date": "2026-12-30",
-    "summary": "text-to-video · ♥39 · ↓0"
-   },
-   {
     "title": "IHaBiS/MAGI-2-FITQ",
     "url": "https://huggingface.co/IHaBiS/MAGI-2-FITQ",
     "date": "2026-12-29",
-    "summary": "text-to-video · ♥24 · ↓0"
+    "summary": "text-to-video · ♥25 · ↓0"
    },
    {
     "title": "mesmertech/MAGI-2-NVFP4",
@@ -343,7 +343,7 @@
     "title": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
     "url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
     "date": "2026-10-29",
-    "summary": "image-to-video · ♥237 · ↓298533"
+    "summary": "image-to-video · ♥237 · ↓299801"
    },
    {
     "title": "TenStrip/LTX2.5-10Eros",
@@ -381,7 +381,7 @@
     "title": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
     "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
     "date": "2026-11-03",
-    "summary": "text-to-image · ♥2733 · ↓2116146"
+    "summary": "text-to-image · ♥2733 · ↓2139767"
    },
    {
     "title": "Qwen/Qwen-Image-2.1",
@@ -527,7 +527,7 @@
     "title": "speridlabs/idol",
     "url": "https://huggingface.co/speridlabs/idol",
     "date": "2026-10-28",
-    "summary": "image-to-3d · ♥1954 · ↓10532"
+    "summary": "image-to-3d · ♥1954 · ↓9945"
    },
    {
     "title": "wushuang98/Direct3D-V3-1.1",
@@ -846,7 +846,7 @@
    "title": "MiaoMiao Harem",
    "url": "https://civitai.com/models/934764",
    "date": "",
-   "summary": "Checkpoint · base: Anima · ↓290403"
+   "summary": "Checkpoint · base: Anima · ↓290407"
   },
   {
    "title": "Big Love",
@@ -864,7 +864,7 @@
    "title": "Nova Anime AM",
    "url": "https://civitai.com/models/2604424",
    "date": "",
-   "summary": "Checkpoint · base: Anima · ↓83193"
+   "summary": "Checkpoint · base: Anima · ↓83205"
   },
   {
    "title": "Niji semi realism",
@@ -876,7 +876,7 @@
    "title": "InstaPic : Ultrareal The Authentic Social Media Lora IG/Tiktok 📸| Realism Flux | ZIT | Flux 2 Klein | Krea2 | Minimax",
    "url": "https://civitai.com/models/2168120",
    "date": "",
-   "summary": "LORA · base: MiniMax H3 · ↓44113"
+   "summary": "LORA · base: MiniMax H3 · ↓44116"
   },
   {
    "title": "Lonecat’s Simple Speed Boost 🚀 Workflows | 简易加速工作流 (MiniMax H3, Krea 2, Qwen 2.1, ZIT, Klein_9b, Illustrious, Flux, Wan2.2, Qwen Image Edit)",
@@ -888,19 +888,19 @@
    "title": "Moody Moss Mix (Free download 免费下载) [Anime | Realism]",
    "url": "https://civitai.com/models/3007871",
    "date": "",
-   "summary": "Checkpoint · base: MOSS Image · ↓39326"
+   "summary": "Checkpoint · base: MOSS Image · ↓39327"
   },
   {
    "title": "SilvermoonMix-Anima-Evolved [2.9B/2B]",
    "url": "https://civitai.com/models/2639339",
    "date": "",
-   "summary": "Checkpoint · base: Anima · ↓31452"
+   "summary": "Checkpoint · base: Anima · ↓31459"
   },
   {
    "title": "Krea 2 Pro Grade | 专业级工作流 w/ Speed Boost 🚀, Image Edit, Moodboard, Controlnet, Multi-reference, Smart Detailers, In & Outpaint, & Low VRAM options",
    "url": "https://civitai.com/models/2726952",
    "date": "",
-   "summary": "Workflows · base: Krea 2 · ↓31284"
+   "summary": "Workflows · base: Krea 2 · ↓31285"
   },
   {
    "title": "Dissolve Style [MULTi]",
@@ -912,13 +912,13 @@
    "title": "D-ART | @ETERNAL_18 - Style LoRA [MOSS | Anima | Flux.2 Klein | Z-image Turbo | Chroma | Illustratious | Flux | Pony Diffusion | NAI]",
    "url": "https://civitai.com/models/213206",
    "date": "",
-   "summary": "LORA · base: MOSS Image · ↓25234"
+   "summary": "LORA · base: MOSS Image · ↓25236"
   },
   {
    "title": "Furry Enhancer  Video",
    "url": "https://civitai.com/models/1782485",
    "date": "",
-   "summary": "LORA · base: MiniMax H3 · ↓23981"
+   "summary": "LORA · base: MiniMax H3 · ↓23985"
   },
   {
    "title": "Thighs slider",
@@ -930,7 +930,7 @@
    "title": "PureLens Realism",
    "url": "https://civitai.com/models/2728005",
    "date": "",
-   "summary": "LORA · base: Other · ↓20271"
+   "summary": "LORA · base: Other · ↓20273"
   }
  ],
  "rss": {
@@ -1572,7 +1572,56 @@
     "summary": "As LLM-based multi-agent systems grow more complex, orchestration increasingly requires coordinating specialized agents while controlling resource use. When agents have overlapping access to information sources and different engagement costs, this becomes a joint inference-and-al…"
    }
   ],
-  "all:\"AI agents\" AND all:\"human oversight\"": [],
+  "all:\"oversight\" AND all:\"agents\" AND all:\"LLM\"": [
+   {
+    "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+    "url": "https://arxiv.org/abs/2612.51184v1",
+    "date": "2026-12-31",
+    "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effect…"
+   },
+   {
+    "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+    "url": "https://arxiv.org/abs/2612.50913v1",
+    "date": "2026-12-31",
+    "summary": "LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible actions warrant human approval. Approval alone does not ensure meaningful oversight: u…"
+   },
+   {
+    "title": "To Wait or Not to Wait: When Timely Replies Matter for Interactive Agents",
+    "url": "https://arxiv.org/abs/2612.50894v1",
+    "date": "2026-12-31",
+    "summary": "As LLM agents execute multi-step tasks, human oversight shifts to high-level intent and mid-course correction, making when to wait for feedback a central decision. Always waiting adds latency, whereas committing early risks errors; yet early commitment only delays a reply rather …"
+   },
+   {
+    "title": "From One Request to a Planning Report: A Multi-Agent LLM Workflow for Large-Load Interconnection Studies across Steady-State, Phasor and EMT Tools",
+    "url": "https://arxiv.org/abs/2612.49457v1",
+    "date": "2026-12-30",
+    "summary": "Transmission interconnection studies for large loads, such as data center campuses, typically require multiple engineering specialists and simulation tools. This work demonstrates an end-to-end autonomous transmission planning framework driven by large language model (LLM) agents…"
+   },
+   {
+    "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+    "url": "https://arxiv.org/abs/2612.49412v1",
+    "date": "2026-12-30",
+    "summary": "Artificial intelligence (AI) plans maintenance and inspects infrastructure, yet engineering organizations cannot reliably audit AI systems after every change. Agents built on large language models (LLMs) could close this gap, but convincing findings are easily accepted, and misse…"
+   },
+   {
+    "title": "CryptoArena: Benchmarking Autonomous Cryptographic Engineering and Analysis for LLM Coding Agents",
+    "url": "https://arxiv.org/abs/2612.47960v2",
+    "date": "2026-12-30",
+    "summary": "LLM coding agents have made rapid progress on general software engineering, yet their ability to autonomously write reliable cryptographic code remains under-evaluated. Unlike ordinary software, a single subtle oversight in a cryptographic implementation can invalidate security g…"
+   },
+   {
+    "title": "Attributing Coordination in LLM Social Simulations: A Game with Exact equilibrium",
+    "url": "https://arxiv.org/abs/2612.42537v1",
+    "date": "2026-12-26",
+    "summary": "Social simulations are routinely used to investigate the behaviour of many interacting agents in a game-theoretic environment, where their behaviour is influenced by incentives in the game, their understanding of the rules, and the identities of the players they represent. In thi…"
+   },
+   {
+    "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+    "url": "https://arxiv.org/abs/2612.41276v1",
+    "date": "2026-12-24",
+    "summary": "We investigate how budget-constrained oversight of agents built on large language models (LLMs) distributes human audits across kinds of instruction violations. Such oversight rests on imperfect monitors and a small audit budget, usually spent on the actions the monitors score as…"
+   }
+  ],
   "all:\"coding agents\" AND all:\"parallel\"": [
    {
     "title": "Fast Tokens, Slow Agents: Diagnosing and Eliminating Harness Bottlenecks in Visual-Feedback Coding Agents",
@@ -1618,7 +1667,7 @@
     "title": "Jagdishworks981/gforce-icarus-2",
     "url": "https://github.com/Jagdishworks981/gforce-icarus-2",
     "date": "2026-12-22",
-    "summary": "★630 · Gforce Icarus 2; polyphonic synthesizer plugin for the Windows desktop; dual oscillators, analog-style filter and mod matrix. Sound designers and electronic musicians."
+    "summary": "★631 · Gforce Icarus 2; polyphonic synthesizer plugin for the Windows desktop; dual oscillators, analog-style filter and mod matrix. Sound designers and electronic musicians."
    },
    {
     "title": "AlibabaResearch/SparkDiffusion",
@@ -1798,7 +1847,7 @@
     "title": "doorlessai/explainer-video",
     "url": "https://github.com/doorlessai/explainer-video",
     "date": "2026-12-06",
-    "summary": "★8419 · Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, An…"
+    "summary": "★8425 · Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, An…"
    },
    {
     "title": "nexu-io/opentv",
@@ -1816,7 +1865,7 @@
     "title": "MassLab-SII/WorldAAKit",
     "url": "https://github.com/MassLab-SII/WorldAAKit",
     "date": "2026-12-08",
-    "summary": "★1125 · WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control."
+    "summary": "★1126 · WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control."
    },
    {
     "title": "destacalestari56/wan-motion-review",
@@ -1846,7 +1895,7 @@
     "title": "pillai35/valhalla-space-modulator",
     "url": "https://github.com/pillai35/valhalla-space-modulator",
     "date": "2026-12-22",
-    "summary": "★644 · For audio engineers designing modulation effects, Valhalla Space Modulator is the plugin that builds flanger and chorus tones from a single modulated delay line."
+    "summary": "★645 · For audio engineers designing modulation effects, Valhalla Space Modulator is the plugin that builds flanger and chorus tones from a single modulated delay line."
    },
    {
     "title": "Ilhamyildiz62/make-mcp",
@@ -1860,7 +1909,7 @@
     "title": "museaigen/awesome-muse-prompts",
     "url": "https://github.com/museaigen/awesome-muse-prompts",
     "date": "2026-12-11",
-    "summary": "★2610 · Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation."
+    "summary": "★2611 · Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation."
    },
    {
     "title": "synvia-corp/Open-Higgsfield",
@@ -1872,7 +1921,7 @@
     "title": "pillai35/valhalla-space-modulator",
     "url": "https://github.com/pillai35/valhalla-space-modulator",
     "date": "2026-12-22",
-    "summary": "★644 · For audio engineers designing modulation effects, Valhalla Space Modulator is the plugin that builds flanger and chorus tones from a single modulated delay line."
+    "summary": "★645 · For audio engineers designing modulation effects, Valhalla Space Modulator is the plugin that builds flanger and chorus tones from a single modulated delay line."
    },
    {
     "title": "AlibabaResearch/SparkDiffusion",
@@ -1922,7 +1971,7 @@
     "title": "ai-forever/Kandinsky3D",
     "url": "https://github.com/ai-forever/Kandinsky3D",
     "date": "2026-12-29",
-    "summary": "★461 · Image-to-3D Generation with PBR Materials"
+    "summary": "★462 · Image-to-3D Generation with PBR Materials"
    },
    {
     "title": "dyfcalid/code-any-shape",
@@ -1984,7 +2033,7 @@
     "title": "51bodila/all-uncensored-ai",
     "url": "https://github.com/51bodila/all-uncensored-ai",
     "date": "2026-12-10",
-    "summary": "★10043 · Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
+    "summary": "★10045 · Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
    },
    {
     "title": "LocalMaxxer/LocalMaxxer",
@@ -2109,7 +2158,7 @@
    "title": "River-1-Base: 2.66T-parameter open-weight model",
    "url": "https://river.ai/river-1-base",
    "date": "2026-12-31",
-   "summary": "▲908 · 댓글 227 · https://news.ycombinator.com/item?id=51136885"
+   "summary": "▲908 · 댓글 228 · https://news.ycombinator.com/item?id=51136885"
   },
   {
    "title": "Ask HN: What is with the whole stop reading code posts?",
